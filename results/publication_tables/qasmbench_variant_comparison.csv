@@ -1,0 +1,4 @@
+method_a,method_b,a_better,equal,a_worse,mean_difference_percent,median_difference_percent,best_difference_percent,worst_difference_percent
+Full Local Pareto,Legacy Lexicographic,0,90,0,0.0,0.0,0.0,0.0
+Projected Pareto,Legacy Lexicographic,6,63,21,0.3924626501203987,0.0,-1.1462433178640667,5.768621236133117
+Projected Pareto,Full Local Pareto,6,63,21,0.3924626501203987,0.0,-1.1462433178640667,5.768621236133117

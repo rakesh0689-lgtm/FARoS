@@ -1,0 +1,4 @@
+Population,Cases,Active,W/T/L,Active W/T/L,Win (%),Non-Degradation (%),Active Win (%),Mean Delta SWAP,Mean Delta 2Q,Mean Delta Depth
+Synthetic,60,60,49/0/11,49/0/11,81.7,81.7,81.7,-19.467,-58.4,-5.65
+QASMBench,60,36,28/24/8,28/0/8,46.7,86.7,77.8,-2.444,-7.333,-18.167
+Combined,120,96,77/24/19,77/0/19,64.2,84.2,80.2,-13.083,-39.25,-10.344

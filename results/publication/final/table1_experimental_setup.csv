@@ -1,0 +1,15 @@
+Parameter,Value
+Synthetic cases,60
+QASMBench circuits,15
+Layouts per QASMBench circuit,4
+QASMBench cases,60
+Total routing cases,120
+Router,sabre
+Routing optimization level,0
+Routing seed,7
+FAROS block size,2
+Lookahead,2
+Lookahead discount,0.5
+Score weights d:f:e:t,4:2:1:1
+FAROS-Safe key,"2Q, depth, size"
+FAROS-Safe rule,select FAROS iff FAROS key is strictly smaller than baseline key

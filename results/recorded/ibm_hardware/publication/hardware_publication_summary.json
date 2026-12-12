@@ -1,0 +1,22 @@
+{
+  "backend": "ibm_kingston",
+  "final_shots_per_circuit": 2000,
+  "num_frozen_cases": 3,
+  "final_point_estimate_wins": 3,
+  "bootstrap_supported_cases": [
+    "H1",
+    "H2"
+  ],
+  "positive_but_uncertain_cases": [
+    "H3"
+  ],
+  "cz_reduction_percent_range": {
+    "minimum": 9.090909090909092,
+    "maximum": 26.35135135135135
+  },
+  "mean_cz_reduction_percent": 19.65722406898878,
+  "mean_fidelity_delta": 0.06283333333333334,
+  "mean_tvd_improvement": 0.06283333333333331,
+  "recommended_claim": "Across three preselected IBM hardware cases, the backend-aware scheduler improved Hellinger fidelity and reduced TVD in all three point estimates. Two cases showed 95% bootstrap-supported improvements, while the smallest improvement remained statistically inconclusive under finite-shot uncertainty.",
+  "recommended_cz_claim": "Across the three frozen hardware cases, routed CZ count was reduced by 9.1-26.4%, with a descriptive mean reduction of 19.66%."
+}

@@ -1,0 +1,13 @@
+hardware_scenario,method,experiments,duration_better,duration_ties,duration_worse,mean_duration_change_percent,median_duration_change_percent,error_samples,error_better,error_ties,error_worse,mean_error_change_percent,median_error_change_percent
+location_independent,Legacy Lexicographic,15,0,15,0,0.0,0.0,15,0,15,0,0.0,0.0
+location_independent,Pareto Criticality + Duration,15,0,15,0,0.0,0.0,15,0,15,0,1.526458583871661e-14,0.0
+location_independent,Full Local Pareto,15,0,15,0,0.0,0.0,15,0,15,0,-9.336510815495809e-16,0.0
+location_independent,Projected Pareto,15,0,15,0,0.0,0.0,15,0,15,0,1.5521695276651337e-14,2.1660313751992058e-14
+location_tradeoff,Legacy Lexicographic,15,0,15,0,0.0,0.0,15,0,15,0,0.0,0.0
+location_tradeoff,Pareto Criticality + Duration,15,0,15,0,0.0,0.0,15,0,15,0,2.6115468768923587e-14,0.0
+location_tradeoff,Full Local Pareto,15,0,15,0,0.0,0.0,15,0,15,0,9.7190436070257e-15,0.0
+location_tradeoff,Projected Pareto,15,0,15,0,0.0,0.0,15,0,15,0,6.590479243848983e-16,0.0
+location_tradeoff_resource,Legacy Lexicographic,15,0,15,0,0.0,0.0,15,0,15,0,0.0,0.0
+location_tradeoff_resource,Pareto Criticality + Duration,15,2,5,8,0.3965996788669849,0.07840124878213074,15,0,15,0,1.240573034944763e-15,0.0
+location_tradeoff_resource,Full Local Pareto,15,1,6,8,0.1925301926544744,0.007693392657934089,15,0,15,0,4.675330153495491e-15,0.0
+location_tradeoff_resource,Projected Pareto,15,0,3,12,1.1057866395718001,0.5045062695924833,15,0,15,0,5.0241510310057346e-15,0.0

@@ -1,0 +1,7 @@
+family,cases,wins,ties,losses,win_tie_loss,mean_delta_two_qubit_overhead,mean_delta_depth,effective_interventions,cases_with_different_final_layout
+alternating_ladder,12,7,0,5,7/0/5,-34.25,1.25,367,9
+ring_shift,12,7,0,5,7/0/5,-28.25,6.416666666666667,461,5
+butterfly,12,12,0,0,12/0/0,-83.75,-19.083333333333332,431,12
+rotating_bipartite,12,11,0,1,11/0/1,-57.25,-4.416666666666667,409,12
+random_matching,12,12,0,0,12/0/0,-90.75,-14.833333333333334,514,12
+Overall,60,49,0,11,49/0/11,-58.85,-6.133333333333334,2182,50

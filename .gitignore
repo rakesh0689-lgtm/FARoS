@@ -1,0 +1,41 @@
+
+# Python environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Newly reproduced experiment results
+/results/date_revision/
+/results/demo/
+
+# Local benchmark checkout
+/benchmarks/QASMBench/
+
+# Temporary files
+*.tmp
+*.log
+
+# Local credentials
+credentials.json
+secrets.json
+
+
+/results/reproduced/

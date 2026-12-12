@@ -1,0 +1,708 @@
+{
+  "artifact": "final_date_publication_results",
+  "sources": {
+    "routing": "results\\final_routing_diagnostic\\consolidated_routing_diagnostic.json",
+    "faros_safe_validation": "results\\faros_safe_validation\\faros_safe_summary.json",
+    "adaptive_local_guard": "results\\adaptive_local_guarded_faros\\adaptive_local_guarded_summary.json",
+    "ibm_hardware": "results\\ibm_hardware_validation\\hardware_evidence_consolidated.json"
+  },
+  "faros_safe_derivation": {
+    "reruns_routing": false,
+    "selection_key": [
+      "two_qubit_gate_count",
+      "depth",
+      "size"
+    ],
+    "selection_rule": "select FAROS iff K_FAROS < K_BASELINE; otherwise select baseline",
+    "qasmbench_cross_checked_against_independent_run": true
+  },
+  "headline_results": {
+    "synthetic_faros": "49/0/11",
+    "synthetic_faros_safe": "49/11/0",
+    "qasmbench_faros": "28/24/8",
+    "qasmbench_faros_safe": "28/32/0",
+    "combined_faros": "77/24/19",
+    "combined_faros_safe": "77/43/0",
+    "combined_retained_wins": "77/77",
+    "combined_prevented_losses": "19/19"
+  },
+  "derived_faros_safe": {
+    "Synthetic": {
+      "population": "Synthetic",
+      "cases": 60,
+      "ordinary_faros": {
+        "wins": 49,
+        "ties": 0,
+        "losses": 11
+      },
+      "faros_safe": {
+        "wins": 49,
+        "ties": 11,
+        "losses": 0
+      },
+      "retained_wins": 49,
+      "prevented_losses": 11,
+      "faros_selections": 49,
+      "baseline_selections": 11
+    },
+    "QASMBench": {
+      "population": "QASMBench",
+      "cases": 60,
+      "ordinary_faros": {
+        "wins": 28,
+        "ties": 24,
+        "losses": 8
+      },
+      "faros_safe": {
+        "wins": 28,
+        "ties": 32,
+        "losses": 0
+      },
+      "retained_wins": 28,
+      "prevented_losses": 8,
+      "faros_selections": 28,
+      "baseline_selections": 32
+    },
+    "Combined": {
+      "population": "Combined",
+      "cases": 120,
+      "ordinary_faros": {
+        "wins": 77,
+        "ties": 24,
+        "losses": 19
+      },
+      "faros_safe": {
+        "wins": 77,
+        "ties": 43,
+        "losses": 0
+      },
+      "retained_wins": 77,
+      "prevented_losses": 19,
+      "faros_selections": 77,
+      "baseline_selections": 43
+    }
+  },
+  "tables": {
+    "experimental_setup": [
+      {
+        "Parameter": "Synthetic cases",
+        "Value": 60
+      },
+      {
+        "Parameter": "QASMBench circuits",
+        "Value": 15
+      },
+      {
+        "Parameter": "Layouts per QASMBench circuit",
+        "Value": 4
+      },
+      {
+        "Parameter": "QASMBench cases",
+        "Value": 60
+      },
+      {
+        "Parameter": "Total routing cases",
+        "Value": 120
+      },
+      {
+        "Parameter": "Router",
+        "Value": "sabre"
+      },
+      {
+        "Parameter": "Routing optimization level",
+        "Value": 0
+      },
+      {
+        "Parameter": "Routing seed",
+        "Value": 7
+      },
+      {
+        "Parameter": "FAROS block size",
+        "Value": 2
+      },
+      {
+        "Parameter": "Lookahead",
+        "Value": 2
+      },
+      {
+        "Parameter": "Lookahead discount",
+        "Value": 0.5
+      },
+      {
+        "Parameter": "Score weights d:f:e:t",
+        "Value": "4:2:1:1"
+      },
+      {
+        "Parameter": "FAROS-Safe key",
+        "Value": "2Q, depth, size"
+      },
+      {
+        "Parameter": "FAROS-Safe rule",
+        "Value": "select FAROS iff FAROS key is strictly smaller than baseline key"
+      }
+    ],
+    "main_faros_results": [
+      {
+        "Population": "Synthetic",
+        "Cases": 60,
+        "Active": 60,
+        "W/T/L": "49/0/11",
+        "Active W/T/L": "49/0/11",
+        "Win (%)": 81.7,
+        "Non-Degradation (%)": 81.7,
+        "Active Win (%)": 81.7,
+        "Mean Delta SWAP": -19.467,
+        "Mean Delta 2Q": -58.4,
+        "Mean Delta Depth": -5.65
+      },
+      {
+        "Population": "QASMBench",
+        "Cases": 60,
+        "Active": 36,
+        "W/T/L": "28/24/8",
+        "Active W/T/L": "28/0/8",
+        "Win (%)": 46.7,
+        "Non-Degradation (%)": 86.7,
+        "Active Win (%)": 77.8,
+        "Mean Delta SWAP": -2.444,
+        "Mean Delta 2Q": -7.333,
+        "Mean Delta Depth": -18.167
+      },
+      {
+        "Population": "Combined",
+        "Cases": 120,
+        "Active": 96,
+        "W/T/L": "77/24/19",
+        "Active W/T/L": "77/0/19",
+        "Win (%)": 64.2,
+        "Non-Degradation (%)": 84.2,
+        "Active Win (%)": 80.2,
+        "Mean Delta SWAP": -13.083,
+        "Mean Delta 2Q": -39.25,
+        "Mean Delta Depth": -10.344
+      }
+    ],
+    "faros_safety_results": [
+      {
+        "Population": "Synthetic",
+        "Mode": "FAROS",
+        "W/T/L": "49/0/11",
+        "Wins Retained": "49/49",
+        "Losses Prevented": "-",
+        "Residual Losses": 11,
+        "Runtime / FAROS": "1.000"
+      },
+      {
+        "Population": "Synthetic",
+        "Mode": "FAROS-Safe",
+        "W/T/L": "49/11/0",
+        "Wins Retained": "49/49",
+        "Losses Prevented": "11/11",
+        "Residual Losses": 0,
+        "Runtime / FAROS": "-"
+      },
+      {
+        "Population": "QASMBench",
+        "Mode": "FAROS",
+        "W/T/L": "28/24/8",
+        "Wins Retained": "28/28",
+        "Losses Prevented": "-",
+        "Residual Losses": 8,
+        "Runtime / FAROS": "1.000"
+      },
+      {
+        "Population": "QASMBench",
+        "Mode": "FAROS-Safe",
+        "W/T/L": "28/32/0",
+        "Wins Retained": "28/28",
+        "Losses Prevented": "8/8",
+        "Residual Losses": 0,
+        "Runtime / FAROS": "3.136"
+      },
+      {
+        "Population": "Combined",
+        "Mode": "FAROS",
+        "W/T/L": "77/24/19",
+        "Wins Retained": "77/77",
+        "Losses Prevented": "-",
+        "Residual Losses": 19,
+        "Runtime / FAROS": "-"
+      },
+      {
+        "Population": "Combined",
+        "Mode": "FAROS-Safe",
+        "W/T/L": "77/43/0",
+        "Wins Retained": "77/77",
+        "Losses Prevented": "19/19",
+        "Residual Losses": 0,
+        "Runtime / FAROS": "-"
+      }
+    ],
+    "ibm_hardware_validation": [
+      {
+        "Case": "H1",
+        "CZ B/F": "153/117",
+        "CZ Reduction (%)": 23.5,
+        "Hellinger B/F": "0.6730/0.7605",
+        "Delta Fidelity": 0.0875,
+        "95% CI": "[0.0595, 0.1155]",
+        "TVD B/F": "0.3270/0.2395"
+      },
+      {
+        "Case": "H2",
+        "CZ B/F": "148/109",
+        "CZ Reduction (%)": 26.4,
+        "Hellinger B/F": "0.6675/0.7480",
+        "Delta Fidelity": 0.0805,
+        "95% CI": "[0.0520, 0.1085]",
+        "TVD B/F": "0.3325/0.2520"
+      },
+      {
+        "Case": "H3",
+        "CZ B/F": "66/60",
+        "CZ Reduction (%)": 9.1,
+        "Hellinger B/F": "0.8035/0.8240",
+        "Delta Fidelity": 0.0205,
+        "95% CI": "[-0.0040, 0.0445]",
+        "TVD B/F": "0.1965/0.1760"
+      }
+    ],
+    "qasmbench_regressions": [
+      {
+        "Benchmark": "hs4_n4",
+        "Layout": "seeded_random",
+        "Delta SWAP": 0,
+        "Delta 2Q": 0,
+        "Delta Depth": 3,
+        "Effective Interventions": 2
+      },
+      {
+        "Benchmark": "ising_n10",
+        "Layout": "identity",
+        "Delta SWAP": 7,
+        "Delta 2Q": 21,
+        "Delta Depth": -25,
+        "Effective Interventions": 39
+      },
+      {
+        "Benchmark": "ising_n10",
+        "Layout": "grid_shift",
+        "Delta SWAP": 7,
+        "Delta 2Q": 21,
+        "Delta Depth": -19,
+        "Effective Interventions": 40
+      },
+      {
+        "Benchmark": "dnn_n16",
+        "Layout": "identity",
+        "Delta SWAP": 7,
+        "Delta 2Q": 21,
+        "Delta Depth": -61,
+        "Effective Interventions": 201
+      },
+      {
+        "Benchmark": "dnn_n16",
+        "Layout": "grid_shift",
+        "Delta SWAP": 7,
+        "Delta 2Q": 21,
+        "Delta Depth": -77,
+        "Effective Interventions": 206
+      },
+      {
+        "Benchmark": "dnn_n16",
+        "Layout": "seeded_random",
+        "Delta SWAP": 13,
+        "Delta 2Q": 39,
+        "Delta Depth": -5,
+        "Effective Interventions": 234
+      },
+      {
+        "Benchmark": "ising_n26",
+        "Layout": "identity",
+        "Delta SWAP": 2,
+        "Delta 2Q": 6,
+        "Delta Depth": 26,
+        "Effective Interventions": 32
+      },
+      {
+        "Benchmark": "wstate_n27",
+        "Layout": "grid_shift",
+        "Delta SWAP": 3,
+        "Delta 2Q": 9,
+        "Delta Depth": 6,
+        "Effective Interventions": 20
+      }
+    ],
+    "supplementary_synthetic_benchmarks": [
+      {
+        "Benchmark": "alternating_ladder_n8",
+        "Qubits": 8,
+        "Logical 2Q": 28,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W0/T0/L4",
+        "Mean Delta SWAP": 1.0,
+        "Mean Delta 2Q": 3.0,
+        "Mean Delta Depth": 11.75,
+        "Interventions": 58,
+        "FAROS-Safe W/T/L": "W0/T4/L0"
+      },
+      {
+        "Benchmark": "alternating_ladder_n12",
+        "Qubits": 12,
+        "Logical 2Q": 44,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W3/T0/L1",
+        "Mean Delta SWAP": -14.5,
+        "Mean Delta 2Q": -43.5,
+        "Mean Delta Depth": 2.25,
+        "Interventions": 128,
+        "FAROS-Safe W/T/L": "W3/T1/L0"
+      },
+      {
+        "Benchmark": "alternating_ladder_n16",
+        "Qubits": 16,
+        "Logical 2Q": 60,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W4/T0/L0",
+        "Mean Delta SWAP": -21.75,
+        "Mean Delta 2Q": -65.25,
+        "Mean Delta Depth": -12.5,
+        "Interventions": 180,
+        "FAROS-Safe W/T/L": "W4/T0/L0"
+      },
+      {
+        "Benchmark": "butterfly_n8",
+        "Qubits": 8,
+        "Logical 2Q": 36,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W4/T0/L0",
+        "Mean Delta SWAP": -18.75,
+        "Mean Delta 2Q": -56.25,
+        "Mean Delta Depth": -6.5,
+        "Interventions": 75,
+        "FAROS-Safe W/T/L": "W4/T0/L0"
+      },
+      {
+        "Benchmark": "butterfly_n12",
+        "Qubits": 12,
+        "Logical 2Q": 48,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W4/T0/L0",
+        "Mean Delta SWAP": -19.0,
+        "Mean Delta 2Q": -57.0,
+        "Mean Delta Depth": -4.0,
+        "Interventions": 137,
+        "FAROS-Safe W/T/L": "W4/T0/L0"
+      },
+      {
+        "Benchmark": "butterfly_n16",
+        "Qubits": 16,
+        "Logical 2Q": 72,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W4/T0/L0",
+        "Mean Delta SWAP": -42.0,
+        "Mean Delta 2Q": -126.0,
+        "Mean Delta Depth": -35.25,
+        "Interventions": 219,
+        "FAROS-Safe W/T/L": "W4/T0/L0"
+      },
+      {
+        "Benchmark": "random_matching_n8",
+        "Qubits": 8,
+        "Logical 2Q": 40,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W4/T0/L0",
+        "Mean Delta SWAP": -23.0,
+        "Mean Delta 2Q": -69.0,
+        "Mean Delta Depth": -16.75,
+        "Interventions": 93,
+        "FAROS-Safe W/T/L": "W4/T0/L0"
+      },
+      {
+        "Benchmark": "random_matching_n12",
+        "Qubits": 12,
+        "Logical 2Q": 60,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W4/T0/L0",
+        "Mean Delta SWAP": -28.5,
+        "Mean Delta 2Q": -85.5,
+        "Mean Delta Depth": -10.5,
+        "Interventions": 175,
+        "FAROS-Safe W/T/L": "W4/T0/L0"
+      },
+      {
+        "Benchmark": "random_matching_n16",
+        "Qubits": 16,
+        "Logical 2Q": 80,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W4/T0/L0",
+        "Mean Delta SWAP": -40.0,
+        "Mean Delta 2Q": -120.0,
+        "Mean Delta Depth": -18.75,
+        "Interventions": 246,
+        "FAROS-Safe W/T/L": "W4/T0/L0"
+      },
+      {
+        "Benchmark": "ring_shift_n8",
+        "Qubits": 8,
+        "Logical 2Q": 32,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W0/T0/L4",
+        "Mean Delta SWAP": 0.25,
+        "Mean Delta 2Q": 0.75,
+        "Mean Delta Depth": 15.25,
+        "Interventions": 91,
+        "FAROS-Safe W/T/L": "W0/T4/L0"
+      },
+      {
+        "Benchmark": "ring_shift_n12",
+        "Qubits": 12,
+        "Logical 2Q": 48,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W3/T0/L1",
+        "Mean Delta SWAP": -13.5,
+        "Mean Delta 2Q": -40.5,
+        "Mean Delta Depth": 1.5,
+        "Interventions": 154,
+        "FAROS-Safe W/T/L": "W3/T1/L0"
+      },
+      {
+        "Benchmark": "ring_shift_n16",
+        "Qubits": 16,
+        "Logical 2Q": 64,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W4/T0/L0",
+        "Mean Delta SWAP": -15.0,
+        "Mean Delta 2Q": -45.0,
+        "Mean Delta Depth": 2.0,
+        "Interventions": 216,
+        "FAROS-Safe W/T/L": "W4/T0/L0"
+      },
+      {
+        "Benchmark": "rotating_bipartite_n8",
+        "Qubits": 8,
+        "Logical 2Q": 32,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W4/T0/L0",
+        "Mean Delta SWAP": -8.75,
+        "Mean Delta 2Q": -26.25,
+        "Mean Delta Depth": 8.25,
+        "Interventions": 68,
+        "FAROS-Safe W/T/L": "W4/T0/L0"
+      },
+      {
+        "Benchmark": "rotating_bipartite_n12",
+        "Qubits": 12,
+        "Logical 2Q": 48,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W3/T0/L1",
+        "Mean Delta SWAP": -29.25,
+        "Mean Delta 2Q": -87.75,
+        "Mean Delta Depth": -27.25,
+        "Interventions": 139,
+        "FAROS-Safe W/T/L": "W3/T1/L0"
+      },
+      {
+        "Benchmark": "rotating_bipartite_n16",
+        "Qubits": 16,
+        "Logical 2Q": 64,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W4/T0/L0",
+        "Mean Delta SWAP": -19.25,
+        "Mean Delta 2Q": -57.75,
+        "Mean Delta Depth": 5.75,
+        "Interventions": 202,
+        "FAROS-Safe W/T/L": "W4/T0/L0"
+      }
+    ],
+    "supplementary_qasmbench_benchmarks": [
+      {
+        "Benchmark": "hs4_n4",
+        "Qubits": 4,
+        "Logical 2Q": 4,
+        "Active / 4": 2,
+        "FAROS W/T/L": "W1/T2/L1",
+        "Mean Delta SWAP": 0.0,
+        "Mean Delta 2Q": 0.0,
+        "Mean Delta Depth": 0.5,
+        "Interventions": 4,
+        "FAROS-Safe W/T/L": "W1/T3/L0"
+      },
+      {
+        "Benchmark": "qec_en_n5",
+        "Qubits": 5,
+        "Logical 2Q": 10,
+        "Active / 4": 0,
+        "FAROS W/T/L": "W0/T4/L0",
+        "Mean Delta SWAP": "",
+        "Mean Delta 2Q": "",
+        "Mean Delta Depth": "",
+        "Interventions": 0,
+        "FAROS-Safe W/T/L": "W0/T4/L0"
+      },
+      {
+        "Benchmark": "qaoa_n6",
+        "Qubits": 6,
+        "Logical 2Q": 54,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W4/T0/L0",
+        "Mean Delta SWAP": -2.25,
+        "Mean Delta 2Q": -6.75,
+        "Mean Delta Depth": -11.5,
+        "Interventions": 33,
+        "FAROS-Safe W/T/L": "W4/T0/L0"
+      },
+      {
+        "Benchmark": "sat_n7",
+        "Qubits": 7,
+        "Logical 2Q": 60,
+        "Active / 4": 0,
+        "FAROS W/T/L": "W0/T4/L0",
+        "Mean Delta SWAP": "",
+        "Mean Delta 2Q": "",
+        "Mean Delta Depth": "",
+        "Interventions": 0,
+        "FAROS-Safe W/T/L": "W0/T4/L0"
+      },
+      {
+        "Benchmark": "dnn_n8",
+        "Qubits": 8,
+        "Logical 2Q": 192,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W4/T0/L0",
+        "Mean Delta SWAP": -0.25,
+        "Mean Delta 2Q": -0.75,
+        "Mean Delta Depth": -50.25,
+        "Interventions": 72,
+        "FAROS-Safe W/T/L": "W4/T0/L0"
+      },
+      {
+        "Benchmark": "adder_n10",
+        "Qubits": 10,
+        "Logical 2Q": 65,
+        "Active / 4": 0,
+        "FAROS W/T/L": "W0/T4/L0",
+        "Mean Delta SWAP": "",
+        "Mean Delta 2Q": "",
+        "Mean Delta Depth": "",
+        "Interventions": 0,
+        "FAROS-Safe W/T/L": "W0/T4/L0"
+      },
+      {
+        "Benchmark": "ising_n10",
+        "Qubits": 10,
+        "Logical 2Q": 90,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W2/T0/L2",
+        "Mean Delta SWAP": 1.0,
+        "Mean Delta 2Q": 3.0,
+        "Mean Delta Depth": -17.0,
+        "Interventions": 135,
+        "FAROS-Safe W/T/L": "W2/T2/L0"
+      },
+      {
+        "Benchmark": "qf21_n15",
+        "Qubits": 15,
+        "Logical 2Q": 115,
+        "Active / 4": 3,
+        "FAROS W/T/L": "W3/T1/L0",
+        "Mean Delta SWAP": -2.0,
+        "Mean Delta 2Q": -6.0,
+        "Mean Delta Depth": -3.0,
+        "Interventions": 3,
+        "FAROS-Safe W/T/L": "W3/T1/L0"
+      },
+      {
+        "Benchmark": "dnn_n16",
+        "Qubits": 16,
+        "Logical 2Q": 384,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W1/T0/L3",
+        "Mean Delta SWAP": 4.75,
+        "Mean Delta 2Q": 14.25,
+        "Mean Delta Depth": -42.0,
+        "Interventions": 855,
+        "FAROS-Safe W/T/L": "W1/T3/L0"
+      },
+      {
+        "Benchmark": "qec9xz_n17",
+        "Qubits": 17,
+        "Logical 2Q": 32,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W4/T0/L0",
+        "Mean Delta SWAP": -10.0,
+        "Mean Delta 2Q": -30.0,
+        "Mean Delta Depth": -37.0,
+        "Interventions": 57,
+        "FAROS-Safe W/T/L": "W4/T0/L0"
+      },
+      {
+        "Benchmark": "bv_n19",
+        "Qubits": 19,
+        "Logical 2Q": 18,
+        "Active / 4": 0,
+        "FAROS W/T/L": "W0/T4/L0",
+        "Mean Delta SWAP": "",
+        "Mean Delta 2Q": "",
+        "Mean Delta Depth": "",
+        "Interventions": 0,
+        "FAROS-Safe W/T/L": "W0/T4/L0"
+      },
+      {
+        "Benchmark": "qram_n20",
+        "Qubits": 20,
+        "Logical 2Q": 136,
+        "Active / 4": 3,
+        "FAROS W/T/L": "W3/T1/L0",
+        "Mean Delta SWAP": 0.0,
+        "Mean Delta 2Q": 0.0,
+        "Mean Delta Depth": -2.333,
+        "Interventions": 4,
+        "FAROS-Safe W/T/L": "W3/T1/L0"
+      },
+      {
+        "Benchmark": "cat_state_n22",
+        "Qubits": 22,
+        "Logical 2Q": 21,
+        "Active / 4": 0,
+        "FAROS W/T/L": "W0/T4/L0",
+        "Mean Delta SWAP": "",
+        "Mean Delta 2Q": "",
+        "Mean Delta Depth": "",
+        "Interventions": 0,
+        "FAROS-Safe W/T/L": "W0/T4/L0"
+      },
+      {
+        "Benchmark": "ising_n26",
+        "Qubits": 26,
+        "Logical 2Q": 50,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W3/T0/L1",
+        "Mean Delta SWAP": -1.0,
+        "Mean Delta 2Q": -3.0,
+        "Mean Delta Depth": 19.5,
+        "Interventions": 118,
+        "FAROS-Safe W/T/L": "W3/T1/L0"
+      },
+      {
+        "Benchmark": "wstate_n27",
+        "Qubits": 27,
+        "Logical 2Q": 52,
+        "Active / 4": 4,
+        "FAROS W/T/L": "W3/T0/L1",
+        "Mean Delta SWAP": -12.75,
+        "Mean Delta 2Q": -38.25,
+        "Mean Delta Depth": -21.5,
+        "Interventions": 75,
+        "FAROS-Safe W/T/L": "W3/T1/L0"
+      }
+    ]
+  },
+  "figures": {
+    "active_case_delta_scatter": {
+      "active_cases": 96,
+      "png": "results\\publication\\final\\active_case_delta_scatter.png",
+      "pdf": "results\\publication\\final\\active_case_delta_scatter.pdf"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "description": "Machine-specific private filesystem paths were removed from public metadata copies. Original scientific values and source fingerprints were retained.",
+  "files": [
+    {
+      "file": "results/recorded/runtime_validation/full_20261126T101020605466Z/metadata.json",
+      "original_sha256": "98fbd7bd5dee7bd836ed0c523db24a01be4da54be7a0a9372e152cdf8302e8fc",
+      "public_sha256": "a7020cd9b68d7c55a3a15dce441e4cb044384b69acdfb7f4519fd9a83070a512",
+      "sanitized_fields": [
+        "snapshot_provenance.repository",
+        "snapshot_provenance.snapshot",
+        "python_executable"
+      ]
+    },
+    {
+      "file": "results/recorded/block_size_sensitivity/full_20261126T105055169992Z/metadata.json",
+      "original_sha256": "0e329247e3a78338f5a05ed54dde125db7dc9029651237f0bc0e2f401e9f718b",
+      "public_sha256": "b5c5e78bafbc143ba95f77cac06cc1a4f77aabaa0a3f4346684d2f90ae180000",
+      "sanitized_fields": [
+        "provenance.repository",
+        "provenance.snapshot"
+      ]
+    },
+    {
+      "file": "results/recorded/weight_sensitivity/full_20261126T123134149348Z/metadata.json",
+      "original_sha256": "b9ae704c0edc30109e15cbe8a4bcb73c210958a295c05e0263effb4b1bda13fc",
+      "public_sha256": "dace036fb37bca614eee408024b308604123f260c296a2a4a641e0d2c55e57cd",
+      "sanitized_fields": [
+        "provenance.repository",
+        "provenance.snapshot"
+      ]
+    },
+    {
+      "file": "results/recorded/benchmark_scalability/full_20261127T064450152026Z/metadata.json",
+      "original_sha256": "01b4f9ff8094b61dc13c1a7e9b0d461de1231c2e4d4de4f6bc2e0173574b83f7",
+      "public_sha256": "69fb2f6c8e5e5595cb228c14ba848641974847f888e5ed987f2d39f2bd92005c",
+      "sanitized_fields": [
+        "provenance.repository",
+        "provenance.snapshot"
+      ]
+    }
+  ]
+}

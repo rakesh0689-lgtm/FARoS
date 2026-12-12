@@ -1,0 +1,165 @@
+{
+  "status": "complete",
+  "mode": "full",
+  "cases": 120,
+  "repeats": 4,
+  "block_size": 2,
+  "configurations": {
+    "staged_baseline": [
+      1.0,
+      0.5,
+      0.25,
+      0.25
+    ],
+    "reference": [
+      1.0,
+      0.5,
+      0.25,
+      0.25
+    ],
+    "distance_half": [
+      0.5,
+      0.5,
+      0.25,
+      0.25
+    ],
+    "distance_double": [
+      2.0,
+      0.5,
+      0.25,
+      0.25
+    ],
+    "distance_zero": [
+      0.0,
+      0.5,
+      0.25,
+      0.25
+    ],
+    "future_half": [
+      1.0,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "future_double": [
+      1.0,
+      1.0,
+      0.25,
+      0.25
+    ],
+    "future_zero": [
+      1.0,
+      0.0,
+      0.25,
+      0.25
+    ],
+    "error_half": [
+      1.0,
+      0.5,
+      0.125,
+      0.25
+    ],
+    "error_double": [
+      1.0,
+      0.5,
+      0.5,
+      0.25
+    ],
+    "error_zero": [
+      1.0,
+      0.5,
+      0.0,
+      0.25
+    ],
+    "duration_half": [
+      1.0,
+      0.5,
+      0.25,
+      0.125
+    ],
+    "duration_double": [
+      1.0,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "duration_zero": [
+      1.0,
+      0.5,
+      0.25,
+      0.0
+    ],
+    "distance_only": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "warmups": 1,
+  "order": "cyclic rotation with alternating reversal",
+  "provenance": {
+    "repository": "<original-development-repository>",
+    "snapshot": "<original-temporary-snapshot>",
+    "scheduler_commit": "8d3d8a58e6f21ea9b1d58fa48b246d3ef917b793",
+    "runner_commit": "9abbd04b97df8bcf34f9e0f3d924d13227eb07e8",
+    "scheduler_sha256": "c123163aa76a6b51b1fa316ce19378bc387721d59c3495b3395b38807d1dabd2",
+    "reference_sha256": "02db2c12ac001c505bd9d2f980b8f862ccc173491e28c3b2c5527da2cfae37f0",
+    "runtime_support_sha256": "37383ef38d2629062bf0968fe2a86f19d6d6bb51b69e3d100f0a30a365a8be1b",
+    "worker_sha256": "00a48e32d078b4be35f121371f600bd4433a2fa78b66011481ae5efbf098f821",
+    "input_files": {
+      "benchmarks/derived/qasmbench_o1_lowered/manifest.json": "3303e76f2cb023660f4d08b078ed3d774e1f6364e3f15491828b4a8c4fb59b4c",
+      "benchmarks/derived/qasmbench_o1_lowered/hs4_n4.qasm": "968214609de2e25169940e054e5b5e8ab9374abb6205a7b7abc0b8ab844ef286",
+      "benchmarks/derived/qasmbench_o1_lowered/qaoa_n6.qasm": "482ed0c2781aeef6f9f5712c782ea14f988cc976e384f91461190ab3a041a370",
+      "benchmarks/derived/qasmbench_o1_lowered/dnn_n8.qasm": "895e7fb96d3b269622e1e79e410aa0f81db964065b78b409c688865922e3b6df",
+      "benchmarks/derived/qasmbench_o1_lowered/ising_n10.qasm": "3408460c0fd86c2c27db508c99826afcdf3b808acff5bd3b988c482c3f0a3522",
+      "benchmarks/derived/qasmbench_o1_lowered/adder_n10.qasm": "ad6806821b0db4e7ad0c2ba77746c18182d69a1a1062c5e0661f0804604715b6",
+      "benchmarks/derived/qasmbench_o1_lowered/sat_n7.qasm": "9050c1723f4056e7f6455ade14bcd2c8a5d6922025cabf015048de08c9b9deb0",
+      "benchmarks/derived/qasmbench_o1_lowered/qec_en_n5.qasm": "db7c9dd3d91e175f851092dd8a5cb6885e66b04adab2d93c4773499a7186219d",
+      "benchmarks/derived/qasmbench_o1_lowered/qf21_n15.qasm": "c6d52a059f5fc2c7d72aeef4c839d4c22c7bef4dcc34689194a041d11b9996b8",
+      "benchmarks/derived/qasmbench_o1_lowered/bv_n19.qasm": "c1c897d6b1a5e3d75b6e9071d1f5f31106a510caa0a793829bdaca3322127c06",
+      "benchmarks/derived/qasmbench_o1_lowered/dnn_n16.qasm": "7da88cb8a5d25cebb13f00d30ecb427f7e0b7e78dda553b00b80d2675d3c263d",
+      "benchmarks/derived/qasmbench_o1_lowered/qec9xz_n17.qasm": "4ea5b89930a2175d4b9117c6bdeb504cad6967d7aaaa9fd5c74e601ba0f2a95f",
+      "benchmarks/derived/qasmbench_o1_lowered/qram_n20.qasm": "fa8e596da109c96af171ca14a3af7e0cae04e9cc4785b78460ef060e4cdee0cf",
+      "benchmarks/derived/qasmbench_o1_lowered/cat_state_n22.qasm": "3f08d6cd5d16298ef24e050097016df11eb30fda496d72118f2adff41f232a9b",
+      "benchmarks/derived/qasmbench_o1_lowered/ising_n26.qasm": "9a755641f5b6906136294421c086db3a9c73b5fa7267608e4f8ba6e0d72c4597",
+      "benchmarks/derived/qasmbench_o1_lowered/wstate_n27.qasm": "04d390240b4fb75a01ee27eaf82d6ef9a9b04091f7c68a667fa04c8a9757ba0a"
+    }
+  },
+  "qiskit": "2.5.2",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.18363-SP0",
+  "processor": "Intel64 Family 6 Model 60 Stepping 3, GenuineIntel",
+  "logical_cpu_count": 4,
+  "thread_environment": {
+    "OMP_NUM_THREADS": null,
+    "RAYON_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "QISKIT_PARALLEL": null,
+    "PYTHONHASHSEED": "0",
+    "QISKIT_NUM_PROCS": null
+  },
+  "backend_qubits": 27,
+  "backend_seed": 12345,
+  "routing_method": "sabre",
+  "optimization_level": 0,
+  "seed": 7,
+  "score_config": {
+    "distance_weight": 1.0,
+    "future_weight": 0.5,
+    "error_weight": 0.25,
+    "duration_weight": 0.25,
+    "lookahead": 2,
+    "discount": 0.5
+  },
+  "block_semantics": {
+    "literal": "maximum logical operations per block",
+    "expanded": "maximum logical two-qubit interactions per block"
+  },
+  "caveat": "Zero weights remove weighted-score contributions only; native descriptor-based tie-break and eligibility remain unchanged. No scheduler patches.",
+  "timing_boundary": "Prepared inputs to routing metrics; excludes fresh input copy, hardware construction, validation, observer and IO",
+  "depth_definition": "sum of committed routed block depths; not whole-circuit depth",
+  "completed_trials": 7200,
+  "completed_case_conditions": 1800
+}

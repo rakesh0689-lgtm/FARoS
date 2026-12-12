@@ -1,0 +1,108 @@
+{
+  "description": "Public copies of recorded IBM Quantum experimental evidence. Administrative job identifiers are excluded.",
+  "files": [
+    {
+      "file": "hardware_evidence_consolidated.json",
+      "original_sha256": "55ae79c37325e0d53bdf6e82b7255b4dd3d3a29f50fa4033e5da379922fa776b",
+      "public_sha256": "55ae79c37325e0d53bdf6e82b7255b4dd3d3a29f50fa4033e5da379922fa776b",
+      "removed_fields": []
+    },
+    {
+      "file": "ideal_references.json",
+      "original_sha256": "6455d71dcdabf7f319bb65f37a84b74f71847d838331d75bb6372a0222b34fe1",
+      "public_sha256": "6455d71dcdabf7f319bb65f37a84b74f71847d838331d75bb6372a0222b34fe1",
+      "removed_fields": []
+    },
+    {
+      "file": "pilot_raw_results.json",
+      "original_sha256": "61ca4b49848bd517fb382c2bef258fec92a7c44bf68f9ddf2f07c98763724655",
+      "public_sha256": "b5a291130ccb753d5904e6b65907235e6791847a4fcf7697d092b9d180884c86",
+      "removed_fields": [
+        "job_id"
+      ]
+    },
+    {
+      "file": "final_raw_results.json",
+      "original_sha256": "c56664a411dee6021d26cb77147e046d2891bdc9c5e5c412b0ba12bce8fad5a2",
+      "public_sha256": "91153ea6c0ab24d363a59ac0f112b9f70e8f29bceffe4f8f90b06223b844e140",
+      "removed_fields": [
+        "job_id",
+        "pilot_job_id"
+      ]
+    },
+    {
+      "file": "pilot_analysis.json",
+      "original_sha256": "7cad7bcfa424360044d12f7ed85c379cd33deceba723d57f2cf1bf774aa20661",
+      "public_sha256": "b86563a6ca82241a792a58835694080388c4d917c45d7ca61304b155f93c6bb2",
+      "removed_fields": [
+        "job_id"
+      ]
+    },
+    {
+      "file": "final_analysis.json",
+      "original_sha256": "3ce1405e2ce9628802c0ac9325d3acfdb7d05cb06a7d41a6f349ef5e1c423d1a",
+      "public_sha256": "e8700966f1b914a2364c220c44c48672fb34292dbc56124fadd2e3f66e81c235",
+      "removed_fields": [
+        "job_id",
+        "pilot_job_id"
+      ]
+    },
+    {
+      "file": "execution_manifest.json",
+      "original_sha256": "94d369cb5803d78056a9afbcdcff360342b40d178cfdd475b2dbd1fcf9e9bf55",
+      "public_sha256": "fb30873dd25278a69b755120368d65689ef5695aee7018354c9f986979643278",
+      "removed_fields": [
+        "pending_jobs_at_preparation"
+      ]
+    },
+    {
+      "file": "publication/hardware_publication_summary.json",
+      "original_sha256": "fa255a116e937527325b6977822bfd1ea35b8471bb6f522eaea1031ed2c1679f",
+      "public_sha256": "fa255a116e937527325b6977822bfd1ea35b8471bb6f522eaea1031ed2c1679f",
+      "removed_fields": []
+    },
+    {
+      "file": "hardware_evidence_consolidated.csv",
+      "original_sha256": "98b07236d2ae6ec9105093250a3d1b7867fe8ac1324031f30b43f8eb119b015c",
+      "public_sha256": "98b07236d2ae6ec9105093250a3d1b7867fe8ac1324031f30b43f8eb119b015c",
+      "removed_fields": []
+    },
+    {
+      "file": "publication/hardware_results_table.csv",
+      "original_sha256": "d30d2351dd279787aae9b75b760f6d5642cd2a0160c19f28b686b22d9f3a7782",
+      "public_sha256": "d30d2351dd279787aae9b75b760f6d5642cd2a0160c19f28b686b22d9f3a7782",
+      "removed_fields": []
+    },
+    {
+      "file": "publication/hardware_results_table.md",
+      "original_sha256": "17fb27890e305281689d52f6dbd45cef023cc2a3f9e4fc0130bb3ae944c2bea4",
+      "public_sha256": "17fb27890e305281689d52f6dbd45cef023cc2a3f9e4fc0130bb3ae944c2bea4",
+      "removed_fields": []
+    },
+    {
+      "file": "publication/hardware_validation_two_panel.pdf",
+      "original_sha256": "e8e8c8d4062c98ff31e60090ab99615c61a1d5811f297dd69d502c557bee6883",
+      "public_sha256": "e8e8c8d4062c98ff31e60090ab99615c61a1d5811f297dd69d502c557bee6883",
+      "removed_fields": []
+    },
+    {
+      "file": "publication/hardware_validation_two_panel.png",
+      "original_sha256": "3da1a971c2298ab0524e04f34796e66e1761457907940a556876d0ffaf9e0c12",
+      "public_sha256": "3da1a971c2298ab0524e04f34796e66e1761457907940a556876d0ffaf9e0c12",
+      "removed_fields": []
+    },
+    {
+      "file": "publication/hardware_fidelity_improvement_ci.png",
+      "original_sha256": "2ee600ee8d20996ce89e351b7f9a49de2f649d740428a2588e417a9599abd666",
+      "public_sha256": "2ee600ee8d20996ce89e351b7f9a49de2f649d740428a2588e417a9599abd666",
+      "removed_fields": []
+    }
+  ],
+  "excluded": [
+    "pilot_submission.json",
+    "final_submission.json",
+    "pilot_dry_run.json",
+    "final_dry_run.json",
+    "QPY files pending metadata review"
+  ]
+}

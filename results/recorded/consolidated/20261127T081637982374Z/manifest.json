@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "runs": {
+    "runtime_validation": {
+      "path": "results\\date_revision\\runtime_validation\\full_20261126T101020605466Z",
+      "files": {
+        "metadata.json": "c285574f29950f432ec38b3c2dcbc3bf165d73192de06fda74a323aaa983d559",
+        "trials.csv": "4cc822d625c64ba77c8343991189e88db9677faecf197d443285648e685b1a26",
+        "case_summary.csv": "5ade46b6c60600b69ab987151214c31946df6cd39c48796878fdcfb4472c79eb",
+        "population_summary.json": "14291d33f5876c0f3ec8178bb8a8cc8926a352c35de9cc2c9fbbb81f3576eaf6"
+      }
+    },
+    "block_size_sensitivity": {
+      "path": "results\\date_revision\\block_size_sensitivity\\full_20261126T105055169992Z",
+      "files": {
+        "metadata.json": "5f7fd1528ae68e7d32a4b99cbf96ed63f1908166db337bf27a83a51375af23db",
+        "trials.csv": "4112e2fc42885ffc8573b621bcb7f94ccdccd527c8620ee94a4c7a959786686e",
+        "case_summary.csv": "81bab161a8718be30ef692c225193696ae3f74806a4745940e90c3f31ed8d11f",
+        "population_summary.json": "eaf5337c1af0fdc566598e154eddad981e713e262201da4b46fb6fc3723fcfb4"
+      }
+    },
+    "weight_sensitivity": {
+      "path": "results\\date_revision\\weight_sensitivity\\full_20261126T123134149348Z",
+      "files": {
+        "metadata.json": "46e8da3f6f933521d94ff758ce1d565cafc9484c487179c8637beb3305875a7c",
+        "trials.csv": "b4c57553c72b9b6ca8d5d120b67e875eb046b0535da754a2c2a79e4e3386a075",
+        "case_summary.csv": "15c6a642a0d8c1322d105c4668e879ffc3fcde21f759661f24abda8546d8e364",
+        "population_summary.json": "392a34705ba533de541d6f4360e103ea7b2d7f90083363c7495041cf28a40dde"
+      }
+    },
+    "benchmark_scalability": {
+      "path": "results\\date_revision\\benchmark_scalability\\full_20261127T064450152026Z",
+      "files": {
+        "metadata.json": "5ed34ce6777cda812b2739fa1483add25f3bd39af47484734e83ca4ecff65391",
+        "trials.csv": "cebbd561d4d464ee6de4f35cdec5ac6cb8de03bc4954f35addc5090349193256",
+        "case_summary.csv": "657a827131943055220b4234c623da8ac9a098c81ebea39b17dc60665169494e",
+        "population_summary.json": "3df6f8883dfb15384b05628d35bc3a92aa704c9cbe213404bb956b175d6bd122"
+      }
+    }
+  },
+  "trial_counts": {
+    "runtime_validation": 1920,
+    "block_size_sensitivity": 3840,
+    "weight_sensitivity": 7200,
+    "benchmark_scalability": 896
+  },
+  "total_trials": 13856,
+  "reference_sha256": "02db2c12ac001c505bd9d2f980b8f862ccc173491e28c3b2c5527da2cfae37f0",
+  "consolidator_sha256": "81b271008831d64581a2dca8906d123ad6eeb13bbb1822492f11a37ceecae1fe"
+}

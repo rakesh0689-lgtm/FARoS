@@ -1,0 +1,4 @@
+method,experiments,duration_better_error_tie,duration_tie_error_tie,duration_worse_error_tie
+Pareto Criticality + Duration,45,2,35,8
+Full Local Pareto,45,1,36,8
+Projected Pareto,45,0,33,12

@@ -1,0 +1,901 @@
+{
+  "experiment": "qasmbench_pareto_schedule_dependent_crosstalk",
+  "scenario": "location_tradeoff_resource_crosstalk",
+  "benchmarks": [
+    "hs4_n4",
+    "qaoa_n6",
+    "dnn_n8",
+    "ising_n10",
+    "adder_n10",
+    "sat_n7",
+    "qec_en_n5",
+    "qf21_n15",
+    "bv_n19",
+    "dnn_n16",
+    "qec9xz_n17",
+    "qram_n20",
+    "cat_state_n22",
+    "ising_n26",
+    "wstate_n27"
+  ],
+  "full_local_objectives": [
+    "criticality",
+    "duration",
+    "error",
+    "resource"
+  ],
+  "crosstalk_pareto_objectives": [
+    "criticality",
+    "duration",
+    "error",
+    "resource",
+    "crosstalk"
+  ],
+  "materialization": "existing_greedy_parallel_materialization",
+  "aggregate": {
+    "benchmarks": 15,
+    "duration_vs_full": {
+      "better": 5,
+      "tie": 3,
+      "worse": 7
+    },
+    "error_vs_full": {
+      "better": 11,
+      "tie": 4,
+      "worse": 0
+    },
+    "crosstalk_vs_full": {
+      "better": 13,
+      "tie": 2,
+      "worse": 0
+    },
+    "mean_duration_change_vs_full_percent": 0.04297187260817133,
+    "median_duration_change_vs_full_percent": 0.0,
+    "mean_error_change_vs_full_percent": -1.0407387293711416,
+    "median_error_change_vs_full_percent": -0.4113052429387689,
+    "mean_crosstalk_change_vs_full_percent": -7.387317271770154,
+    "median_crosstalk_change_vs_full_percent": -5.714285714285719
+  },
+  "results": [
+    {
+      "benchmark": "hs4_n4",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 28,
+          "num_layers": 20,
+          "total_duration": 1.5027999999999998e-06,
+          "parallel_operations": 8,
+          "average_layer_utilization": 1.4,
+          "accumulated_error": 0.1799214547882605,
+          "scheduling_time": 0.0009178002364933491,
+          "total_crosstalk": 0.099,
+          "num_schedule_layers": 20
+        },
+        "Full Local Pareto": {
+          "num_operations": 28,
+          "num_layers": 20,
+          "total_duration": 1.5091999999999999e-06,
+          "parallel_operations": 8,
+          "average_layer_utilization": 1.4,
+          "accumulated_error": 0.18488915315039045,
+          "scheduling_time": 0.001430000178515911,
+          "total_crosstalk": 0.105,
+          "num_schedule_layers": 20
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 28,
+          "num_layers": 20,
+          "total_duration": 1.4995999999999998e-06,
+          "parallel_operations": 8,
+          "average_layer_utilization": 1.4,
+          "accumulated_error": 0.18399932246780792,
+          "scheduling_time": 0.0024387002922594547,
+          "total_crosstalk": 0.104,
+          "num_schedule_layers": 20
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": 0.4258717061485266,
+          "error_percent": 2.761037235929514,
+          "crosstalk_percent": 6.060606060606052
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": -0.2129358530742633,
+          "error_percent": 2.2664710466833684,
+          "crosstalk_percent": 5.05050505050504
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": -0.6360985952822745,
+          "error_percent": -0.4812779264875156,
+          "crosstalk_percent": -0.9523809523809533
+        }
+      }
+    },
+    {
+      "benchmark": "qaoa_n6",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 270,
+          "num_layers": 116,
+          "total_duration": 1.7499799999999998e-05,
+          "parallel_operations": 154,
+          "average_layer_utilization": 2.3275862068965516,
+          "accumulated_error": 0.9784213077191765,
+          "scheduling_time": 0.018331400118768215,
+          "total_crosstalk": 2.71,
+          "num_schedule_layers": 116
+        },
+        "Full Local Pareto": {
+          "num_operations": 270,
+          "num_layers": 125,
+          "total_duration": 1.7687799999999997e-05,
+          "parallel_operations": 145,
+          "average_layer_utilization": 2.16,
+          "accumulated_error": 0.9743629526956172,
+          "scheduling_time": 0.024286699946969748,
+          "total_crosstalk": 2.5380000000000003,
+          "num_schedule_layers": 125
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 270,
+          "num_layers": 126,
+          "total_duration": 1.7709599999999997e-05,
+          "parallel_operations": 144,
+          "average_layer_utilization": 2.142857142857143,
+          "accumulated_error": 0.9703553467859272,
+          "scheduling_time": 0.02250489965081215,
+          "total_crosstalk": 2.395,
+          "num_schedule_layers": 126
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": 1.0742979919770448,
+          "error_percent": -0.41478604273447,
+          "crosstalk_percent": -6.346863468634675
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": 1.1988708442382157,
+          "error_percent": -0.8243852489324938,
+          "crosstalk_percent": -11.62361623616236
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": 0.12324879295333717,
+          "error_percent": -0.4113052429387689,
+          "crosstalk_percent": -5.634357762017346
+        }
+      }
+    },
+    {
+      "benchmark": "dnn_n8",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 1008,
+          "num_layers": 238,
+          "total_duration": 5.88482e-05,
+          "parallel_operations": 770,
+          "average_layer_utilization": 4.235294117647059,
+          "accumulated_error": 0.9999999999971854,
+          "scheduling_time": 0.18441510014235973,
+          "total_crosstalk": 22.438000000000002,
+          "num_schedule_layers": 238
+        },
+        "Full Local Pareto": {
+          "num_operations": 1008,
+          "num_layers": 236,
+          "total_duration": 5.8799e-05,
+          "parallel_operations": 772,
+          "average_layer_utilization": 4.271186440677966,
+          "accumulated_error": 0.9999999999977175,
+          "scheduling_time": 0.09404490003362298,
+          "total_crosstalk": 22.647000000000002,
+          "num_schedule_layers": 236
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 1008,
+          "num_layers": 241,
+          "total_duration": 5.8934199999999996e-05,
+          "parallel_operations": 767,
+          "average_layer_utilization": 4.182572614107884,
+          "accumulated_error": 0.9999999999927138,
+          "scheduling_time": 0.1137856999412179,
+          "total_crosstalk": 21.497,
+          "num_schedule_layers": 241
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": -0.08360493608980303,
+          "error_percent": 5.321298957043353e-11,
+          "crosstalk_percent": 0.9314555664497709
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": 0.14613870942526508,
+          "error_percent": -4.471534253992866e-10,
+          "crosstalk_percent": -4.19377841162315
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": 0.2299358832633179,
+          "error_percent": -5.003664149694538e-10,
+          "crosstalk_percent": -5.07793526736434
+        }
+      }
+    },
+    {
+      "benchmark": "ising_n10",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 480,
+          "num_layers": 141,
+          "total_duration": 2.7751e-05,
+          "parallel_operations": 339,
+          "average_layer_utilization": 3.404255319148936,
+          "accumulated_error": 0.9999426384399416,
+          "scheduling_time": 0.029863299801945686,
+          "total_crosstalk": 7.809,
+          "num_schedule_layers": 141
+        },
+        "Full Local Pareto": {
+          "num_operations": 480,
+          "num_layers": 141,
+          "total_duration": 2.7767399999999998e-05,
+          "parallel_operations": 339,
+          "average_layer_utilization": 3.404255319148936,
+          "accumulated_error": 0.9999391681845992,
+          "scheduling_time": 0.04186900006607175,
+          "total_crosstalk": 7.751,
+          "num_schedule_layers": 141
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 480,
+          "num_layers": 142,
+          "total_duration": 2.77554e-05,
+          "parallel_operations": 338,
+          "average_layer_utilization": 3.380281690140845,
+          "accumulated_error": 0.9998942309032451,
+          "scheduling_time": 0.05877919960767031,
+          "total_crosstalk": 7.205,
+          "num_schedule_layers": 142
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": 0.05909696947857263,
+          "error_percent": -0.000347045441309854,
+          "crosstalk_percent": -0.7427327442694305
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": 0.0158552844942506,
+          "error_percent": -0.004841031358754791,
+          "crosstalk_percent": -7.734665129978231
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": -0.043216145551975366,
+          "error_percent": -0.004494001513672322,
+          "crosstalk_percent": -7.044252354534902
+        }
+      }
+    },
+    {
+      "benchmark": "adder_n10",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 14,
+          "num_layers": 10,
+          "total_duration": 4.083199999999999e-06,
+          "parallel_operations": 4,
+          "average_layer_utilization": 1.4,
+          "accumulated_error": 0.20084212461527995,
+          "scheduling_time": 0.001528499647974968,
+          "total_crosstalk": 0.054,
+          "num_schedule_layers": 10
+        },
+        "Full Local Pareto": {
+          "num_operations": 14,
+          "num_layers": 11,
+          "total_duration": 4.1037999999999996e-06,
+          "parallel_operations": 3,
+          "average_layer_utilization": 1.2727272727272727,
+          "accumulated_error": 0.20084212461527995,
+          "scheduling_time": 0.0013047000393271446,
+          "total_crosstalk": 0.035,
+          "num_schedule_layers": 11
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 14,
+          "num_layers": 11,
+          "total_duration": 4.1037999999999996e-06,
+          "parallel_operations": 3,
+          "average_layer_utilization": 1.2727272727272727,
+          "accumulated_error": 0.20084212461527995,
+          "scheduling_time": 0.0014133001677691936,
+          "total_crosstalk": 0.035,
+          "num_schedule_layers": 11
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": 0.5045062695924833,
+          "error_percent": 0.0,
+          "crosstalk_percent": -35.18518518518518
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": 0.5045062695924833,
+          "error_percent": 0.0,
+          "crosstalk_percent": -35.18518518518518
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0
+        }
+      }
+    },
+    {
+      "benchmark": "sat_n7",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 40,
+          "num_layers": 26,
+          "total_duration": 5.675e-06,
+          "parallel_operations": 14,
+          "average_layer_utilization": 1.5384615384615385,
+          "accumulated_error": 0.3486750095775333,
+          "scheduling_time": 0.0012023001909255981,
+          "total_crosstalk": 0.211,
+          "num_schedule_layers": 26
+        },
+        "Full Local Pareto": {
+          "num_operations": 40,
+          "num_layers": 26,
+          "total_duration": 5.675e-06,
+          "parallel_operations": 14,
+          "average_layer_utilization": 1.5384615384615385,
+          "accumulated_error": 0.34933894942505883,
+          "scheduling_time": 0.0017727003432810307,
+          "total_crosstalk": 0.219,
+          "num_schedule_layers": 26
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 40,
+          "num_layers": 27,
+          "total_duration": 5.6924e-06,
+          "parallel_operations": 13,
+          "average_layer_utilization": 1.4814814814814814,
+          "accumulated_error": 0.33666927160071947,
+          "scheduling_time": 0.0024296999908983707,
+          "total_crosstalk": 0.199,
+          "num_schedule_layers": 27
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": 0.0,
+          "error_percent": 0.19041796208165435,
+          "crosstalk_percent": 3.7914691943128
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": 0.30660792951541915,
+          "error_percent": -3.443245901494455,
+          "crosstalk_percent": -5.687203791469186
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": 0.30660792951541915,
+          "error_percent": -3.6267578651596364,
+          "crosstalk_percent": -9.132420091324196
+        }
+      }
+    },
+    {
+      "benchmark": "qec_en_n5",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 25,
+          "num_layers": 19,
+          "total_duration": 3.1752e-06,
+          "parallel_operations": 6,
+          "average_layer_utilization": 1.3157894736842106,
+          "accumulated_error": 0.19729050587284158,
+          "scheduling_time": 0.0006852997466921806,
+          "total_crosstalk": 0.061,
+          "num_schedule_layers": 19
+        },
+        "Full Local Pareto": {
+          "num_operations": 25,
+          "num_layers": 20,
+          "total_duration": 3.1989999999999998e-06,
+          "parallel_operations": 5,
+          "average_layer_utilization": 1.25,
+          "accumulated_error": 0.20461675725955408,
+          "scheduling_time": 0.0009650997817516327,
+          "total_crosstalk": 0.07,
+          "num_schedule_layers": 20
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 25,
+          "num_layers": 20,
+          "total_duration": 3.1931999999999998e-06,
+          "parallel_operations": 5,
+          "average_layer_utilization": 1.25,
+          "accumulated_error": 0.2013819003285341,
+          "scheduling_time": 0.001492300070822239,
+          "total_crosstalk": 0.066,
+          "num_schedule_layers": 20
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": 0.7495590828924059,
+          "error_percent": 3.7134333222473686,
+          "crosstalk_percent": 14.754098360655751
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": 0.5668934240362704,
+          "error_percent": 2.073791862204211,
+          "crosstalk_percent": 8.196721311475418
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": -0.18130665833072876,
+          "error_percent": -1.5809345111048805,
+          "crosstalk_percent": -5.714285714285719
+        }
+      }
+    },
+    {
+      "benchmark": "qf21_n15",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 73,
+          "num_layers": 52,
+          "total_duration": 1.5597799999999998e-05,
+          "parallel_operations": 21,
+          "average_layer_utilization": 1.4038461538461537,
+          "accumulated_error": 0.6976304301995293,
+          "scheduling_time": 0.002733600325882435,
+          "total_crosstalk": 0.4680000000000001,
+          "num_schedule_layers": 52
+        },
+        "Full Local Pareto": {
+          "num_operations": 73,
+          "num_layers": 52,
+          "total_duration": 1.5598999999999998e-05,
+          "parallel_operations": 21,
+          "average_layer_utilization": 1.4038461538461537,
+          "accumulated_error": 0.7024886579227901,
+          "scheduling_time": 0.00379170011729002,
+          "total_crosstalk": 0.4840000000000001,
+          "num_schedule_layers": 52
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 73,
+          "num_layers": 52,
+          "total_duration": 1.55984e-05,
+          "parallel_operations": 21,
+          "average_layer_utilization": 1.4038461538461537,
+          "accumulated_error": 0.6951836763538035,
+          "scheduling_time": 0.0038863997906446457,
+          "total_crosstalk": 0.46,
+          "num_schedule_layers": 52
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": 0.007693392657934089,
+          "error_percent": 0.6963898810823563,
+          "crosstalk_percent": 3.4188034188034213
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": 0.0038466963289779054,
+          "error_percent": -0.35072349768716293,
+          "crosstalk_percent": -1.7094017094017224
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": -0.003846400410269425,
+          "error_percent": -1.0398718166620575,
+          "crosstalk_percent": -4.958677685950428
+        }
+      }
+    },
+    {
+      "benchmark": "bv_n19",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 56,
+          "num_layers": 21,
+          "total_duration": 5.542e-06,
+          "parallel_operations": 35,
+          "average_layer_utilization": 2.6666666666666665,
+          "accumulated_error": 0.6527172210559959,
+          "scheduling_time": 0.0012433002702891827,
+          "total_crosstalk": 0.752,
+          "num_schedule_layers": 21
+        },
+        "Full Local Pareto": {
+          "num_operations": 56,
+          "num_layers": 21,
+          "total_duration": 5.542e-06,
+          "parallel_operations": 35,
+          "average_layer_utilization": 2.6666666666666665,
+          "accumulated_error": 0.6561687257081493,
+          "scheduling_time": 0.0030261999927461147,
+          "total_crosstalk": 0.762,
+          "num_schedule_layers": 21
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 56,
+          "num_layers": 22,
+          "total_duration": 5.5644e-06,
+          "parallel_operations": 34,
+          "average_layer_utilization": 2.5454545454545454,
+          "accumulated_error": 0.6169888124018484,
+          "scheduling_time": 0.006148600019514561,
+          "total_crosstalk": 0.655,
+          "num_schedule_layers": 22
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": 0.0,
+          "error_percent": 0.5287901928754658,
+          "crosstalk_percent": 1.3297872340425545
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": 0.4041862143630457,
+          "error_percent": -5.473795925951584,
+          "crosstalk_percent": -12.898936170212764
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": 0.4041862143630457,
+          "error_percent": -5.971011992992687,
+          "crosstalk_percent": -14.041994750656164
+        }
+      }
+    },
+    {
+      "benchmark": "dnn_n16",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 2016,
+          "num_layers": 396,
+          "total_duration": 0.0001135186,
+          "parallel_operations": 1620,
+          "average_layer_utilization": 5.090909090909091,
+          "accumulated_error": 1.0,
+          "scheduling_time": 0.2643006001599133,
+          "total_crosstalk": 65.59500000000001,
+          "num_schedule_layers": 396
+        },
+        "Full Local Pareto": {
+          "num_operations": 2016,
+          "num_layers": 397,
+          "total_duration": 0.0001135448,
+          "parallel_operations": 1619,
+          "average_layer_utilization": 5.07808564231738,
+          "accumulated_error": 1.0,
+          "scheduling_time": 0.3060681000351906,
+          "total_crosstalk": 65.82100000000003,
+          "num_schedule_layers": 397
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 2016,
+          "num_layers": 399,
+          "total_duration": 0.0001136064,
+          "parallel_operations": 1617,
+          "average_layer_utilization": 5.052631578947368,
+          "accumulated_error": 1.0,
+          "scheduling_time": 0.41321809962391853,
+          "total_crosstalk": 60.15000000000001,
+          "num_schedule_layers": 399
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": 0.023079918180811988,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.3445384556749954
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": 0.077344153292943,
+          "error_percent": 0.0,
+          "crosstalk_percent": -8.300937571461239
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": 0.054251713860960206,
+          "error_percent": 0.0,
+          "crosstalk_percent": -8.615791312802921
+        }
+      }
+    },
+    {
+      "benchmark": "qec9xz_n17",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 53,
+          "num_layers": 33,
+          "total_duration": 9.411199999999999e-06,
+          "parallel_operations": 20,
+          "average_layer_utilization": 1.606060606060606,
+          "accumulated_error": 0.4171456832562308,
+          "scheduling_time": 0.0019326000474393368,
+          "total_crosstalk": 0.261,
+          "num_schedule_layers": 33
+        },
+        "Full Local Pareto": {
+          "num_operations": 53,
+          "num_layers": 33,
+          "total_duration": 9.411199999999999e-06,
+          "parallel_operations": 20,
+          "average_layer_utilization": 1.606060606060606,
+          "accumulated_error": 0.4171456832562309,
+          "scheduling_time": 0.004239900037646294,
+          "total_crosstalk": 0.261,
+          "num_schedule_layers": 33
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 53,
+          "num_layers": 34,
+          "total_duration": 9.4286e-06,
+          "parallel_operations": 19,
+          "average_layer_utilization": 1.5588235294117647,
+          "accumulated_error": 0.40886986131463565,
+          "scheduling_time": 0.004505900200456381,
+          "total_crosstalk": 0.194,
+          "num_schedule_layers": 34
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": 0.0,
+          "error_percent": 2.6614755208750527e-14,
+          "crosstalk_percent": 0.0
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": 0.18488609316559934,
+          "error_percent": -1.9839164766117805,
+          "crosstalk_percent": -25.67049808429119
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": 0.18488609316559934,
+          "error_percent": -1.9839164766118065,
+          "crosstalk_percent": -25.67049808429119
+        }
+      }
+    },
+    {
+      "benchmark": "qram_n20",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 41,
+          "num_layers": 25,
+          "total_duration": 1.1237e-05,
+          "parallel_operations": 16,
+          "average_layer_utilization": 1.64,
+          "accumulated_error": 0.5108815319285667,
+          "scheduling_time": 0.0013562999665737152,
+          "total_crosstalk": 0.29400000000000004,
+          "num_schedule_layers": 25
+        },
+        "Full Local Pareto": {
+          "num_operations": 41,
+          "num_layers": 25,
+          "total_duration": 1.1237e-05,
+          "parallel_operations": 16,
+          "average_layer_utilization": 1.64,
+          "accumulated_error": 0.5108815319285668,
+          "scheduling_time": 0.0018307999707758427,
+          "total_crosstalk": 0.294,
+          "num_schedule_layers": 25
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 41,
+          "num_layers": 25,
+          "total_duration": 1.1237e-05,
+          "parallel_operations": 16,
+          "average_layer_utilization": 1.64,
+          "accumulated_error": 0.5108815319285668,
+          "scheduling_time": 0.0020153000950813293,
+          "total_crosstalk": 0.272,
+          "num_schedule_layers": 25
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": 0.0,
+          "error_percent": 2.173151611948251e-14,
+          "crosstalk_percent": -1.888134395621014e-14
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": 0.0,
+          "error_percent": 2.173151611948251e-14,
+          "crosstalk_percent": -7.482993197278917
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": -7.4829931972788994
+        }
+      }
+    },
+    {
+      "benchmark": "cat_state_n22",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 22,
+          "num_layers": 22,
+          "total_duration": 6.378199999999999e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.23230537996716238,
+          "scheduling_time": 0.0005369000136852264,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "Full Local Pareto": {
+          "num_operations": 22,
+          "num_layers": 22,
+          "total_duration": 6.378199999999999e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.23230537996716238,
+          "scheduling_time": 0.00032190000638365746,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 22,
+          "num_layers": 22,
+          "total_duration": 6.378199999999999e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.23230537996716238,
+          "scheduling_time": 0.00031690020114183426,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0
+        }
+      }
+    },
+    {
+      "benchmark": "ising_n26",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 280,
+          "num_layers": 57,
+          "total_duration": 1.5253599999999999e-05,
+          "parallel_operations": 223,
+          "average_layer_utilization": 4.912280701754386,
+          "accumulated_error": 0.9999732148258482,
+          "scheduling_time": 0.013463300187140703,
+          "total_crosstalk": 9.362000000000004,
+          "num_schedule_layers": 57
+        },
+        "Full Local Pareto": {
+          "num_operations": 280,
+          "num_layers": 57,
+          "total_duration": 1.5253599999999999e-05,
+          "parallel_operations": 223,
+          "average_layer_utilization": 4.912280701754386,
+          "accumulated_error": 0.9999719449070655,
+          "scheduling_time": 0.023460000287741423,
+          "total_crosstalk": 9.316000000000003,
+          "num_schedule_layers": 57
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 280,
+          "num_layers": 58,
+          "total_duration": 1.5285599999999998e-05,
+          "parallel_operations": 222,
+          "average_layer_utilization": 4.827586206896552,
+          "accumulated_error": 0.9998951778338369,
+          "scheduling_time": 0.052640299778431654,
+          "total_crosstalk": 8.009000000000002,
+          "num_schedule_layers": 58
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": 0.0,
+          "error_percent": -0.0001269952798593882,
+          "crosstalk_percent": -0.4913480025635669
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": 0.20978654219331186,
+          "error_percent": -0.0078039082301775585,
+          "crosstalk_percent": -14.452040162358482
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": 0.20978654219331186,
+          "error_percent": -0.007676922699647638,
+          "crosstalk_percent": -14.029626449119794
+        }
+      }
+    },
+    {
+      "benchmark": "wstate_n27",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 105,
+          "num_layers": 54,
+          "total_duration": 1.55352e-05,
+          "parallel_operations": 51,
+          "average_layer_utilization": 1.9444444444444444,
+          "accumulated_error": 0.8503516773011571,
+          "scheduling_time": 0.0036996002309024334,
+          "total_crosstalk": 1.125,
+          "num_schedule_layers": 54
+        },
+        "Full Local Pareto": {
+          "num_operations": 105,
+          "num_layers": 55,
+          "total_duration": 1.5555e-05,
+          "parallel_operations": 50,
+          "average_layer_utilization": 1.9090909090909092,
+          "accumulated_error": 0.8465546663320355,
+          "scheduling_time": 0.008674300275743008,
+          "total_crosstalk": 1.1,
+          "num_schedule_layers": 55
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 105,
+          "num_layers": 55,
+          "total_duration": 1.5554399999999998e-05,
+          "parallel_operations": 50,
+          "average_layer_utilization": 1.9090909090909092,
+          "accumulated_error": 0.8422894345376872,
+          "scheduling_time": 0.016515399795025587,
+          "total_crosstalk": 1.073,
+          "num_schedule_layers": 55
+        }
+      },
+      "comparisons": {
+        "full_vs_legacy": {
+          "duration_percent": 0.12745249497914007,
+          "error_percent": -0.44652242954028154,
+          "crosstalk_percent": -2.2222222222222143
+        },
+        "crosstalk_pareto_vs_legacy": {
+          "duration_percent": 0.12359029816158178,
+          "error_percent": -0.9481068807975791,
+          "crosstalk_percent": -4.622222222222226
+        },
+        "crosstalk_pareto_vs_full": {
+          "duration_percent": -0.0038572806171733565,
+          "error_percent": -0.5038341838960848,
+          "crosstalk_percent": -2.4545454545454666
+        }
+      }
+    }
+  ]
+}

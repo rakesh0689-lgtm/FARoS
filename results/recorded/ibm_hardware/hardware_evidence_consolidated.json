@@ -1,0 +1,158 @@
+{
+  "experiment": "ibm_hardware_evidence_consolidation",
+  "backend": "ibm_kingston",
+  "num_frozen_cases": 3,
+  "pilot_shots_per_circuit": 500,
+  "final_shots_per_circuit": 2000,
+  "bootstrap": {
+    "replicates": 20000,
+    "seed": 2027,
+    "confidence_level": 0.95,
+    "method": "independent empirical multinomial resampling of baseline and backend-aware counts",
+    "scope": "finite-shot sampling uncertainty only"
+  },
+  "summary": {
+    "final_point_estimate_wins": 3,
+    "cases_with_95pct_bootstrap_supported_improvement": 2,
+    "mean_cz_reduction_percent": 19.65722406898878,
+    "mean_final_fidelity_delta": 0.06283333333333334,
+    "mean_final_tvd_improvement": 0.06283333333333331
+  },
+  "cases": [
+    {
+      "case_id": "H1",
+      "family": "random_matching",
+      "benchmark": "random_matching_hardware_n6",
+      "logical_qubits": 6,
+      "layout_name": "compact_best",
+      "compiler": {
+        "baseline_cz": 153,
+        "backend_aware_cz": 117,
+        "cz_reduction": 36,
+        "cz_reduction_percent": 23.529411764705884,
+        "baseline_materialized_depth": 285,
+        "backend_aware_materialized_depth": 227,
+        "depth_change_aware_minus_baseline": -58,
+        "effective_interventions": 15
+      },
+      "pilot_500_shots": {
+        "baseline_hellinger_fidelity": 0.718,
+        "backend_aware_hellinger_fidelity": 0.7599999999999999,
+        "hellinger_fidelity_delta": 0.041999999999999926,
+        "baseline_tvd": 0.28200000000000003,
+        "backend_aware_tvd": 0.24,
+        "tvd_improvement": 0.04200000000000004
+      },
+      "final_2000_shots": {
+        "baseline_hellinger_fidelity": 0.673,
+        "backend_aware_hellinger_fidelity": 0.7605,
+        "hellinger_fidelity_delta": 0.08749999999999991,
+        "hellinger_fidelity_delta_ci95": {
+          "lower": 0.059499999999999775,
+          "upper": 0.11549999999999994
+        },
+        "fidelity_bootstrap_directional_support": 1.0,
+        "baseline_tvd": 0.32699999999999996,
+        "backend_aware_tvd": 0.23950000000000002,
+        "tvd_improvement": 0.08749999999999994,
+        "tvd_improvement_ci95": {
+          "lower": 0.05949999999999994,
+          "upper": 0.11549999999999999
+        },
+        "tvd_bootstrap_directional_support": 1.0,
+        "uncertainty_classification": "supported_improvement"
+      },
+      "pilot_final_fidelity_direction_consistent": true
+    },
+    {
+      "case_id": "H2",
+      "family": "alternating_ladder",
+      "benchmark": "alternating_ladder_hardware_n8",
+      "logical_qubits": 8,
+      "layout_name": "compact_reverse",
+      "compiler": {
+        "baseline_cz": 148,
+        "backend_aware_cz": 109,
+        "cz_reduction": 39,
+        "cz_reduction_percent": 26.35135135135135,
+        "baseline_materialized_depth": 198,
+        "backend_aware_materialized_depth": 203,
+        "depth_change_aware_minus_baseline": 5,
+        "effective_interventions": 14
+      },
+      "pilot_500_shots": {
+        "baseline_hellinger_fidelity": 0.648,
+        "backend_aware_hellinger_fidelity": 0.7540000000000001,
+        "hellinger_fidelity_delta": 0.1060000000000001,
+        "baseline_tvd": 0.352,
+        "backend_aware_tvd": 0.246,
+        "tvd_improvement": 0.10599999999999998
+      },
+      "final_2000_shots": {
+        "baseline_hellinger_fidelity": 0.6675,
+        "backend_aware_hellinger_fidelity": 0.748,
+        "hellinger_fidelity_delta": 0.08050000000000002,
+        "hellinger_fidelity_delta_ci95": {
+          "lower": 0.05200000000000016,
+          "upper": 0.10849999999999982
+        },
+        "fidelity_bootstrap_directional_support": 1.0,
+        "baseline_tvd": 0.3325,
+        "backend_aware_tvd": 0.252,
+        "tvd_improvement": 0.08050000000000002,
+        "tvd_improvement_ci95": {
+          "lower": 0.052000000000000046,
+          "upper": 0.10849999999999999
+        },
+        "tvd_bootstrap_directional_support": 1.0,
+        "uncertainty_classification": "supported_improvement"
+      },
+      "pilot_final_fidelity_direction_consistent": true
+    },
+    {
+      "case_id": "H3",
+      "family": "butterfly",
+      "benchmark": "butterfly_hardware_n6",
+      "logical_qubits": 6,
+      "layout_name": "compact_best",
+      "compiler": {
+        "baseline_cz": 66,
+        "backend_aware_cz": 60,
+        "cz_reduction": 6,
+        "cz_reduction_percent": 9.090909090909092,
+        "baseline_materialized_depth": 119,
+        "backend_aware_materialized_depth": 116,
+        "depth_change_aware_minus_baseline": -3,
+        "effective_interventions": 7
+      },
+      "pilot_500_shots": {
+        "baseline_hellinger_fidelity": 0.8419999999999999,
+        "backend_aware_hellinger_fidelity": 0.838,
+        "hellinger_fidelity_delta": -0.0039999999999998925,
+        "baseline_tvd": 0.15800000000000003,
+        "backend_aware_tvd": 0.162,
+        "tvd_improvement": -0.003999999999999976
+      },
+      "final_2000_shots": {
+        "baseline_hellinger_fidelity": 0.8035,
+        "backend_aware_hellinger_fidelity": 0.8240000000000001,
+        "hellinger_fidelity_delta": 0.020500000000000074,
+        "hellinger_fidelity_delta_ci95": {
+          "lower": -0.003999999999999784,
+          "upper": 0.044500000000000095
+        },
+        "fidelity_bootstrap_directional_support": 0.9494,
+        "baseline_tvd": 0.1965,
+        "backend_aware_tvd": 0.17600000000000002,
+        "tvd_improvement": 0.02049999999999999,
+        "tvd_improvement_ci95": {
+          "lower": -0.003999999999999921,
+          "upper": 0.04450000000000001
+        },
+        "tvd_bootstrap_directional_support": 0.9498,
+        "uncertainty_classification": "positive_point_estimate_uncertain"
+      },
+      "pilot_final_fidelity_direction_consistent": false
+    }
+  ]
+}

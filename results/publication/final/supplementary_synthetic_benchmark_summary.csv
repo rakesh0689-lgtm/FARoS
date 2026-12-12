@@ -1,0 +1,16 @@
+Benchmark,Qubits,Logical 2Q,Active / 4,FAROS W/T/L,Mean Delta SWAP,Mean Delta 2Q,Mean Delta Depth,Interventions,FAROS-Safe W/T/L
+alternating_ladder_n8,8,28,4,W0/T0/L4,1.0,3.0,11.75,58,W0/T4/L0
+alternating_ladder_n12,12,44,4,W3/T0/L1,-14.5,-43.5,2.25,128,W3/T1/L0
+alternating_ladder_n16,16,60,4,W4/T0/L0,-21.75,-65.25,-12.5,180,W4/T0/L0
+butterfly_n8,8,36,4,W4/T0/L0,-18.75,-56.25,-6.5,75,W4/T0/L0
+butterfly_n12,12,48,4,W4/T0/L0,-19.0,-57.0,-4.0,137,W4/T0/L0
+butterfly_n16,16,72,4,W4/T0/L0,-42.0,-126.0,-35.25,219,W4/T0/L0
+random_matching_n8,8,40,4,W4/T0/L0,-23.0,-69.0,-16.75,93,W4/T0/L0
+random_matching_n12,12,60,4,W4/T0/L0,-28.5,-85.5,-10.5,175,W4/T0/L0
+random_matching_n16,16,80,4,W4/T0/L0,-40.0,-120.0,-18.75,246,W4/T0/L0
+ring_shift_n8,8,32,4,W0/T0/L4,0.25,0.75,15.25,91,W0/T4/L0
+ring_shift_n12,12,48,4,W3/T0/L1,-13.5,-40.5,1.5,154,W3/T1/L0
+ring_shift_n16,16,64,4,W4/T0/L0,-15.0,-45.0,2.0,216,W4/T0/L0
+rotating_bipartite_n8,8,32,4,W4/T0/L0,-8.75,-26.25,8.25,68,W4/T0/L0
+rotating_bipartite_n12,12,48,4,W3/T0/L1,-29.25,-87.75,-27.25,139,W3/T1/L0
+rotating_bipartite_n16,16,64,4,W4/T0/L0,-19.25,-57.75,5.75,202,W4/T0/L0

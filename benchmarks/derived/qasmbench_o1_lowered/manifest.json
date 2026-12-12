@@ -1,0 +1,858 @@
+{
+  "schema_version": 1,
+  "dataset": "QASMBench",
+  "derived_dataset": "qasmbench_o1_lowered",
+  "purpose": "Canonical pre-routing logical input set for FAROS real-QASMBench evaluation",
+  "generation_timestamp_utc": "2026-09-01T10:38:18.960975+00:00",
+  "qiskit_version": "2.5.2",
+  "generation_script": "scripts/generate_frozen_qasmbench_o1_lowered.py",
+  "benchmark_count": 15,
+  "benchmarks": [
+    "hs4_n4",
+    "qaoa_n6",
+    "dnn_n8",
+    "ising_n10",
+    "adder_n10",
+    "sat_n7",
+    "qec_en_n5",
+    "qf21_n15",
+    "bv_n19",
+    "dnn_n16",
+    "qec9xz_n17",
+    "qram_n20",
+    "cat_state_n22",
+    "ising_n26",
+    "wstate_n27"
+  ],
+  "lowering": {
+    "basis_gates": [
+      "id",
+      "rz",
+      "sx",
+      "x",
+      "cx"
+    ],
+    "optimization_level": 1,
+    "backend": null,
+    "target": null,
+    "coupling_map": null,
+    "initial_layout": null,
+    "layout_method": null,
+    "routing_method": null,
+    "hardware_connectivity_used": false,
+    "routing_performed": false
+  },
+  "validation_policy": {
+    "preserve_logical_width": true,
+    "allow_computational_gate_arity_above_two": false,
+    "allow_explicit_swap": false,
+    "barrier_counted_as_computational_gate": false
+  },
+  "circuits": [
+    {
+      "benchmark": "hs4_n4",
+      "source_path": "benchmarks/QASMBench/small/hs4_n4/hs4_n4.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/hs4_n4.qasm",
+      "source_sha256": "21de2ee532f90a6cd134ac5ffe0854d99f9cf787a7148a1bb868ca0e883d5111",
+      "generated_sha256": "968214609de2e25169940e054e5b5e8ab9374abb6205a7b7abc0b8ab844ef286",
+      "source": {
+        "width": 4,
+        "instructions": 28,
+        "computational_operations": 28,
+        "one_qubit": 24,
+        "two_qubit": 4,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 4,
+          "h": 20,
+          "x": 4
+        }
+      },
+      "lowered": {
+        "width": 4,
+        "instructions": 28,
+        "computational_operations": 28,
+        "one_qubit": 24,
+        "two_qubit": 4,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 4,
+          "rz": 16,
+          "sx": 8
+        }
+      },
+      "delta_two_qubit": 0,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    },
+    {
+      "benchmark": "qaoa_n6",
+      "source_path": "benchmarks/QASMBench/small/qaoa_n6/qaoa_n6.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/qaoa_n6.qasm",
+      "source_sha256": "c411f5f8f3a4f8c05cf54c8d42778881443135768952bf396eb3e81304ec0293",
+      "generated_sha256": "482ed0c2781aeef6f9f5712c782ea14f988cc976e384f91461190ab3a041a370",
+      "source": {
+        "width": 6,
+        "instructions": 270,
+        "computational_operations": 270,
+        "one_qubit": 216,
+        "two_qubit": 54,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 54,
+          "h": 6,
+          "rx": 66,
+          "ry": 18,
+          "rz": 54,
+          "u3": 72
+        }
+      },
+      "lowered": {
+        "width": 6,
+        "instructions": 378,
+        "computational_operations": 378,
+        "one_qubit": 324,
+        "two_qubit": 54,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 54,
+          "rz": 196,
+          "sx": 124,
+          "x": 4
+        }
+      },
+      "delta_two_qubit": 0,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    },
+    {
+      "benchmark": "dnn_n8",
+      "source_path": "benchmarks/QASMBench/small/dnn_n8/dnn_n8.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/dnn_n8.qasm",
+      "source_sha256": "51e2ddb79f7802b87a58f7614e44ed4d85b44f7bacdf3048d5aa66363d041d39",
+      "generated_sha256": "895e7fb96d3b269622e1e79e410aa0f81db964065b78b409c688865922e3b6df",
+      "source": {
+        "width": 8,
+        "instructions": 1008,
+        "computational_operations": 1008,
+        "one_qubit": 816,
+        "two_qubit": 192,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 192,
+          "rx": 256,
+          "ry": 144,
+          "rz": 160,
+          "u3": 256
+        }
+      },
+      "lowered": {
+        "width": 8,
+        "instructions": 1416,
+        "computational_operations": 1416,
+        "one_qubit": 1224,
+        "two_qubit": 192,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 192,
+          "rz": 760,
+          "sx": 464
+        }
+      },
+      "delta_two_qubit": 0,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    },
+    {
+      "benchmark": "ising_n10",
+      "source_path": "benchmarks/QASMBench/small/ising_n10/ising_n10.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/ising_n10.qasm",
+      "source_sha256": "9f4c7070017b109b9a4dbe98e99dd3c38fb14a38d1ab6ba8a33d9fc7ebc90de1",
+      "generated_sha256": "3408460c0fd86c2c27db508c99826afcdf3b808acff5bd3b988c482c3f0a3522",
+      "source": {
+        "width": 10,
+        "instructions": 480,
+        "computational_operations": 480,
+        "one_qubit": 390,
+        "two_qubit": 90,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 90,
+          "h": 110,
+          "rz": 280
+        }
+      },
+      "lowered": {
+        "width": 10,
+        "instructions": 415,
+        "computational_operations": 415,
+        "one_qubit": 325,
+        "two_qubit": 90,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 90,
+          "rz": 235,
+          "sx": 90
+        }
+      },
+      "delta_two_qubit": 0,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    },
+    {
+      "benchmark": "adder_n10",
+      "source_path": "benchmarks/QASMBench/small/adder_n10/adder_n10.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/adder_n10.qasm",
+      "source_sha256": "89af975627593648e7aca6ac6cb936d2c872093c1eedcaa1b2ab4fa14b602624",
+      "generated_sha256": "ad6806821b0db4e7ad0c2ba77746c18182d69a1a1062c5e0661f0804604715b6",
+      "source": {
+        "width": 10,
+        "instructions": 14,
+        "computational_operations": 14,
+        "one_qubit": 5,
+        "two_qubit": 1,
+        "higher_than_two_qubit": 8,
+        "maximum_computational_arity": 3,
+        "higher_arity_gate_names": {
+          "majority": 4,
+          "unmaj": 4
+        },
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 1,
+          "majority": 4,
+          "unmaj": 4,
+          "x": 5
+        }
+      },
+      "lowered": {
+        "width": 10,
+        "instructions": 166,
+        "computational_operations": 166,
+        "one_qubit": 101,
+        "two_qubit": 65,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 65,
+          "rz": 80,
+          "sx": 16,
+          "x": 5
+        }
+      },
+      "delta_two_qubit": 64,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    },
+    {
+      "benchmark": "sat_n7",
+      "source_path": "benchmarks/QASMBench/small/sat_n7/sat_n7.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/sat_n7.qasm",
+      "source_sha256": "1efd649555559ccf82b73e9b5165f4fdfa7433aaf7cbe64c2950abc5df257476",
+      "generated_sha256": "9050c1723f4056e7f6455ade14bcd2c8a5d6922025cabf015048de08c9b9deb0",
+      "source": {
+        "width": 7,
+        "instructions": 40,
+        "computational_operations": 40,
+        "one_qubit": 30,
+        "two_qubit": 0,
+        "higher_than_two_qubit": 10,
+        "maximum_computational_arity": 3,
+        "higher_arity_gate_names": {
+          "ccx": 10
+        },
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "ccx": 10,
+          "h": 9,
+          "x": 21
+        }
+      },
+      "lowered": {
+        "width": 7,
+        "instructions": 201,
+        "computational_operations": 201,
+        "one_qubit": 141,
+        "two_qubit": 60,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 60,
+          "rz": 110,
+          "sx": 25,
+          "x": 6
+        }
+      },
+      "delta_two_qubit": 60,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    },
+    {
+      "benchmark": "qec_en_n5",
+      "source_path": "benchmarks/QASMBench/small/qec_en_n5/qec_en_n5.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/qec_en_n5.qasm",
+      "source_sha256": "84622b6343ff343c7b33fc243c5fb8d6b71b8a7b6dfebc34123ab5bf1144fe09",
+      "generated_sha256": "db7c9dd3d91e175f851092dd8a5cb6885e66b04adab2d93c4773499a7186219d",
+      "source": {
+        "width": 5,
+        "instructions": 25,
+        "computational_operations": 25,
+        "one_qubit": 15,
+        "two_qubit": 10,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 10,
+          "h": 14,
+          "t": 1
+        }
+      },
+      "lowered": {
+        "width": 5,
+        "instructions": 46,
+        "computational_operations": 46,
+        "one_qubit": 36,
+        "two_qubit": 10,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 10,
+          "rz": 24,
+          "sx": 12
+        }
+      },
+      "delta_two_qubit": 0,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    },
+    {
+      "benchmark": "qf21_n15",
+      "source_path": "benchmarks/QASMBench/medium/qf21_n15/qf21_n15.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/qf21_n15.qasm",
+      "source_sha256": "d97106fe96eabc63f2f8abd152fc64be28b13abc142c661b7480b74b77a58e16",
+      "generated_sha256": "c6d52a059f5fc2c7d72aeef4c839d4c22c7bef4dcc34689194a041d11b9996b8",
+      "source": {
+        "width": 15,
+        "instructions": 73,
+        "computational_operations": 73,
+        "one_qubit": 23,
+        "two_qubit": 46,
+        "higher_than_two_qubit": 4,
+        "maximum_computational_arity": 3,
+        "higher_arity_gate_names": {
+          "ccx": 4
+        },
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "ccx": 4,
+          "cu1": 45,
+          "cz": 1,
+          "h": 20,
+          "x": 3
+        }
+      },
+      "lowered": {
+        "width": 15,
+        "instructions": 356,
+        "computational_operations": 356,
+        "one_qubit": 241,
+        "two_qubit": 115,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 115,
+          "rz": 210,
+          "sx": 30,
+          "x": 1
+        }
+      },
+      "delta_two_qubit": 69,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    },
+    {
+      "benchmark": "bv_n19",
+      "source_path": "benchmarks/QASMBench/medium/bv_n19/bv_n19.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/bv_n19.qasm",
+      "source_sha256": "4d3e5f2e1255a4477779dd16be48de33901cb34674ab4fe6f899701f255a4324",
+      "generated_sha256": "c1c897d6b1a5e3d75b6e9071d1f5f31106a510caa0a793829bdaca3322127c06",
+      "source": {
+        "width": 19,
+        "instructions": 56,
+        "computational_operations": 56,
+        "one_qubit": 38,
+        "two_qubit": 18,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 18,
+          "h": 37,
+          "x": 1
+        }
+      },
+      "lowered": {
+        "width": 19,
+        "instructions": 129,
+        "computational_operations": 129,
+        "one_qubit": 111,
+        "two_qubit": 18,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 18,
+          "rz": 74,
+          "sx": 37
+        }
+      },
+      "delta_two_qubit": 0,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    },
+    {
+      "benchmark": "dnn_n16",
+      "source_path": "benchmarks/QASMBench/medium/dnn_n16/dnn_n16.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/dnn_n16.qasm",
+      "source_sha256": "44aa650dcf655062c6f2dbf8f44bf4c707ba76f66a96b1192666fccbf031ce6e",
+      "generated_sha256": "7da88cb8a5d25cebb13f00d30ecb427f7e0b7e78dda553b00b80d2675d3c263d",
+      "source": {
+        "width": 16,
+        "instructions": 2016,
+        "computational_operations": 2016,
+        "one_qubit": 1632,
+        "two_qubit": 384,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 384,
+          "rx": 512,
+          "ry": 288,
+          "rz": 320,
+          "u3": 512
+        }
+      },
+      "lowered": {
+        "width": 16,
+        "instructions": 2832,
+        "computational_operations": 2832,
+        "one_qubit": 2448,
+        "two_qubit": 384,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 384,
+          "rz": 1520,
+          "sx": 928
+        }
+      },
+      "delta_two_qubit": 0,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    },
+    {
+      "benchmark": "qec9xz_n17",
+      "source_path": "benchmarks/QASMBench/medium/qec9xz_n17/qec9xz_n17.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/qec9xz_n17.qasm",
+      "source_sha256": "477b1c4e00875943cc0660696bab6d52666f5bbc16bf3a0b097971580673d356",
+      "generated_sha256": "4ea5b89930a2175d4b9117c6bdeb504cad6967d7aaaa9fd5c74e601ba0f2a95f",
+      "source": {
+        "width": 17,
+        "instructions": 53,
+        "computational_operations": 53,
+        "one_qubit": 21,
+        "two_qubit": 32,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 32,
+          "h": 21
+        }
+      },
+      "lowered": {
+        "width": 17,
+        "instructions": 95,
+        "computational_operations": 95,
+        "one_qubit": 63,
+        "two_qubit": 32,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 32,
+          "rz": 42,
+          "sx": 21
+        }
+      },
+      "delta_two_qubit": 0,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    },
+    {
+      "benchmark": "qram_n20",
+      "source_path": "benchmarks/QASMBench/medium/qram_n20/qram_n20.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/qram_n20.qasm",
+      "source_sha256": "9b953485c0b0cc9fbf40c8e11a3760d6f2cc9002c595906cb12b09311c4adc60",
+      "generated_sha256": "fa8e596da109c96af171ca14a3af7e0cae04e9cc4785b78460ef060e4cdee0cf",
+      "source": {
+        "width": 20,
+        "instructions": 41,
+        "computational_operations": 41,
+        "one_qubit": 5,
+        "two_qubit": 16,
+        "higher_than_two_qubit": 20,
+        "maximum_computational_arity": 3,
+        "higher_arity_gate_names": {
+          "ccx": 20
+        },
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "ccx": 20,
+          "cx": 16,
+          "x": 5
+        }
+      },
+      "lowered": {
+        "width": 20,
+        "instructions": 346,
+        "computational_operations": 346,
+        "one_qubit": 210,
+        "two_qubit": 136,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 136,
+          "rz": 179,
+          "sx": 26,
+          "x": 5
+        }
+      },
+      "delta_two_qubit": 120,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    },
+    {
+      "benchmark": "cat_state_n22",
+      "source_path": "benchmarks/QASMBench/medium/cat_state_n22/cat_state_n22.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/cat_state_n22.qasm",
+      "source_sha256": "d41400ba32e093311623870e80ff73050ced6dedceb18833f2651c8153d3ac8f",
+      "generated_sha256": "3f08d6cd5d16298ef24e050097016df11eb30fda496d72118f2adff41f232a9b",
+      "source": {
+        "width": 22,
+        "instructions": 22,
+        "computational_operations": 22,
+        "one_qubit": 1,
+        "two_qubit": 21,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 21,
+          "h": 1
+        }
+      },
+      "lowered": {
+        "width": 22,
+        "instructions": 24,
+        "computational_operations": 24,
+        "one_qubit": 3,
+        "two_qubit": 21,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 21,
+          "rz": 2,
+          "sx": 1
+        }
+      },
+      "delta_two_qubit": 0,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    },
+    {
+      "benchmark": "ising_n26",
+      "source_path": "benchmarks/QASMBench/medium/ising_n26/ising_n26.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/ising_n26.qasm",
+      "source_sha256": "bdae194538789fb89abe63fe879972877e183bb9f4ea189a41132fd59175495f",
+      "generated_sha256": "9a755641f5b6906136294421c086db3a9c73b5fa7267608e4f8ba6e0d72c4597",
+      "source": {
+        "width": 26,
+        "instructions": 280,
+        "computational_operations": 280,
+        "one_qubit": 230,
+        "two_qubit": 50,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 50,
+          "h": 78,
+          "rz": 152
+        }
+      },
+      "lowered": {
+        "width": 26,
+        "instructions": 177,
+        "computational_operations": 177,
+        "one_qubit": 127,
+        "two_qubit": 50,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 50,
+          "rz": 101,
+          "sx": 26
+        }
+      },
+      "delta_two_qubit": 0,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    },
+    {
+      "benchmark": "wstate_n27",
+      "source_path": "benchmarks/QASMBench/medium/wstate_n27/wstate_n27.qasm",
+      "generated_path": "benchmarks/derived/qasmbench_o1_lowered/wstate_n27.qasm",
+      "source_sha256": "a88a8ebe4609add73f006915592e46851cd66b7f19d9ca45f1c5817931c0c822",
+      "generated_sha256": "04d390240b4fb75a01ee27eaf82d6ef9a9b04091f7c68a667fa04c8a9757ba0a",
+      "source": {
+        "width": 27,
+        "instructions": 105,
+        "computational_operations": 105,
+        "one_qubit": 53,
+        "two_qubit": 52,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 26,
+          "cz": 26,
+          "ry": 52,
+          "x": 1
+        }
+      },
+      "lowered": {
+        "width": 27,
+        "instructions": 209,
+        "computational_operations": 209,
+        "one_qubit": 157,
+        "two_qubit": 52,
+        "higher_than_two_qubit": 0,
+        "maximum_computational_arity": 2,
+        "higher_arity_gate_names": {},
+        "barrier_count": 0,
+        "directive_count": 0,
+        "explicit_swap_count": 0,
+        "instruction_names": {
+          "cx": 52,
+          "rz": 52,
+          "sx": 104,
+          "x": 1
+        }
+      },
+      "delta_two_qubit": 0,
+      "validation": {
+        "width_preserved": true,
+        "no_gt2q_computational_gates": true,
+        "no_explicit_swap": true,
+        "frozen_basis_only": true,
+        "passed": true
+      }
+    }
+  ],
+  "summary": {
+    "circuits_generated": 15,
+    "source_high_arity_benchmarks": [
+      "adder_n10",
+      "sat_n7",
+      "qf21_n15",
+      "qram_n20"
+    ],
+    "total_source_two_qubit": 970,
+    "total_lowered_two_qubit": 1283,
+    "additional_two_qubit_exposed": 313,
+    "all_widths_preserved": true,
+    "all_lowered_gt2q_zero": true,
+    "all_lowered_explicit_swap_zero": true,
+    "dataset_validation_passed": true
+  }
+}

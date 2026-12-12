@@ -1,0 +1,3083 @@
+{
+  "experiment": "qasmbench_adaptive_faros_validation",
+  "configuration": {
+    "qasmbench_input": {
+      "representation": "frozen_o1_lowered_pre_routing",
+      "root": "benchmarks/derived/qasmbench_o1_lowered",
+      "manifest": "benchmarks/derived/qasmbench_o1_lowered/manifest.json",
+      "basis_gates": [
+        "id",
+        "rz",
+        "sx",
+        "x",
+        "cx"
+      ],
+      "optimization_level": 1,
+      "generation_qiskit_version": "2.5.2",
+      "hardware_constraints_used": false,
+      "routing_during_lowering": false,
+      "benchmark_count": 15
+    },
+    "block_size": 2,
+    "routing_preview": true,
+    "routing_method": "sabre",
+    "routing_optimization_level": 0,
+    "routing_seed": 7,
+    "backend_num_qubits": 27,
+    "backend_seed": 12345,
+    "faros_score_changed": false
+  },
+  "summary": {
+    "total_cases": 60,
+    "active_cases": 36,
+    "inactive_cases": 24,
+    "active_fraction": 0.6,
+    "all_cases": {
+      "wins": 28,
+      "ties": 24,
+      "losses": 8
+    },
+    "active_cases_outcomes": {
+      "wins": 28,
+      "ties": 0,
+      "losses": 8
+    },
+    "mean_active_delta_two_qubit_overhead": -7.333333333333333,
+    "mean_active_delta_depth": -18.166666666666668,
+    "mean_active_delta_size": -7.333333333333333,
+    "median_runtime_ratio": 1.1583385537148287,
+    "literal_mode_cases": 16,
+    "expanded_mode_cases": 44,
+    "active_circuits": [
+      "dnn_n16",
+      "dnn_n8",
+      "hs4_n4",
+      "ising_n10",
+      "ising_n26",
+      "qaoa_n6",
+      "qec9xz_n17",
+      "qf21_n15",
+      "qram_n20",
+      "wstate_n27"
+    ],
+    "active_circuit_count": 10,
+    "inactive_circuits": [
+      "adder_n10",
+      "bv_n19",
+      "cat_state_n22",
+      "hs4_n4",
+      "qec_en_n5",
+      "qf21_n15",
+      "qram_n20",
+      "sat_n7"
+    ],
+    "effective_interventions": 1356,
+    "preview_frontiers": 1573,
+    "preview_accepted": 1356,
+    "preview_rejected": 217
+  },
+  "per_benchmark": [
+    {
+      "benchmark": "adder_n10",
+      "frontier_mode": "literal",
+      "cases": 4,
+      "active_cases": 0,
+      "wins": 0,
+      "ties": 4,
+      "losses": 0,
+      "mean_active_delta_2q": null,
+      "mean_active_delta_depth": null,
+      "effective_interventions": 0
+    },
+    {
+      "benchmark": "bv_n19",
+      "frontier_mode": "expanded",
+      "cases": 4,
+      "active_cases": 0,
+      "wins": 0,
+      "ties": 4,
+      "losses": 0,
+      "mean_active_delta_2q": null,
+      "mean_active_delta_depth": null,
+      "effective_interventions": 0
+    },
+    {
+      "benchmark": "cat_state_n22",
+      "frontier_mode": "expanded",
+      "cases": 4,
+      "active_cases": 0,
+      "wins": 0,
+      "ties": 4,
+      "losses": 0,
+      "mean_active_delta_2q": null,
+      "mean_active_delta_depth": null,
+      "effective_interventions": 0
+    },
+    {
+      "benchmark": "dnn_n16",
+      "frontier_mode": "expanded",
+      "cases": 4,
+      "active_cases": 4,
+      "wins": 1,
+      "ties": 0,
+      "losses": 3,
+      "mean_active_delta_2q": 14.25,
+      "mean_active_delta_depth": -42,
+      "effective_interventions": 855
+    },
+    {
+      "benchmark": "dnn_n8",
+      "frontier_mode": "expanded",
+      "cases": 4,
+      "active_cases": 4,
+      "wins": 4,
+      "ties": 0,
+      "losses": 0,
+      "mean_active_delta_2q": -0.75,
+      "mean_active_delta_depth": -50.25,
+      "effective_interventions": 72
+    },
+    {
+      "benchmark": "hs4_n4",
+      "frontier_mode": "expanded",
+      "cases": 4,
+      "active_cases": 2,
+      "wins": 1,
+      "ties": 2,
+      "losses": 1,
+      "mean_active_delta_2q": 0,
+      "mean_active_delta_depth": 0.5,
+      "effective_interventions": 4
+    },
+    {
+      "benchmark": "ising_n10",
+      "frontier_mode": "expanded",
+      "cases": 4,
+      "active_cases": 4,
+      "wins": 2,
+      "ties": 0,
+      "losses": 2,
+      "mean_active_delta_2q": 3,
+      "mean_active_delta_depth": -17,
+      "effective_interventions": 135
+    },
+    {
+      "benchmark": "ising_n26",
+      "frontier_mode": "expanded",
+      "cases": 4,
+      "active_cases": 4,
+      "wins": 3,
+      "ties": 0,
+      "losses": 1,
+      "mean_active_delta_2q": -3,
+      "mean_active_delta_depth": 19.5,
+      "effective_interventions": 118
+    },
+    {
+      "benchmark": "qaoa_n6",
+      "frontier_mode": "expanded",
+      "cases": 4,
+      "active_cases": 4,
+      "wins": 4,
+      "ties": 0,
+      "losses": 0,
+      "mean_active_delta_2q": -6.75,
+      "mean_active_delta_depth": -11.5,
+      "effective_interventions": 33
+    },
+    {
+      "benchmark": "qec9xz_n17",
+      "frontier_mode": "literal",
+      "cases": 4,
+      "active_cases": 4,
+      "wins": 4,
+      "ties": 0,
+      "losses": 0,
+      "mean_active_delta_2q": -30,
+      "mean_active_delta_depth": -37,
+      "effective_interventions": 57
+    },
+    {
+      "benchmark": "qec_en_n5",
+      "frontier_mode": "expanded",
+      "cases": 4,
+      "active_cases": 0,
+      "wins": 0,
+      "ties": 4,
+      "losses": 0,
+      "mean_active_delta_2q": null,
+      "mean_active_delta_depth": null,
+      "effective_interventions": 0
+    },
+    {
+      "benchmark": "qf21_n15",
+      "frontier_mode": "expanded",
+      "cases": 4,
+      "active_cases": 3,
+      "wins": 3,
+      "ties": 1,
+      "losses": 0,
+      "mean_active_delta_2q": -6,
+      "mean_active_delta_depth": -3,
+      "effective_interventions": 3
+    },
+    {
+      "benchmark": "qram_n20",
+      "frontier_mode": "literal",
+      "cases": 4,
+      "active_cases": 3,
+      "wins": 3,
+      "ties": 1,
+      "losses": 0,
+      "mean_active_delta_2q": 0,
+      "mean_active_delta_depth": -2.3333333333333335,
+      "effective_interventions": 4
+    },
+    {
+      "benchmark": "sat_n7",
+      "frontier_mode": "expanded",
+      "cases": 4,
+      "active_cases": 0,
+      "wins": 0,
+      "ties": 4,
+      "losses": 0,
+      "mean_active_delta_2q": null,
+      "mean_active_delta_depth": null,
+      "effective_interventions": 0
+    },
+    {
+      "benchmark": "wstate_n27",
+      "frontier_mode": "literal",
+      "cases": 4,
+      "active_cases": 4,
+      "wins": 3,
+      "ties": 0,
+      "losses": 1,
+      "mean_active_delta_2q": -38.25,
+      "mean_active_delta_depth": -21.5,
+      "effective_interventions": 75
+    }
+  ],
+  "results": [
+    {
+      "benchmark": "hs4_n4",
+      "layout": "identity",
+      "num_qubits": 4,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 4,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 16,
+        "size": 28
+      },
+      "faros": {
+        "two_qubit_gate_count": 4,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 16,
+        "size": 28
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 5,
+        "multi_2q_frontiers": 2,
+        "expansion_only_frontiers": 2,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 2,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 0
+      },
+      "runtime_seconds": {
+        "baseline": 1.2541515000048093,
+        "faros": 0.015052200003992766,
+        "ratio": 0.012001899295208788
+      }
+    },
+    {
+      "benchmark": "hs4_n4",
+      "layout": "reverse",
+      "num_qubits": 4,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 4,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 16,
+        "size": 28
+      },
+      "faros": {
+        "two_qubit_gate_count": 4,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 16,
+        "size": 28
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 5,
+        "multi_2q_frontiers": 2,
+        "expansion_only_frontiers": 2,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 2,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 0
+      },
+      "runtime_seconds": {
+        "baseline": 0.016667000003508292,
+        "faros": 0.016255299997283146,
+        "ratio": 0.9752984936618175
+      }
+    },
+    {
+      "benchmark": "hs4_n4",
+      "layout": "grid_shift",
+      "num_qubits": 4,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 4,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 16,
+        "size": 28
+      },
+      "faros": {
+        "two_qubit_gate_count": 4,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 14,
+        "size": 28
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": -2,
+        "size": 0
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 5,
+        "multi_2q_frontiers": 3,
+        "expansion_only_frontiers": 3,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 3,
+        "effective_intervention_frontiers": 2,
+        "routing_preview_frontiers": 3,
+        "routing_preview_accepted_frontiers": 2,
+        "routing_preview_rejected_frontiers": 1,
+        "blocks_with_layout_change": 0
+      },
+      "runtime_seconds": {
+        "baseline": 0.017264000009163283,
+        "faros": 0.044752699992386624,
+        "ratio": 2.592255558887457
+      }
+    },
+    {
+      "benchmark": "hs4_n4",
+      "layout": "seeded_random",
+      "num_qubits": 4,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 7,
+        "two_qubit_overhead": 3,
+        "swap_count": 0,
+        "depth": 16,
+        "size": 31
+      },
+      "faros": {
+        "two_qubit_gate_count": 7,
+        "two_qubit_overhead": 3,
+        "swap_count": 0,
+        "depth": 19,
+        "size": 31
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 3,
+        "size": 0
+      },
+      "outcome": "loss",
+      "diagnostics": {
+        "frontiers_examined": 5,
+        "multi_2q_frontiers": 2,
+        "expansion_only_frontiers": 2,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 2,
+        "effective_intervention_frontiers": 2,
+        "routing_preview_frontiers": 2,
+        "routing_preview_accepted_frontiers": 2,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 1
+      },
+      "runtime_seconds": {
+        "baseline": 0.018230000001494773,
+        "faros": 0.038352100003976375,
+        "ratio": 2.103790455339094
+      }
+    },
+    {
+      "benchmark": "qaoa_n6",
+      "layout": "identity",
+      "num_qubits": 6,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 135,
+        "two_qubit_overhead": 81,
+        "swap_count": 0,
+        "depth": 301,
+        "size": 459
+      },
+      "faros": {
+        "two_qubit_gate_count": 132,
+        "two_qubit_overhead": 78,
+        "swap_count": 0,
+        "depth": 294,
+        "size": 456
+      },
+      "delta": {
+        "two_qubit_gate_count": -3,
+        "two_qubit_overhead": -3,
+        "swap_count": 0,
+        "depth": -7,
+        "size": -3
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 55,
+        "multi_2q_frontiers": 27,
+        "expansion_only_frontiers": 27,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 27,
+        "effective_intervention_frontiers": 9,
+        "routing_preview_frontiers": 9,
+        "routing_preview_accepted_frontiers": 9,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 14
+      },
+      "runtime_seconds": {
+        "baseline": 0.14900869999837596,
+        "faros": 0.246708699996816,
+        "ratio": 1.6556664141053836
+      }
+    },
+    {
+      "benchmark": "qaoa_n6",
+      "layout": "reverse",
+      "num_qubits": 6,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 135,
+        "two_qubit_overhead": 81,
+        "swap_count": 0,
+        "depth": 301,
+        "size": 459
+      },
+      "faros": {
+        "two_qubit_gate_count": 132,
+        "two_qubit_overhead": 78,
+        "swap_count": 0,
+        "depth": 294,
+        "size": 456
+      },
+      "delta": {
+        "two_qubit_gate_count": -3,
+        "two_qubit_overhead": -3,
+        "swap_count": 0,
+        "depth": -7,
+        "size": -3
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 55,
+        "multi_2q_frontiers": 27,
+        "expansion_only_frontiers": 27,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 27,
+        "effective_intervention_frontiers": 9,
+        "routing_preview_frontiers": 9,
+        "routing_preview_accepted_frontiers": 9,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 14
+      },
+      "runtime_seconds": {
+        "baseline": 0.15149079999537207,
+        "faros": 0.2438994999974966,
+        "ratio": 1.6099954585027443
+      }
+    },
+    {
+      "benchmark": "qaoa_n6",
+      "layout": "grid_shift",
+      "num_qubits": 6,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 135,
+        "two_qubit_overhead": 81,
+        "swap_count": 0,
+        "depth": 301,
+        "size": 459
+      },
+      "faros": {
+        "two_qubit_gate_count": 132,
+        "two_qubit_overhead": 78,
+        "swap_count": 0,
+        "depth": 294,
+        "size": 456
+      },
+      "delta": {
+        "two_qubit_gate_count": -3,
+        "two_qubit_overhead": -3,
+        "swap_count": 0,
+        "depth": -7,
+        "size": -3
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 55,
+        "multi_2q_frontiers": 27,
+        "expansion_only_frontiers": 27,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 27,
+        "effective_intervention_frontiers": 9,
+        "routing_preview_frontiers": 9,
+        "routing_preview_accepted_frontiers": 9,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 14
+      },
+      "runtime_seconds": {
+        "baseline": 0.1518167999893194,
+        "faros": 0.2431747000082396,
+        "ratio": 1.6017641000557736
+      }
+    },
+    {
+      "benchmark": "qaoa_n6",
+      "layout": "seeded_random",
+      "num_qubits": 6,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 201,
+        "two_qubit_overhead": 147,
+        "swap_count": 0,
+        "depth": 341,
+        "size": 525
+      },
+      "faros": {
+        "two_qubit_gate_count": 183,
+        "two_qubit_overhead": 129,
+        "swap_count": 0,
+        "depth": 316,
+        "size": 507
+      },
+      "delta": {
+        "two_qubit_gate_count": -18,
+        "two_qubit_overhead": -18,
+        "swap_count": 0,
+        "depth": -25,
+        "size": -18
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 55,
+        "multi_2q_frontiers": 27,
+        "expansion_only_frontiers": 25,
+        "maximum_literal_ready_2q": 2,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 26,
+        "effective_intervention_frontiers": 6,
+        "routing_preview_frontiers": 6,
+        "routing_preview_accepted_frontiers": 6,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 16
+      },
+      "runtime_seconds": {
+        "baseline": 0.1574525000032736,
+        "faros": 0.21543260000180453,
+        "ratio": 1.3682386751390132
+      }
+    },
+    {
+      "benchmark": "dnn_n8",
+      "layout": "identity",
+      "num_qubits": 8,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 264,
+        "two_qubit_overhead": 72,
+        "swap_count": 0,
+        "depth": 988,
+        "size": 1488
+      },
+      "faros": {
+        "two_qubit_gate_count": 264,
+        "two_qubit_overhead": 72,
+        "swap_count": 0,
+        "depth": 897,
+        "size": 1488
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": -91,
+        "size": 0
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 193,
+        "multi_2q_frontiers": 150,
+        "expansion_only_frontiers": 150,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 146,
+        "effective_intervention_frontiers": 18,
+        "routing_preview_frontiers": 36,
+        "routing_preview_accepted_frontiers": 18,
+        "routing_preview_rejected_frontiers": 18,
+        "blocks_with_layout_change": 11
+      },
+      "runtime_seconds": {
+        "baseline": 0.5049561000050744,
+        "faros": 0.8671212999906857,
+        "ratio": 1.7172211603780443
+      }
+    },
+    {
+      "benchmark": "dnn_n8",
+      "layout": "reverse",
+      "num_qubits": 8,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 264,
+        "two_qubit_overhead": 72,
+        "swap_count": 0,
+        "depth": 988,
+        "size": 1488
+      },
+      "faros": {
+        "two_qubit_gate_count": 264,
+        "two_qubit_overhead": 72,
+        "swap_count": 0,
+        "depth": 968,
+        "size": 1488
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": -20,
+        "size": 0
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 193,
+        "multi_2q_frontiers": 144,
+        "expansion_only_frontiers": 144,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 140,
+        "effective_intervention_frontiers": 4,
+        "routing_preview_frontiers": 8,
+        "routing_preview_accepted_frontiers": 4,
+        "routing_preview_rejected_frontiers": 4,
+        "blocks_with_layout_change": 11
+      },
+      "runtime_seconds": {
+        "baseline": 0.5028536000027088,
+        "faros": 0.6099618000007467,
+        "ratio": 1.2130007620457741
+      }
+    },
+    {
+      "benchmark": "dnn_n8",
+      "layout": "grid_shift",
+      "num_qubits": 8,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 264,
+        "two_qubit_overhead": 72,
+        "swap_count": 0,
+        "depth": 988,
+        "size": 1488
+      },
+      "faros": {
+        "two_qubit_gate_count": 264,
+        "two_qubit_overhead": 72,
+        "swap_count": 0,
+        "depth": 912,
+        "size": 1488
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": -76,
+        "size": 0
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 193,
+        "multi_2q_frontiers": 151,
+        "expansion_only_frontiers": 151,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 147,
+        "effective_intervention_frontiers": 17,
+        "routing_preview_frontiers": 27,
+        "routing_preview_accepted_frontiers": 17,
+        "routing_preview_rejected_frontiers": 10,
+        "blocks_with_layout_change": 11
+      },
+      "runtime_seconds": {
+        "baseline": 0.5035285000049043,
+        "faros": 0.7849272000021301,
+        "ratio": 1.558853570343059
+      }
+    },
+    {
+      "benchmark": "dnn_n8",
+      "layout": "seeded_random",
+      "num_qubits": 8,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 261,
+        "two_qubit_overhead": 69,
+        "swap_count": 0,
+        "depth": 986,
+        "size": 1485
+      },
+      "faros": {
+        "two_qubit_gate_count": 258,
+        "two_qubit_overhead": 66,
+        "swap_count": 0,
+        "depth": 972,
+        "size": 1482
+      },
+      "delta": {
+        "two_qubit_gate_count": -3,
+        "two_qubit_overhead": -3,
+        "swap_count": 0,
+        "depth": -14,
+        "size": -3
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 193,
+        "multi_2q_frontiers": 150,
+        "expansion_only_frontiers": 150,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 145,
+        "effective_intervention_frontiers": 33,
+        "routing_preview_frontiers": 33,
+        "routing_preview_accepted_frontiers": 33,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 13
+      },
+      "runtime_seconds": {
+        "baseline": 0.5038596999947913,
+        "faros": 0.9438885999988997,
+        "ratio": 1.873316322001258
+      }
+    },
+    {
+      "benchmark": "ising_n10",
+      "layout": "identity",
+      "num_qubits": 10,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 189,
+        "two_qubit_overhead": 99,
+        "swap_count": 0,
+        "depth": 319,
+        "size": 514
+      },
+      "faros": {
+        "two_qubit_gate_count": 210,
+        "two_qubit_overhead": 120,
+        "swap_count": 0,
+        "depth": 294,
+        "size": 535
+      },
+      "delta": {
+        "two_qubit_gate_count": 21,
+        "two_qubit_overhead": 21,
+        "swap_count": 0,
+        "depth": -25,
+        "size": 21
+      },
+      "outcome": "loss",
+      "diagnostics": {
+        "frontiers_examined": 91,
+        "multi_2q_frontiers": 74,
+        "expansion_only_frontiers": 74,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 74,
+        "effective_intervention_frontiers": 39,
+        "routing_preview_frontiers": 50,
+        "routing_preview_accepted_frontiers": 39,
+        "routing_preview_rejected_frontiers": 11,
+        "blocks_with_layout_change": 16
+      },
+      "runtime_seconds": {
+        "baseline": 0.3062538000085624,
+        "faros": 0.7258817999972962,
+        "ratio": 2.3701968758493823
+      }
+    },
+    {
+      "benchmark": "ising_n10",
+      "layout": "reverse",
+      "num_qubits": 10,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 129,
+        "two_qubit_overhead": 39,
+        "swap_count": 0,
+        "depth": 269,
+        "size": 454
+      },
+      "faros": {
+        "two_qubit_gate_count": 129,
+        "two_qubit_overhead": 39,
+        "swap_count": 0,
+        "depth": 266,
+        "size": 454
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": -3,
+        "size": 0
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 91,
+        "multi_2q_frontiers": 73,
+        "expansion_only_frontiers": 73,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 73,
+        "effective_intervention_frontiers": 6,
+        "routing_preview_frontiers": 9,
+        "routing_preview_accepted_frontiers": 6,
+        "routing_preview_rejected_frontiers": 3,
+        "blocks_with_layout_change": 3
+      },
+      "runtime_seconds": {
+        "baseline": 0.22738700000627432,
+        "faros": 0.31872489998931997,
+        "ratio": 1.4016847928004914
+      }
+    },
+    {
+      "benchmark": "ising_n10",
+      "layout": "grid_shift",
+      "num_qubits": 10,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 189,
+        "two_qubit_overhead": 99,
+        "swap_count": 0,
+        "depth": 319,
+        "size": 514
+      },
+      "faros": {
+        "two_qubit_gate_count": 210,
+        "two_qubit_overhead": 120,
+        "swap_count": 0,
+        "depth": 300,
+        "size": 535
+      },
+      "delta": {
+        "two_qubit_gate_count": 21,
+        "two_qubit_overhead": 21,
+        "swap_count": 0,
+        "depth": -19,
+        "size": 21
+      },
+      "outcome": "loss",
+      "diagnostics": {
+        "frontiers_examined": 91,
+        "multi_2q_frontiers": 74,
+        "expansion_only_frontiers": 74,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 74,
+        "effective_intervention_frontiers": 40,
+        "routing_preview_frontiers": 51,
+        "routing_preview_accepted_frontiers": 40,
+        "routing_preview_rejected_frontiers": 11,
+        "blocks_with_layout_change": 16
+      },
+      "runtime_seconds": {
+        "baseline": 0.2390741999988677,
+        "faros": 0.7446576999936951,
+        "ratio": 3.1147555863293572
+      }
+    },
+    {
+      "benchmark": "ising_n10",
+      "layout": "seeded_random",
+      "num_qubits": 10,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 270,
+        "two_qubit_overhead": 180,
+        "swap_count": 0,
+        "depth": 364,
+        "size": 595
+      },
+      "faros": {
+        "two_qubit_gate_count": 240,
+        "two_qubit_overhead": 150,
+        "swap_count": 0,
+        "depth": 343,
+        "size": 565
+      },
+      "delta": {
+        "two_qubit_gate_count": -30,
+        "two_qubit_overhead": -30,
+        "swap_count": 0,
+        "depth": -21,
+        "size": -30
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 91,
+        "multi_2q_frontiers": 74,
+        "expansion_only_frontiers": 74,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 74,
+        "effective_intervention_frontiers": 50,
+        "routing_preview_frontiers": 50,
+        "routing_preview_accepted_frontiers": 50,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 31
+      },
+      "runtime_seconds": {
+        "baseline": 0.24789250000321772,
+        "faros": 0.761679200004437,
+        "ratio": 3.072618977962424
+      }
+    },
+    {
+      "benchmark": "adder_n10",
+      "layout": "identity",
+      "num_qubits": 10,
+      "frontier_mode": "literal",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 230,
+        "two_qubit_overhead": 165,
+        "swap_count": 0,
+        "depth": 279,
+        "size": 331
+      },
+      "faros": {
+        "two_qubit_gate_count": 230,
+        "two_qubit_overhead": 165,
+        "swap_count": 0,
+        "depth": 279,
+        "size": 331
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 166,
+        "multi_2q_frontiers": 2,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 2,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 25
+      },
+      "runtime_seconds": {
+        "baseline": 0.4535574999899836,
+        "faros": 0.3927957999985665,
+        "ratio": 0.8660330829216605
+      }
+    },
+    {
+      "benchmark": "adder_n10",
+      "layout": "reverse",
+      "num_qubits": 10,
+      "frontier_mode": "literal",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 185,
+        "two_qubit_overhead": 120,
+        "swap_count": 0,
+        "depth": 257,
+        "size": 286
+      },
+      "faros": {
+        "two_qubit_gate_count": 185,
+        "two_qubit_overhead": 120,
+        "swap_count": 0,
+        "depth": 257,
+        "size": 286
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 166,
+        "multi_2q_frontiers": 2,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 2,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 24
+      },
+      "runtime_seconds": {
+        "baseline": 0.3924698000046192,
+        "faros": 0.38593969999055844,
+        "ratio": 0.9833615223031584
+      }
+    },
+    {
+      "benchmark": "adder_n10",
+      "layout": "grid_shift",
+      "num_qubits": 10,
+      "frontier_mode": "literal",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 230,
+        "two_qubit_overhead": 165,
+        "swap_count": 0,
+        "depth": 279,
+        "size": 331
+      },
+      "faros": {
+        "two_qubit_gate_count": 230,
+        "two_qubit_overhead": 165,
+        "swap_count": 0,
+        "depth": 279,
+        "size": 331
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 166,
+        "multi_2q_frontiers": 2,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 2,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 25
+      },
+      "runtime_seconds": {
+        "baseline": 0.39267140001174994,
+        "faros": 0.3882312999921851,
+        "ratio": 0.9886925810755965
+      }
+    },
+    {
+      "benchmark": "adder_n10",
+      "layout": "seeded_random",
+      "num_qubits": 10,
+      "frontier_mode": "literal",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 215,
+        "two_qubit_overhead": 150,
+        "swap_count": 0,
+        "depth": 269,
+        "size": 316
+      },
+      "faros": {
+        "two_qubit_gate_count": 215,
+        "two_qubit_overhead": 150,
+        "swap_count": 0,
+        "depth": 269,
+        "size": 316
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 166,
+        "multi_2q_frontiers": 2,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 2,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 28
+      },
+      "runtime_seconds": {
+        "baseline": 0.3960445999982767,
+        "faros": 0.3882752000063192,
+        "ratio": 0.9803825124948269
+      }
+    },
+    {
+      "benchmark": "sat_n7",
+      "layout": "identity",
+      "num_qubits": 7,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 183,
+        "two_qubit_overhead": 123,
+        "swap_count": 0,
+        "depth": 238,
+        "size": 324
+      },
+      "faros": {
+        "two_qubit_gate_count": 183,
+        "two_qubit_overhead": 123,
+        "swap_count": 0,
+        "depth": 238,
+        "size": 324
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 61,
+        "multi_2q_frontiers": 16,
+        "expansion_only_frontiers": 14,
+        "maximum_literal_ready_2q": 2,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 16,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 21
+      },
+      "runtime_seconds": {
+        "baseline": 0.1580950999923516,
+        "faros": 0.16044560000591446,
+        "ratio": 1.0148676335552245
+      }
+    },
+    {
+      "benchmark": "sat_n7",
+      "layout": "reverse",
+      "num_qubits": 7,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 183,
+        "two_qubit_overhead": 123,
+        "swap_count": 0,
+        "depth": 238,
+        "size": 324
+      },
+      "faros": {
+        "two_qubit_gate_count": 183,
+        "two_qubit_overhead": 123,
+        "swap_count": 0,
+        "depth": 238,
+        "size": 324
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 61,
+        "multi_2q_frontiers": 16,
+        "expansion_only_frontiers": 14,
+        "maximum_literal_ready_2q": 2,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 16,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 21
+      },
+      "runtime_seconds": {
+        "baseline": 0.16550220000499394,
+        "faros": 0.16113369999220595,
+        "ratio": 0.9736045804064467
+      }
+    },
+    {
+      "benchmark": "sat_n7",
+      "layout": "grid_shift",
+      "num_qubits": 7,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 183,
+        "two_qubit_overhead": 123,
+        "swap_count": 0,
+        "depth": 238,
+        "size": 324
+      },
+      "faros": {
+        "two_qubit_gate_count": 183,
+        "two_qubit_overhead": 123,
+        "swap_count": 0,
+        "depth": 238,
+        "size": 324
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 61,
+        "multi_2q_frontiers": 16,
+        "expansion_only_frontiers": 14,
+        "maximum_literal_ready_2q": 2,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 16,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 21
+      },
+      "runtime_seconds": {
+        "baseline": 0.163677499993355,
+        "faros": 0.16268639999907464,
+        "ratio": 0.9939448000224795
+      }
+    },
+    {
+      "benchmark": "sat_n7",
+      "layout": "seeded_random",
+      "num_qubits": 7,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 192,
+        "two_qubit_overhead": 132,
+        "swap_count": 0,
+        "depth": 245,
+        "size": 333
+      },
+      "faros": {
+        "two_qubit_gate_count": 192,
+        "two_qubit_overhead": 132,
+        "swap_count": 0,
+        "depth": 245,
+        "size": 333
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 61,
+        "multi_2q_frontiers": 16,
+        "expansion_only_frontiers": 14,
+        "maximum_literal_ready_2q": 2,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 16,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 1,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 1,
+        "blocks_with_layout_change": 26
+      },
+      "runtime_seconds": {
+        "baseline": 0.16593770000326913,
+        "faros": 0.1755154999991646,
+        "ratio": 1.0577192524405652
+      }
+    },
+    {
+      "benchmark": "qec_en_n5",
+      "layout": "identity",
+      "num_qubits": 5,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 28,
+        "two_qubit_overhead": 18,
+        "swap_count": 0,
+        "depth": 40,
+        "size": 64
+      },
+      "faros": {
+        "two_qubit_gate_count": 28,
+        "two_qubit_overhead": 18,
+        "swap_count": 0,
+        "depth": 40,
+        "size": 64
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 10,
+        "multi_2q_frontiers": 0,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 1,
+        "backend_distinguishable_frontiers": 0,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 5
+      },
+      "runtime_seconds": {
+        "baseline": 0.026930599997285753,
+        "faros": 0.027592600003117695,
+        "ratio": 1.024581702817563
+      }
+    },
+    {
+      "benchmark": "qec_en_n5",
+      "layout": "reverse",
+      "num_qubits": 5,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 28,
+        "two_qubit_overhead": 18,
+        "swap_count": 0,
+        "depth": 40,
+        "size": 64
+      },
+      "faros": {
+        "two_qubit_gate_count": 28,
+        "two_qubit_overhead": 18,
+        "swap_count": 0,
+        "depth": 40,
+        "size": 64
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 10,
+        "multi_2q_frontiers": 0,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 1,
+        "backend_distinguishable_frontiers": 0,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 5
+      },
+      "runtime_seconds": {
+        "baseline": 0.029530700005125254,
+        "faros": 0.027944799992837943,
+        "ratio": 0.9462965655398596
+      }
+    },
+    {
+      "benchmark": "qec_en_n5",
+      "layout": "grid_shift",
+      "num_qubits": 5,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 28,
+        "two_qubit_overhead": 18,
+        "swap_count": 0,
+        "depth": 40,
+        "size": 64
+      },
+      "faros": {
+        "two_qubit_gate_count": 28,
+        "two_qubit_overhead": 18,
+        "swap_count": 0,
+        "depth": 40,
+        "size": 64
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 10,
+        "multi_2q_frontiers": 0,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 1,
+        "backend_distinguishable_frontiers": 0,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 5
+      },
+      "runtime_seconds": {
+        "baseline": 0.030371699991519563,
+        "faros": 0.03031070000724867,
+        "ratio": 0.9979915518628221
+      }
+    },
+    {
+      "benchmark": "qec_en_n5",
+      "layout": "seeded_random",
+      "num_qubits": 5,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 31,
+        "two_qubit_overhead": 21,
+        "swap_count": 0,
+        "depth": 37,
+        "size": 67
+      },
+      "faros": {
+        "two_qubit_gate_count": 31,
+        "two_qubit_overhead": 21,
+        "swap_count": 0,
+        "depth": 37,
+        "size": 67
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 10,
+        "multi_2q_frontiers": 0,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 1,
+        "backend_distinguishable_frontiers": 0,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 3
+      },
+      "runtime_seconds": {
+        "baseline": 0.02942980000807438,
+        "faros": 0.02611849999811966,
+        "ratio": 0.8874847940167371
+      }
+    },
+    {
+      "benchmark": "qf21_n15",
+      "layout": "identity",
+      "num_qubits": 15,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 442,
+        "two_qubit_overhead": 327,
+        "swap_count": 0,
+        "depth": 461,
+        "size": 683
+      },
+      "faros": {
+        "two_qubit_gate_count": 436,
+        "two_qubit_overhead": 321,
+        "swap_count": 0,
+        "depth": 458,
+        "size": 677
+      },
+      "delta": {
+        "two_qubit_gate_count": -6,
+        "two_qubit_overhead": -6,
+        "swap_count": 0,
+        "depth": -3,
+        "size": -6
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 116,
+        "multi_2q_frontiers": 3,
+        "expansion_only_frontiers": 3,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 3,
+        "effective_intervention_frontiers": 1,
+        "routing_preview_frontiers": 1,
+        "routing_preview_accepted_frontiers": 1,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 52
+      },
+      "runtime_seconds": {
+        "baseline": 0.30471499999111984,
+        "faros": 0.3126179999962915,
+        "ratio": 1.0259357104356595
+      }
+    },
+    {
+      "benchmark": "qf21_n15",
+      "layout": "reverse",
+      "num_qubits": 15,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 442,
+        "two_qubit_overhead": 327,
+        "swap_count": 0,
+        "depth": 458,
+        "size": 683
+      },
+      "faros": {
+        "two_qubit_gate_count": 436,
+        "two_qubit_overhead": 321,
+        "swap_count": 0,
+        "depth": 455,
+        "size": 677
+      },
+      "delta": {
+        "two_qubit_gate_count": -6,
+        "two_qubit_overhead": -6,
+        "swap_count": 0,
+        "depth": -3,
+        "size": -6
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 116,
+        "multi_2q_frontiers": 3,
+        "expansion_only_frontiers": 3,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 3,
+        "effective_intervention_frontiers": 1,
+        "routing_preview_frontiers": 1,
+        "routing_preview_accepted_frontiers": 1,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 51
+      },
+      "runtime_seconds": {
+        "baseline": 0.31439790000149515,
+        "faros": 0.314099899987923,
+        "ratio": 0.9990521564756929
+      }
+    },
+    {
+      "benchmark": "qf21_n15",
+      "layout": "grid_shift",
+      "num_qubits": 15,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 442,
+        "two_qubit_overhead": 327,
+        "swap_count": 0,
+        "depth": 461,
+        "size": 683
+      },
+      "faros": {
+        "two_qubit_gate_count": 436,
+        "two_qubit_overhead": 321,
+        "swap_count": 0,
+        "depth": 458,
+        "size": 677
+      },
+      "delta": {
+        "two_qubit_gate_count": -6,
+        "two_qubit_overhead": -6,
+        "swap_count": 0,
+        "depth": -3,
+        "size": -6
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 116,
+        "multi_2q_frontiers": 3,
+        "expansion_only_frontiers": 3,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 3,
+        "effective_intervention_frontiers": 1,
+        "routing_preview_frontiers": 1,
+        "routing_preview_accepted_frontiers": 1,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 52
+      },
+      "runtime_seconds": {
+        "baseline": 0.3112397999939276,
+        "faros": 0.31547660000796895,
+        "ratio": 1.0136126549821842
+      }
+    },
+    {
+      "benchmark": "qf21_n15",
+      "layout": "seeded_random",
+      "num_qubits": 15,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 424,
+        "two_qubit_overhead": 309,
+        "swap_count": 0,
+        "depth": 449,
+        "size": 665
+      },
+      "faros": {
+        "two_qubit_gate_count": 424,
+        "two_qubit_overhead": 309,
+        "swap_count": 0,
+        "depth": 449,
+        "size": 665
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 116,
+        "multi_2q_frontiers": 4,
+        "expansion_only_frontiers": 4,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 4,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 49
+      },
+      "runtime_seconds": {
+        "baseline": 0.31295289999980014,
+        "faros": 0.304008299994166,
+        "ratio": 0.9714187022851047
+      }
+    },
+    {
+      "benchmark": "bv_n19",
+      "layout": "identity",
+      "num_qubits": 19,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 105,
+        "two_qubit_overhead": 87,
+        "swap_count": 0,
+        "depth": 127,
+        "size": 216
+      },
+      "faros": {
+        "two_qubit_gate_count": 105,
+        "two_qubit_overhead": 87,
+        "swap_count": 0,
+        "depth": 127,
+        "size": 216
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 19,
+        "multi_2q_frontiers": 0,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 1,
+        "backend_distinguishable_frontiers": 0,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 9
+      },
+      "runtime_seconds": {
+        "baseline": 0.05624340000213124,
+        "faros": 0.05610960000194609,
+        "ratio": 0.9976210542004915
+      }
+    },
+    {
+      "benchmark": "bv_n19",
+      "layout": "reverse",
+      "num_qubits": 19,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 105,
+        "two_qubit_overhead": 87,
+        "swap_count": 0,
+        "depth": 137,
+        "size": 216
+      },
+      "faros": {
+        "two_qubit_gate_count": 105,
+        "two_qubit_overhead": 87,
+        "swap_count": 0,
+        "depth": 137,
+        "size": 216
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 19,
+        "multi_2q_frontiers": 0,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 1,
+        "backend_distinguishable_frontiers": 0,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 9
+      },
+      "runtime_seconds": {
+        "baseline": 0.06208370000240393,
+        "faros": 0.057024899986572564,
+        "ratio": 0.9185164541476187
+      }
+    },
+    {
+      "benchmark": "bv_n19",
+      "layout": "grid_shift",
+      "num_qubits": 19,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 99,
+        "two_qubit_overhead": 81,
+        "swap_count": 0,
+        "depth": 125,
+        "size": 210
+      },
+      "faros": {
+        "two_qubit_gate_count": 99,
+        "two_qubit_overhead": 81,
+        "swap_count": 0,
+        "depth": 125,
+        "size": 210
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 19,
+        "multi_2q_frontiers": 0,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 1,
+        "backend_distinguishable_frontiers": 0,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 9
+      },
+      "runtime_seconds": {
+        "baseline": 0.05951190000632778,
+        "faros": 0.056506099994294345,
+        "ratio": 0.9494924542534546
+      }
+    },
+    {
+      "benchmark": "bv_n19",
+      "layout": "seeded_random",
+      "num_qubits": 19,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 144,
+        "two_qubit_overhead": 126,
+        "swap_count": 0,
+        "depth": 112,
+        "size": 255
+      },
+      "faros": {
+        "two_qubit_gate_count": 144,
+        "two_qubit_overhead": 126,
+        "swap_count": 0,
+        "depth": 112,
+        "size": 255
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 19,
+        "multi_2q_frontiers": 0,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 1,
+        "backend_distinguishable_frontiers": 0,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 9
+      },
+      "runtime_seconds": {
+        "baseline": 0.06054679999942891,
+        "faros": 0.056939599991892464,
+        "ratio": 0.9404229454311298
+      }
+    },
+    {
+      "benchmark": "dnn_n16",
+      "layout": "identity",
+      "num_qubits": 16,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 561,
+        "two_qubit_overhead": 177,
+        "swap_count": 0,
+        "depth": 1985,
+        "size": 3009
+      },
+      "faros": {
+        "two_qubit_gate_count": 582,
+        "two_qubit_overhead": 198,
+        "swap_count": 0,
+        "depth": 1924,
+        "size": 3030
+      },
+      "delta": {
+        "two_qubit_gate_count": 21,
+        "two_qubit_overhead": 21,
+        "swap_count": 0,
+        "depth": -61,
+        "size": 21
+      },
+      "outcome": "loss",
+      "diagnostics": {
+        "frontiers_examined": 385,
+        "multi_2q_frontiers": 357,
+        "expansion_only_frontiers": 357,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 355,
+        "effective_intervention_frontiers": 201,
+        "routing_preview_frontiers": 219,
+        "routing_preview_accepted_frontiers": 201,
+        "routing_preview_rejected_frontiers": 18,
+        "blocks_with_layout_change": 28
+      },
+      "runtime_seconds": {
+        "baseline": 1.0254559999884805,
+        "faros": 3.716091800000868,
+        "ratio": 3.6238432463631916
+      }
+    },
+    {
+      "benchmark": "dnn_n16",
+      "layout": "reverse",
+      "num_qubits": 16,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 570,
+        "two_qubit_overhead": 186,
+        "swap_count": 0,
+        "depth": 1989,
+        "size": 3018
+      },
+      "faros": {
+        "two_qubit_gate_count": 546,
+        "two_qubit_overhead": 162,
+        "swap_count": 0,
+        "depth": 1964,
+        "size": 2994
+      },
+      "delta": {
+        "two_qubit_gate_count": -24,
+        "two_qubit_overhead": -24,
+        "swap_count": 0,
+        "depth": -25,
+        "size": -24
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 385,
+        "multi_2q_frontiers": 342,
+        "expansion_only_frontiers": 342,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 334,
+        "effective_intervention_frontiers": 214,
+        "routing_preview_frontiers": 218,
+        "routing_preview_accepted_frontiers": 214,
+        "routing_preview_rejected_frontiers": 4,
+        "blocks_with_layout_change": 25
+      },
+      "runtime_seconds": {
+        "baseline": 1.1546842000097968,
+        "faros": 3.687084799996228,
+        "ratio": 3.1931542840587457
+      }
+    },
+    {
+      "benchmark": "dnn_n16",
+      "layout": "grid_shift",
+      "num_qubits": 16,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 561,
+        "two_qubit_overhead": 177,
+        "swap_count": 0,
+        "depth": 1985,
+        "size": 3009
+      },
+      "faros": {
+        "two_qubit_gate_count": 582,
+        "two_qubit_overhead": 198,
+        "swap_count": 0,
+        "depth": 1908,
+        "size": 3030
+      },
+      "delta": {
+        "two_qubit_gate_count": 21,
+        "two_qubit_overhead": 21,
+        "swap_count": 0,
+        "depth": -77,
+        "size": 21
+      },
+      "outcome": "loss",
+      "diagnostics": {
+        "frontiers_examined": 385,
+        "multi_2q_frontiers": 357,
+        "expansion_only_frontiers": 357,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 355,
+        "effective_intervention_frontiers": 206,
+        "routing_preview_frontiers": 220,
+        "routing_preview_accepted_frontiers": 206,
+        "routing_preview_rejected_frontiers": 14,
+        "blocks_with_layout_change": 28
+      },
+      "runtime_seconds": {
+        "baseline": 1.110941399994772,
+        "faros": 3.56366290000733,
+        "ratio": 3.2077865673419863
+      }
+    },
+    {
+      "benchmark": "dnn_n16",
+      "layout": "seeded_random",
+      "num_qubits": 16,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 624,
+        "two_qubit_overhead": 240,
+        "swap_count": 0,
+        "depth": 2036,
+        "size": 3072
+      },
+      "faros": {
+        "two_qubit_gate_count": 663,
+        "two_qubit_overhead": 279,
+        "swap_count": 0,
+        "depth": 2031,
+        "size": 3111
+      },
+      "delta": {
+        "two_qubit_gate_count": 39,
+        "two_qubit_overhead": 39,
+        "swap_count": 0,
+        "depth": -5,
+        "size": 39
+      },
+      "outcome": "loss",
+      "diagnostics": {
+        "frontiers_examined": 385,
+        "multi_2q_frontiers": 351,
+        "expansion_only_frontiers": 351,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 350,
+        "effective_intervention_frontiers": 234,
+        "routing_preview_frontiers": 234,
+        "routing_preview_accepted_frontiers": 234,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 34
+      },
+      "runtime_seconds": {
+        "baseline": 1.2010584999952698,
+        "faros": 3.9472123000014108,
+        "ratio": 3.286444665282296
+      }
+    },
+    {
+      "benchmark": "qec9xz_n17",
+      "layout": "identity",
+      "num_qubits": 17,
+      "frontier_mode": "literal",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 254,
+        "two_qubit_overhead": 222,
+        "swap_count": 0,
+        "depth": 243,
+        "size": 317
+      },
+      "faros": {
+        "two_qubit_gate_count": 212,
+        "two_qubit_overhead": 180,
+        "swap_count": 0,
+        "depth": 197,
+        "size": 275
+      },
+      "delta": {
+        "two_qubit_gate_count": -42,
+        "two_qubit_overhead": -42,
+        "swap_count": 0,
+        "depth": -46,
+        "size": -42
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 95,
+        "multi_2q_frontiers": 50,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 49,
+        "effective_intervention_frontiers": 12,
+        "routing_preview_frontiers": 39,
+        "routing_preview_accepted_frontiers": 12,
+        "routing_preview_rejected_frontiers": 27,
+        "blocks_with_layout_change": 19
+      },
+      "runtime_seconds": {
+        "baseline": 0.24158889999671374,
+        "faros": 0.6233915000048,
+        "ratio": 2.580381383471177
+      }
+    },
+    {
+      "benchmark": "qec9xz_n17",
+      "layout": "reverse",
+      "num_qubits": 17,
+      "frontier_mode": "literal",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 230,
+        "two_qubit_overhead": 198,
+        "swap_count": 0,
+        "depth": 233,
+        "size": 293
+      },
+      "faros": {
+        "two_qubit_gate_count": 215,
+        "two_qubit_overhead": 183,
+        "swap_count": 0,
+        "depth": 200,
+        "size": 278
+      },
+      "delta": {
+        "two_qubit_gate_count": -15,
+        "two_qubit_overhead": -15,
+        "swap_count": 0,
+        "depth": -33,
+        "size": -15
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 95,
+        "multi_2q_frontiers": 43,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 43,
+        "effective_intervention_frontiers": 14,
+        "routing_preview_frontiers": 35,
+        "routing_preview_accepted_frontiers": 14,
+        "routing_preview_rejected_frontiers": 21,
+        "blocks_with_layout_change": 20
+      },
+      "runtime_seconds": {
+        "baseline": 0.24926029999915045,
+        "faros": 0.6166998000117019,
+        "ratio": 2.4741196252022637
+      }
+    },
+    {
+      "benchmark": "qec9xz_n17",
+      "layout": "grid_shift",
+      "num_qubits": 17,
+      "frontier_mode": "literal",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 254,
+        "two_qubit_overhead": 222,
+        "swap_count": 0,
+        "depth": 243,
+        "size": 317
+      },
+      "faros": {
+        "two_qubit_gate_count": 212,
+        "two_qubit_overhead": 180,
+        "swap_count": 0,
+        "depth": 197,
+        "size": 275
+      },
+      "delta": {
+        "two_qubit_gate_count": -42,
+        "two_qubit_overhead": -42,
+        "swap_count": 0,
+        "depth": -46,
+        "size": -42
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 95,
+        "multi_2q_frontiers": 50,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 49,
+        "effective_intervention_frontiers": 12,
+        "routing_preview_frontiers": 39,
+        "routing_preview_accepted_frontiers": 12,
+        "routing_preview_rejected_frontiers": 27,
+        "blocks_with_layout_change": 19
+      },
+      "runtime_seconds": {
+        "baseline": 0.2504606000002241,
+        "faros": 0.6432104999985313,
+        "ratio": 2.568110513182336
+      }
+    },
+    {
+      "benchmark": "qec9xz_n17",
+      "layout": "seeded_random",
+      "num_qubits": 17,
+      "frontier_mode": "literal",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 278,
+        "two_qubit_overhead": 246,
+        "swap_count": 0,
+        "depth": 246,
+        "size": 341
+      },
+      "faros": {
+        "two_qubit_gate_count": 257,
+        "two_qubit_overhead": 225,
+        "swap_count": 0,
+        "depth": 223,
+        "size": 320
+      },
+      "delta": {
+        "two_qubit_gate_count": -21,
+        "two_qubit_overhead": -21,
+        "swap_count": 0,
+        "depth": -23,
+        "size": -21
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 95,
+        "multi_2q_frontiers": 41,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 41,
+        "effective_intervention_frontiers": 19,
+        "routing_preview_frontiers": 37,
+        "routing_preview_accepted_frontiers": 19,
+        "routing_preview_rejected_frontiers": 18,
+        "blocks_with_layout_change": 18
+      },
+      "runtime_seconds": {
+        "baseline": 0.31855490000452846,
+        "faros": 0.6269288000039523,
+        "ratio": 1.9680400458289613
+      }
+    },
+    {
+      "benchmark": "qram_n20",
+      "layout": "identity",
+      "num_qubits": 20,
+      "frontier_mode": "literal",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 634,
+        "two_qubit_overhead": 498,
+        "swap_count": 0,
+        "depth": 658,
+        "size": 844
+      },
+      "faros": {
+        "two_qubit_gate_count": 634,
+        "two_qubit_overhead": 498,
+        "swap_count": 0,
+        "depth": 657,
+        "size": 844
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": -1,
+        "size": 0
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 346,
+        "multi_2q_frontiers": 35,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 35,
+        "effective_intervention_frontiers": 1,
+        "routing_preview_frontiers": 8,
+        "routing_preview_accepted_frontiers": 1,
+        "routing_preview_rejected_frontiers": 7,
+        "blocks_with_layout_change": 78
+      },
+      "runtime_seconds": {
+        "baseline": 0.8868833000015002,
+        "faros": 0.9652072999888333,
+        "ratio": 1.0883137612211218
+      }
+    },
+    {
+      "benchmark": "qram_n20",
+      "layout": "reverse",
+      "num_qubits": 20,
+      "frontier_mode": "literal",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 649,
+        "two_qubit_overhead": 513,
+        "swap_count": 0,
+        "depth": 676,
+        "size": 859
+      },
+      "faros": {
+        "two_qubit_gate_count": 649,
+        "two_qubit_overhead": 513,
+        "swap_count": 0,
+        "depth": 676,
+        "size": 859
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 346,
+        "multi_2q_frontiers": 37,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 37,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 9,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 9,
+        "blocks_with_layout_change": 87
+      },
+      "runtime_seconds": {
+        "baseline": 0.8809019999898737,
+        "faros": 0.9722306999901775,
+        "ratio": 1.1036763453838834
+      }
+    },
+    {
+      "benchmark": "qram_n20",
+      "layout": "grid_shift",
+      "num_qubits": 20,
+      "frontier_mode": "literal",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 664,
+        "two_qubit_overhead": 528,
+        "swap_count": 0,
+        "depth": 688,
+        "size": 874
+      },
+      "faros": {
+        "two_qubit_gate_count": 664,
+        "two_qubit_overhead": 528,
+        "swap_count": 0,
+        "depth": 687,
+        "size": 874
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": -1,
+        "size": 0
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 346,
+        "multi_2q_frontiers": 35,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 35,
+        "effective_intervention_frontiers": 1,
+        "routing_preview_frontiers": 8,
+        "routing_preview_accepted_frontiers": 1,
+        "routing_preview_rejected_frontiers": 7,
+        "blocks_with_layout_change": 76
+      },
+      "runtime_seconds": {
+        "baseline": 0.9341791000042576,
+        "faros": 0.9585605999891413,
+        "ratio": 1.026099384994561
+      }
+    },
+    {
+      "benchmark": "qram_n20",
+      "layout": "seeded_random",
+      "num_qubits": 20,
+      "frontier_mode": "literal",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 652,
+        "two_qubit_overhead": 516,
+        "swap_count": 0,
+        "depth": 683,
+        "size": 862
+      },
+      "faros": {
+        "two_qubit_gate_count": 652,
+        "two_qubit_overhead": 516,
+        "swap_count": 0,
+        "depth": 678,
+        "size": 862
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": -5,
+        "size": 0
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 346,
+        "multi_2q_frontiers": 9,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 9,
+        "effective_intervention_frontiers": 2,
+        "routing_preview_frontiers": 2,
+        "routing_preview_accepted_frontiers": 2,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 82
+      },
+      "runtime_seconds": {
+        "baseline": 0.8754454000008991,
+        "faros": 0.896491599996807,
+        "ratio": 1.0240405626620306
+      }
+    },
+    {
+      "benchmark": "cat_state_n22",
+      "layout": "identity",
+      "num_qubits": 22,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 78,
+        "two_qubit_overhead": 57,
+        "swap_count": 0,
+        "depth": 63,
+        "size": 81
+      },
+      "faros": {
+        "two_qubit_gate_count": 78,
+        "two_qubit_overhead": 57,
+        "swap_count": 0,
+        "depth": 63,
+        "size": 81
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 21,
+        "multi_2q_frontiers": 0,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 1,
+        "backend_distinguishable_frontiers": 0,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 4
+      },
+      "runtime_seconds": {
+        "baseline": 0.05620410000847187,
+        "faros": 0.05590590000792872,
+        "ratio": 0.9946943372369952
+      }
+    },
+    {
+      "benchmark": "cat_state_n22",
+      "layout": "reverse",
+      "num_qubits": 22,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 84,
+        "two_qubit_overhead": 63,
+        "swap_count": 0,
+        "depth": 63,
+        "size": 87
+      },
+      "faros": {
+        "two_qubit_gate_count": 84,
+        "two_qubit_overhead": 63,
+        "swap_count": 0,
+        "depth": 63,
+        "size": 87
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 21,
+        "multi_2q_frontiers": 0,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 1,
+        "backend_distinguishable_frontiers": 0,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 4
+      },
+      "runtime_seconds": {
+        "baseline": 0.05986229999689385,
+        "faros": 0.05567240000527818,
+        "ratio": 0.9300077011435731
+      }
+    },
+    {
+      "benchmark": "cat_state_n22",
+      "layout": "grid_shift",
+      "num_qubits": 22,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 81,
+        "two_qubit_overhead": 60,
+        "swap_count": 0,
+        "depth": 63,
+        "size": 84
+      },
+      "faros": {
+        "two_qubit_gate_count": 81,
+        "two_qubit_overhead": 60,
+        "swap_count": 0,
+        "depth": 63,
+        "size": 84
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 21,
+        "multi_2q_frontiers": 0,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 1,
+        "backend_distinguishable_frontiers": 0,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 3
+      },
+      "runtime_seconds": {
+        "baseline": 0.05951019999338314,
+        "faros": 0.05676120000134688,
+        "ratio": 0.9538062383870006
+      }
+    },
+    {
+      "benchmark": "cat_state_n22",
+      "layout": "seeded_random",
+      "num_qubits": 22,
+      "frontier_mode": "expanded",
+      "active": false,
+      "baseline": {
+        "two_qubit_gate_count": 198,
+        "two_qubit_overhead": 177,
+        "swap_count": 0,
+        "depth": 138,
+        "size": 201
+      },
+      "faros": {
+        "two_qubit_gate_count": 198,
+        "two_qubit_overhead": 177,
+        "swap_count": 0,
+        "depth": 138,
+        "size": 201
+      },
+      "delta": {
+        "two_qubit_gate_count": 0,
+        "two_qubit_overhead": 0,
+        "swap_count": 0,
+        "depth": 0,
+        "size": 0
+      },
+      "outcome": "tie",
+      "diagnostics": {
+        "frontiers_examined": 21,
+        "multi_2q_frontiers": 0,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 1,
+        "backend_distinguishable_frontiers": 0,
+        "effective_intervention_frontiers": 0,
+        "routing_preview_frontiers": 0,
+        "routing_preview_accepted_frontiers": 0,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 11
+      },
+      "runtime_seconds": {
+        "baseline": 0.06659069999295752,
+        "faros": 0.06512949999887496,
+        "ratio": 0.9780569960334237
+      }
+    },
+    {
+      "benchmark": "ising_n26",
+      "layout": "identity",
+      "num_qubits": 26,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 113,
+        "two_qubit_overhead": 63,
+        "swap_count": 0,
+        "depth": 131,
+        "size": 240
+      },
+      "faros": {
+        "two_qubit_gate_count": 119,
+        "two_qubit_overhead": 69,
+        "swap_count": 0,
+        "depth": 157,
+        "size": 246
+      },
+      "delta": {
+        "two_qubit_gate_count": 6,
+        "two_qubit_overhead": 6,
+        "swap_count": 0,
+        "depth": 26,
+        "size": 6
+      },
+      "outcome": "loss",
+      "diagnostics": {
+        "frontiers_examined": 50,
+        "multi_2q_frontiers": 46,
+        "expansion_only_frontiers": 46,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 46,
+        "effective_intervention_frontiers": 32,
+        "routing_preview_frontiers": 34,
+        "routing_preview_accepted_frontiers": 32,
+        "routing_preview_rejected_frontiers": 2,
+        "blocks_with_layout_change": 4
+      },
+      "runtime_seconds": {
+        "baseline": 0.1321109999989858,
+        "faros": 0.4962706999940565,
+        "ratio": 3.756467667324192
+      }
+    },
+    {
+      "benchmark": "ising_n26",
+      "layout": "reverse",
+      "num_qubits": 26,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 134,
+        "two_qubit_overhead": 84,
+        "swap_count": 0,
+        "depth": 140,
+        "size": 261
+      },
+      "faros": {
+        "two_qubit_gate_count": 122,
+        "two_qubit_overhead": 72,
+        "swap_count": 0,
+        "depth": 157,
+        "size": 249
+      },
+      "delta": {
+        "two_qubit_gate_count": -12,
+        "two_qubit_overhead": -12,
+        "swap_count": 0,
+        "depth": 17,
+        "size": -12
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 50,
+        "multi_2q_frontiers": 46,
+        "expansion_only_frontiers": 46,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 46,
+        "effective_intervention_frontiers": 32,
+        "routing_preview_frontiers": 32,
+        "routing_preview_accepted_frontiers": 32,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 5
+      },
+      "runtime_seconds": {
+        "baseline": 0.14209069999924395,
+        "faros": 0.48177209999994375,
+        "ratio": 3.3905955843873468
+      }
+    },
+    {
+      "benchmark": "ising_n26",
+      "layout": "grid_shift",
+      "num_qubits": 26,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 119,
+        "two_qubit_overhead": 69,
+        "swap_count": 0,
+        "depth": 137,
+        "size": 246
+      },
+      "faros": {
+        "two_qubit_gate_count": 116,
+        "two_qubit_overhead": 66,
+        "swap_count": 0,
+        "depth": 155,
+        "size": 243
+      },
+      "delta": {
+        "two_qubit_gate_count": -3,
+        "two_qubit_overhead": -3,
+        "swap_count": 0,
+        "depth": 18,
+        "size": -3
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 50,
+        "multi_2q_frontiers": 48,
+        "expansion_only_frontiers": 48,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 48,
+        "effective_intervention_frontiers": 30,
+        "routing_preview_frontiers": 34,
+        "routing_preview_accepted_frontiers": 30,
+        "routing_preview_rejected_frontiers": 4,
+        "blocks_with_layout_change": 4
+      },
+      "runtime_seconds": {
+        "baseline": 0.13521160000527743,
+        "faros": 0.4983025999972597,
+        "ratio": 3.685353919174172
+      }
+    },
+    {
+      "benchmark": "ising_n26",
+      "layout": "seeded_random",
+      "num_qubits": 26,
+      "frontier_mode": "expanded",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 287,
+        "two_qubit_overhead": 237,
+        "swap_count": 0,
+        "depth": 250,
+        "size": 414
+      },
+      "faros": {
+        "two_qubit_gate_count": 284,
+        "two_qubit_overhead": 234,
+        "swap_count": 0,
+        "depth": 267,
+        "size": 411
+      },
+      "delta": {
+        "two_qubit_gate_count": -3,
+        "two_qubit_overhead": -3,
+        "swap_count": 0,
+        "depth": 17,
+        "size": -3
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 50,
+        "multi_2q_frontiers": 46,
+        "expansion_only_frontiers": 46,
+        "maximum_literal_ready_2q": 1,
+        "maximum_expanded_ready_2q": 2,
+        "backend_distinguishable_frontiers": 45,
+        "effective_intervention_frontiers": 24,
+        "routing_preview_frontiers": 24,
+        "routing_preview_accepted_frontiers": 24,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 25
+      },
+      "runtime_seconds": {
+        "baseline": 0.15291520000027958,
+        "faros": 0.42069260000425857,
+        "ratio": 2.751149656826067
+      }
+    },
+    {
+      "benchmark": "wstate_n27",
+      "layout": "identity",
+      "num_qubits": 27,
+      "frontier_mode": "literal",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 244,
+        "two_qubit_overhead": 192,
+        "swap_count": 0,
+        "depth": 320,
+        "size": 401
+      },
+      "faros": {
+        "two_qubit_gate_count": 235,
+        "two_qubit_overhead": 183,
+        "swap_count": 0,
+        "depth": 311,
+        "size": 392
+      },
+      "delta": {
+        "two_qubit_gate_count": -9,
+        "two_qubit_overhead": -9,
+        "swap_count": 0,
+        "depth": -9,
+        "size": -9
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 209,
+        "multi_2q_frontiers": 35,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 35,
+        "effective_intervention_frontiers": 16,
+        "routing_preview_frontiers": 16,
+        "routing_preview_accepted_frontiers": 16,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 23
+      },
+      "runtime_seconds": {
+        "baseline": 0.5252565000118921,
+        "faros": 0.6794928000017535,
+        "ratio": 1.2936399644485492
+      }
+    },
+    {
+      "benchmark": "wstate_n27",
+      "layout": "reverse",
+      "num_qubits": 27,
+      "frontier_mode": "literal",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 268,
+        "two_qubit_overhead": 216,
+        "swap_count": 0,
+        "depth": 339,
+        "size": 425
+      },
+      "faros": {
+        "two_qubit_gate_count": 226,
+        "two_qubit_overhead": 174,
+        "swap_count": 0,
+        "depth": 311,
+        "size": 383
+      },
+      "delta": {
+        "two_qubit_gate_count": -42,
+        "two_qubit_overhead": -42,
+        "swap_count": 0,
+        "depth": -28,
+        "size": -42
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 209,
+        "multi_2q_frontiers": 37,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 37,
+        "effective_intervention_frontiers": 16,
+        "routing_preview_frontiers": 16,
+        "routing_preview_accepted_frontiers": 16,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 26
+      },
+      "runtime_seconds": {
+        "baseline": 0.5247073999926215,
+        "faros": 0.6879725000035251,
+        "ratio": 1.3111545596902185
+      }
+    },
+    {
+      "benchmark": "wstate_n27",
+      "layout": "grid_shift",
+      "num_qubits": 27,
+      "frontier_mode": "literal",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 265,
+        "two_qubit_overhead": 213,
+        "swap_count": 0,
+        "depth": 340,
+        "size": 422
+      },
+      "faros": {
+        "two_qubit_gate_count": 274,
+        "two_qubit_overhead": 222,
+        "swap_count": 0,
+        "depth": 346,
+        "size": 431
+      },
+      "delta": {
+        "two_qubit_gate_count": 9,
+        "two_qubit_overhead": 9,
+        "swap_count": 0,
+        "depth": 6,
+        "size": 9
+      },
+      "outcome": "loss",
+      "diagnostics": {
+        "frontiers_examined": 209,
+        "multi_2q_frontiers": 36,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 36,
+        "effective_intervention_frontiers": 20,
+        "routing_preview_frontiers": 20,
+        "routing_preview_accepted_frontiers": 20,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 27
+      },
+      "runtime_seconds": {
+        "baseline": 0.5235373000032268,
+        "faros": 0.7262088999996195,
+        "ratio": 1.3871196951872262
+      }
+    },
+    {
+      "benchmark": "wstate_n27",
+      "layout": "seeded_random",
+      "num_qubits": 27,
+      "frontier_mode": "literal",
+      "active": true,
+      "baseline": {
+        "two_qubit_gate_count": 538,
+        "two_qubit_overhead": 486,
+        "swap_count": 0,
+        "depth": 498,
+        "size": 695
+      },
+      "faros": {
+        "two_qubit_gate_count": 427,
+        "two_qubit_overhead": 375,
+        "swap_count": 0,
+        "depth": 443,
+        "size": 584
+      },
+      "delta": {
+        "two_qubit_gate_count": -111,
+        "two_qubit_overhead": -111,
+        "swap_count": 0,
+        "depth": -55,
+        "size": -111
+      },
+      "outcome": "win",
+      "diagnostics": {
+        "frontiers_examined": 209,
+        "multi_2q_frontiers": 34,
+        "expansion_only_frontiers": 0,
+        "maximum_literal_ready_2q": null,
+        "maximum_expanded_ready_2q": null,
+        "backend_distinguishable_frontiers": 29,
+        "effective_intervention_frontiers": 23,
+        "routing_preview_frontiers": 23,
+        "routing_preview_accepted_frontiers": 23,
+        "routing_preview_rejected_frontiers": 0,
+        "blocks_with_layout_change": 33
+      },
+      "runtime_seconds": {
+        "baseline": 0.5253808999987086,
+        "faros": 0.7629056000005221,
+        "ratio": 1.45209999069703
+      }
+    }
+  ]
+}

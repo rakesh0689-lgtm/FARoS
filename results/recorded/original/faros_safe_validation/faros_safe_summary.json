@@ -1,0 +1,68 @@
+{
+  "validation": "qasmbench_faros_safe",
+  "configuration": {
+    "cases": 60,
+    "block_size": 2,
+    "selection_key": [
+      "two_qubit_gate_count",
+      "depth",
+      "size"
+    ],
+    "selection_rule": "select FAROS iff FAROS key is strictly smaller than baseline key",
+    "routing_method": "sabre",
+    "routing_optimization_level": 0,
+    "routing_seed": 7,
+    "production_scheduler_modified": false,
+    "qasmbench_input": {
+      "representation": "frozen_o1_lowered_pre_routing",
+      "root": "benchmarks/derived/qasmbench_o1_lowered",
+      "manifest": "benchmarks/derived/qasmbench_o1_lowered/manifest.json",
+      "basis_gates": [
+        "id",
+        "rz",
+        "sx",
+        "x",
+        "cx"
+      ],
+      "optimization_level": 1,
+      "generation_qiskit_version": "2.5.2",
+      "hardware_constraints_used": false,
+      "routing_during_lowering": false,
+      "benchmark_count": 15
+    }
+  },
+  "guarantee": {
+    "statement": "For every evaluated case, the selected FAROS-Safe routing key is no worse than the matched baseline routing key.",
+    "routing_key": "K=(two_qubit_gate_count, depth,size)",
+    "baseline_is_portfolio_candidate": true
+  },
+  "summary": {
+    "cases": 60,
+    "ordinary_faros": {
+      "wins": 28,
+      "ties": 24,
+      "losses": 8
+    },
+    "faros_safe": {
+      "wins": 28,
+      "ties": 32,
+      "losses": 0
+    },
+    "selection": {
+      "faros": 28,
+      "baseline": 32
+    },
+    "safety": {
+      "retained_faros_wins": 28,
+      "sacrificed_faros_wins": 0,
+      "prevented_faros_losses": 8,
+      "losses_converted_to_ties": 8
+    },
+    "runtime": {
+      "mean_baseline_time_s": 0.40047609999989314,
+      "mean_faros_time_s": 0.7052439600006134,
+      "mean_portfolio_time_s": 1.1057200600005066,
+      "mean_portfolio_vs_faros_ratio": 3.1355681353502085
+    }
+  }
+}

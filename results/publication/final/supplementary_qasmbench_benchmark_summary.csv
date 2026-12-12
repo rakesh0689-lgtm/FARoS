@@ -1,0 +1,16 @@
+Benchmark,Qubits,Logical 2Q,Active / 4,FAROS W/T/L,Mean Delta SWAP,Mean Delta 2Q,Mean Delta Depth,Interventions,FAROS-Safe W/T/L
+hs4_n4,4,4,2,W1/T2/L1,0.0,0.0,0.5,4,W1/T3/L0
+qec_en_n5,5,10,0,W0/T4/L0,,,,0,W0/T4/L0
+qaoa_n6,6,54,4,W4/T0/L0,-2.25,-6.75,-11.5,33,W4/T0/L0
+sat_n7,7,60,0,W0/T4/L0,,,,0,W0/T4/L0
+dnn_n8,8,192,4,W4/T0/L0,-0.25,-0.75,-50.25,72,W4/T0/L0
+adder_n10,10,65,0,W0/T4/L0,,,,0,W0/T4/L0
+ising_n10,10,90,4,W2/T0/L2,1.0,3.0,-17.0,135,W2/T2/L0
+qf21_n15,15,115,3,W3/T1/L0,-2.0,-6.0,-3.0,3,W3/T1/L0
+dnn_n16,16,384,4,W1/T0/L3,4.75,14.25,-42.0,855,W1/T3/L0
+qec9xz_n17,17,32,4,W4/T0/L0,-10.0,-30.0,-37.0,57,W4/T0/L0
+bv_n19,19,18,0,W0/T4/L0,,,,0,W0/T4/L0
+qram_n20,20,136,3,W3/T1/L0,0.0,0.0,-2.333,4,W3/T1/L0
+cat_state_n22,22,21,0,W0/T4/L0,,,,0,W0/T4/L0
+ising_n26,26,50,4,W3/T0/L1,-1.0,-3.0,19.5,118,W3/T1/L0
+wstate_n27,27,52,4,W3/T0/L1,-12.75,-38.25,-21.5,75,W3/T1/L0

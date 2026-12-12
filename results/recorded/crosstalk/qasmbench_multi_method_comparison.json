@@ -1,0 +1,3670 @@
+{
+  "experiment": "qasmbench_multi_method_comparison",
+  "backend": {
+    "type": "GenericBackendV2",
+    "num_qubits": 27,
+    "backend_seed": 12345,
+    "topology": "3x9_sparse_bidirectional_grid"
+  },
+  "transpilation": {
+    "seed_transpiler": 12345,
+    "optimization_level": 1,
+    "policy": "each source circuit is transpiled once; all methods receive the identical physical circuit"
+  },
+  "benchmarks": [
+    "hs4_n4",
+    "qaoa_n6",
+    "dnn_n8",
+    "ising_n10",
+    "adder_n10",
+    "sat_n7",
+    "qec_en_n5",
+    "qf21_n15",
+    "bv_n19",
+    "dnn_n16",
+    "qec9xz_n17",
+    "qram_n20",
+    "cat_state_n22",
+    "ising_n26",
+    "wstate_n27"
+  ],
+  "methods": [
+    "ASAP",
+    "ALAP",
+    "Murali-style",
+    "CYCO-inspired",
+    "Adapted CAMEL",
+    "Full Local Pareto",
+    "Crosstalk-Aware Greedy",
+    "Cost-Sensitive Crosstalk",
+    "Crosstalk Pareto",
+    "Full FHIC"
+  ],
+  "results": [
+    {
+      "benchmark": "hs4_n4",
+      "source": {
+        "num_qubits": 4,
+        "num_gates": 28,
+        "depth": 9
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 28,
+        "depth": 11,
+        "transpilation_time_seconds": 1.463200300000608
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 28,
+          "num_layers": 11,
+          "total_duration": 1.743144e-06,
+          "parallel_operations": 17,
+          "average_layer_utilization": 2.5454545454545454,
+          "accumulated_error": 0.032289919366552566,
+          "scheduling_time": 0.00021030008792877197,
+          "total_crosstalk": 0.021084641974283787,
+          "num_schedule_layers": 11
+        },
+        "ALAP": {
+          "num_operations": 28,
+          "num_layers": 11,
+          "total_duration": 1.743144e-06,
+          "parallel_operations": 17,
+          "average_layer_utilization": 2.5454545454545454,
+          "accumulated_error": 0.032289919366552566,
+          "scheduling_time": 0.0009812000207602978,
+          "total_crosstalk": 0.021084641974283787,
+          "num_schedule_layers": 11
+        },
+        "Murali-style": {
+          "num_operations": 28,
+          "num_layers": 11,
+          "total_duration": 1.743144e-06,
+          "parallel_operations": 17,
+          "average_layer_utilization": 2.5454545454545454,
+          "accumulated_error": 0.032289919366552566,
+          "scheduling_time": 0.00026239966973662376,
+          "total_crosstalk": 0.021084641974283787,
+          "num_schedule_layers": 11
+        },
+        "CYCO-inspired": {
+          "num_operations": 28,
+          "num_layers": 11,
+          "total_duration": 1.743144e-06,
+          "parallel_operations": 17,
+          "average_layer_utilization": 2.5454545454545454,
+          "accumulated_error": 0.032289919366552566,
+          "scheduling_time": 0.0003781002014875412,
+          "total_crosstalk": 0.021084641974283787,
+          "num_schedule_layers": 11
+        },
+        "Adapted CAMEL": {
+          "num_operations": 28,
+          "num_layers": 11,
+          "total_duration": 1.743144e-06,
+          "parallel_operations": 17,
+          "average_layer_utilization": 2.5454545454545454,
+          "accumulated_error": 0.032289919366552566,
+          "scheduling_time": 0.0002722996287047863,
+          "total_crosstalk": 0.021084641974283787,
+          "num_schedule_layers": 11
+        },
+        "Full Local Pareto": {
+          "num_operations": 28,
+          "num_layers": 11,
+          "total_duration": 1.743144e-06,
+          "parallel_operations": 17,
+          "average_layer_utilization": 2.5454545454545454,
+          "accumulated_error": 0.032289919366552455,
+          "scheduling_time": 0.0008442997932434082,
+          "total_crosstalk": 0.021084641974283787,
+          "num_schedule_layers": 11
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 28,
+          "num_layers": 12,
+          "total_duration": 2.8806720000000003e-06,
+          "parallel_operations": 16,
+          "average_layer_utilization": 2.3333333333333335,
+          "accumulated_error": 0.011558847427253771,
+          "scheduling_time": 0.001033599954098463,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 12
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 28,
+          "num_layers": 11,
+          "total_duration": 1.743144e-06,
+          "parallel_operations": 17,
+          "average_layer_utilization": 2.5454545454545454,
+          "accumulated_error": 0.032289919366552455,
+          "scheduling_time": 0.001979299820959568,
+          "total_crosstalk": 0.021084641974283787,
+          "num_schedule_layers": 11
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 28,
+          "num_layers": 11,
+          "total_duration": 1.743144e-06,
+          "parallel_operations": 17,
+          "average_layer_utilization": 2.5454545454545454,
+          "accumulated_error": 0.032289919366552455,
+          "scheduling_time": 0.0009555998258292675,
+          "total_crosstalk": 0.021084641974283787,
+          "num_schedule_layers": 11
+        },
+        "Full FHIC": {
+          "num_operations": 28,
+          "num_layers": 11,
+          "total_duration": 1.743144e-06,
+          "parallel_operations": 17,
+          "average_layer_utilization": 2.5454545454545454,
+          "accumulated_error": 0.032289919366552344,
+          "scheduling_time": 0.0005938000977039337,
+          "total_crosstalk": 0.021084641974283787,
+          "num_schedule_layers": 11,
+          "num_hazards": 0,
+          "num_interventions": 0,
+          "num_pareto_interventions": 0,
+          "selected_intervention": null
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 366.5713792248282
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 24.773922978813857
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 79.79079572025792
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 29.481462127116842
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -3.4382960577324275e-13,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 301.4738184652448
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 9.090909090909092,
+          "duration_percent": 65.2572592969944,
+          "error_percent": -64.20292260244237,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 391.48812265287324
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -3.4382960577324275e-13,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 841.1787890597323
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -3.4382960577324275e-13,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 354.3982055551619
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -6.876592115464855e-13,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 182.35846382767662
+        }
+      }
+    },
+    {
+      "benchmark": "qaoa_n6",
+      "source": {
+        "num_qubits": 6,
+        "num_gates": 270,
+        "depth": 109
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 399,
+        "depth": 218,
+        "transpilation_time_seconds": 0.008249300066381693
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 399,
+          "num_layers": 218,
+          "total_duration": 3.7107522000000004e-05,
+          "parallel_operations": 181,
+          "average_layer_utilization": 1.8302752293577982,
+          "accumulated_error": 0.18499157592113014,
+          "scheduling_time": 0.020217899698764086,
+          "total_crosstalk": 0.07198658183924896,
+          "num_schedule_layers": 218
+        },
+        "ALAP": {
+          "num_operations": 399,
+          "num_layers": 218,
+          "total_duration": 3.8529876e-05,
+          "parallel_operations": 181,
+          "average_layer_utilization": 1.8302752293577982,
+          "accumulated_error": 0.17256298553859462,
+          "scheduling_time": 3.1166123999282718,
+          "total_crosstalk": 0.05694123098292534,
+          "num_schedule_layers": 218
+        },
+        "Murali-style": {
+          "num_operations": 399,
+          "num_layers": 218,
+          "total_duration": 3.7107522000000004e-05,
+          "parallel_operations": 181,
+          "average_layer_utilization": 1.8302752293577982,
+          "accumulated_error": 0.18499157592113014,
+          "scheduling_time": 0.021050400100648403,
+          "total_crosstalk": 0.07198658183924896,
+          "num_schedule_layers": 218
+        },
+        "CYCO-inspired": {
+          "num_operations": 399,
+          "num_layers": 218,
+          "total_duration": 3.7107522000000004e-05,
+          "parallel_operations": 181,
+          "average_layer_utilization": 1.8302752293577982,
+          "accumulated_error": 0.18499157592113014,
+          "scheduling_time": 0.022563899867236614,
+          "total_crosstalk": 0.07198658183924896,
+          "num_schedule_layers": 218
+        },
+        "Adapted CAMEL": {
+          "num_operations": 399,
+          "num_layers": 218,
+          "total_duration": 3.7107522000000004e-05,
+          "parallel_operations": 181,
+          "average_layer_utilization": 1.8302752293577982,
+          "accumulated_error": 0.18499157592113014,
+          "scheduling_time": 0.020932199899107218,
+          "total_crosstalk": 0.07198658183924896,
+          "num_schedule_layers": 218
+        },
+        "Full Local Pareto": {
+          "num_operations": 399,
+          "num_layers": 218,
+          "total_duration": 3.7107522000000004e-05,
+          "parallel_operations": 181,
+          "average_layer_utilization": 1.8302752293577982,
+          "accumulated_error": 0.18499157592113002,
+          "scheduling_time": 0.027442899998277426,
+          "total_crosstalk": 0.07198658183924896,
+          "num_schedule_layers": 218
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 399,
+          "num_layers": 218,
+          "total_duration": 4.0330074000000004e-05,
+          "parallel_operations": 181,
+          "average_layer_utilization": 1.8302752293577982,
+          "accumulated_error": 0.12383199015957469,
+          "scheduling_time": 0.03301239991560578,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 218
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 399,
+          "num_layers": 218,
+          "total_duration": 3.7107522000000004e-05,
+          "parallel_operations": 181,
+          "average_layer_utilization": 1.8302752293577982,
+          "accumulated_error": 0.1849915759211298,
+          "scheduling_time": 0.04528870014473796,
+          "total_crosstalk": 0.07198658183924896,
+          "num_schedule_layers": 218
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 399,
+          "num_layers": 218,
+          "total_duration": 3.7107522000000004e-05,
+          "parallel_operations": 181,
+          "average_layer_utilization": 1.8302752293577982,
+          "accumulated_error": 0.18499157592113002,
+          "scheduling_time": 0.029824200086295605,
+          "total_crosstalk": 0.07198658183924896,
+          "num_schedule_layers": 218
+        },
+        "Full FHIC": {
+          "num_operations": 399,
+          "num_layers": 218,
+          "total_duration": 3.7107522000000004e-05,
+          "parallel_operations": 181,
+          "average_layer_utilization": 1.8302752293577982,
+          "accumulated_error": 0.18499157592113036,
+          "scheduling_time": 0.026597399730235338,
+          "total_crosstalk": 0.07198658183924896,
+          "num_schedule_layers": 218,
+          "num_hazards": 0,
+          "num_interventions": 0,
+          "num_pareto_interventions": 0,
+          "selected_intervention": null
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 3.833061124372562,
+          "error_percent": -6.7184628925126635,
+          "crosstalk_percent": -20.90021566786006,
+          "runtime_percent": 15315.11455870359
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 4.117640379505929
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 11.603580012892925
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 3.5330089227161263
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -6.001478819221975e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 35.735661998338045
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 0.0,
+          "duration_percent": 8.68436324042333,
+          "error_percent": -33.06074098618977,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 63.283033388595854
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -1.8004436457665927e-13,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 124.00299150512872
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -6.001478819221975e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 47.51383937332892
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 1.200295763844395e-13,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 31.55372282246127
+        }
+      }
+    },
+    {
+      "benchmark": "dnn_n8",
+      "source": {
+        "num_qubits": 8,
+        "num_gates": 1008,
+        "depth": 172
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 1416,
+        "depth": 245,
+        "transpilation_time_seconds": 0.012050400022417307
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 1416,
+          "num_layers": 245,
+          "total_duration": 3.8461056e-05,
+          "parallel_operations": 1171,
+          "average_layer_utilization": 5.779591836734694,
+          "accumulated_error": 0.9569069768098324,
+          "scheduling_time": 0.09513799985870719,
+          "total_crosstalk": 2.735278341128747,
+          "num_schedule_layers": 245
+        },
+        "ALAP": {
+          "num_operations": 1416,
+          "num_layers": 245,
+          "total_duration": 3.8687496e-05,
+          "parallel_operations": 1171,
+          "average_layer_utilization": 5.779591836734694,
+          "accumulated_error": 0.9569069768098324,
+          "scheduling_time": 44.44754680013284,
+          "total_crosstalk": 2.735278341128747,
+          "num_schedule_layers": 245
+        },
+        "Murali-style": {
+          "num_operations": 1416,
+          "num_layers": 245,
+          "total_duration": 3.8461056e-05,
+          "parallel_operations": 1171,
+          "average_layer_utilization": 5.779591836734694,
+          "accumulated_error": 0.9569069768098324,
+          "scheduling_time": 0.10251009976491332,
+          "total_crosstalk": 2.735278341128747,
+          "num_schedule_layers": 245
+        },
+        "CYCO-inspired": {
+          "num_operations": 1416,
+          "num_layers": 245,
+          "total_duration": 3.8461056e-05,
+          "parallel_operations": 1171,
+          "average_layer_utilization": 5.779591836734694,
+          "accumulated_error": 0.9569069768098324,
+          "scheduling_time": 0.11994849983602762,
+          "total_crosstalk": 2.735278341128747,
+          "num_schedule_layers": 245
+        },
+        "Adapted CAMEL": {
+          "num_operations": 1416,
+          "num_layers": 245,
+          "total_duration": 3.8461056e-05,
+          "parallel_operations": 1171,
+          "average_layer_utilization": 5.779591836734694,
+          "accumulated_error": 0.9569069768098324,
+          "scheduling_time": 0.10970169957727194,
+          "total_crosstalk": 2.735278341128747,
+          "num_schedule_layers": 245
+        },
+        "Full Local Pareto": {
+          "num_operations": 1416,
+          "num_layers": 245,
+          "total_duration": 3.8461056e-05,
+          "parallel_operations": 1171,
+          "average_layer_utilization": 5.779591836734694,
+          "accumulated_error": 0.9569069768098324,
+          "scheduling_time": 0.13990540010854602,
+          "total_crosstalk": 2.735278341128747,
+          "num_schedule_layers": 245
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 1416,
+          "num_layers": 264,
+          "total_duration": 0.00010378944000000001,
+          "parallel_operations": 1152,
+          "average_layer_utilization": 5.363636363636363,
+          "accumulated_error": 0.3266567181967376,
+          "scheduling_time": 0.2573756002821028,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 264
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 1416,
+          "num_layers": 248,
+          "total_duration": 4.74414e-05,
+          "parallel_operations": 1168,
+          "average_layer_utilization": 5.709677419354839,
+          "accumulated_error": 0.880707083280071,
+          "scheduling_time": 0.3867564997635782,
+          "total_crosstalk": 1.7224388901106173,
+          "num_schedule_layers": 248
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 1416,
+          "num_layers": 245,
+          "total_duration": 3.8461056e-05,
+          "parallel_operations": 1171,
+          "average_layer_utilization": 5.779591836734694,
+          "accumulated_error": 0.9569069768098324,
+          "scheduling_time": 0.1513132001273334,
+          "total_crosstalk": 2.735278341128747,
+          "num_schedule_layers": 245
+        },
+        "Full FHIC": {
+          "num_operations": 1416,
+          "num_layers": 245,
+          "total_duration": 3.8461056e-05,
+          "parallel_operations": 1171,
+          "average_layer_utilization": 5.779591836734694,
+          "accumulated_error": 0.9569069768098324,
+          "scheduling_time": 0.11710339970886707,
+          "total_crosstalk": 2.735278341128747,
+          "num_schedule_layers": 245,
+          "num_hazards": 0,
+          "num_interventions": 0,
+          "num_pareto_interventions": 0,
+          "selected_intervention": null
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.5887513852973714,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 46619.0259056775
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 7.748848953262311
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 26.078433448430054
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 15.30797340725453
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 47.055225374008785
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 7.755102040816326,
+          "duration_percent": 169.8559290727743,
+          "error_percent": -65.86327343063624,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 170.52870636795018
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 1.2244897959183674,
+          "duration_percent": 23.349187292205393,
+          "error_percent": -7.963145360670178,
+          "crosstalk_percent": -37.0287526424155,
+          "runtime_percent": 306.52157953495333
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 59.04601773429543
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 23.08793529691761
+        }
+      }
+    },
+    {
+      "benchmark": "ising_n10",
+      "source": {
+        "num_qubits": 10,
+        "num_gates": 480,
+        "depth": 70
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 415,
+        "depth": 59,
+        "transpilation_time_seconds": 0.007482599932700396
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 415,
+          "num_layers": 59,
+          "total_duration": 1.5761334e-05,
+          "parallel_operations": 356,
+          "average_layer_utilization": 7.033898305084746,
+          "accumulated_error": 0.5577102069781918,
+          "scheduling_time": 0.008648700080811977,
+          "total_crosstalk": 0.7141614408518807,
+          "num_schedule_layers": 59
+        },
+        "ALAP": {
+          "num_operations": 415,
+          "num_layers": 59,
+          "total_duration": 1.5761334e-05,
+          "parallel_operations": 356,
+          "average_layer_utilization": 7.033898305084746,
+          "accumulated_error": 0.5577102069781922,
+          "scheduling_time": 0.9769186000339687,
+          "total_crosstalk": 0.7141614408518807,
+          "num_schedule_layers": 59
+        },
+        "Murali-style": {
+          "num_operations": 415,
+          "num_layers": 59,
+          "total_duration": 1.5761334e-05,
+          "parallel_operations": 356,
+          "average_layer_utilization": 7.033898305084746,
+          "accumulated_error": 0.5577102069781918,
+          "scheduling_time": 0.010582099668681622,
+          "total_crosstalk": 0.7141614408518807,
+          "num_schedule_layers": 59
+        },
+        "CYCO-inspired": {
+          "num_operations": 415,
+          "num_layers": 59,
+          "total_duration": 1.5761334e-05,
+          "parallel_operations": 356,
+          "average_layer_utilization": 7.033898305084746,
+          "accumulated_error": 0.5577102069781918,
+          "scheduling_time": 0.014524099882692099,
+          "total_crosstalk": 0.7141614408518807,
+          "num_schedule_layers": 59
+        },
+        "Adapted CAMEL": {
+          "num_operations": 415,
+          "num_layers": 59,
+          "total_duration": 1.5761334e-05,
+          "parallel_operations": 356,
+          "average_layer_utilization": 7.033898305084746,
+          "accumulated_error": 0.5577102069781918,
+          "scheduling_time": 0.010390200186520815,
+          "total_crosstalk": 0.7141614408518807,
+          "num_schedule_layers": 59
+        },
+        "Full Local Pareto": {
+          "num_operations": 415,
+          "num_layers": 59,
+          "total_duration": 1.5761334e-05,
+          "parallel_operations": 356,
+          "average_layer_utilization": 7.033898305084746,
+          "accumulated_error": 0.5577102069781918,
+          "scheduling_time": 0.017024699598550797,
+          "total_crosstalk": 0.7141614408518807,
+          "num_schedule_layers": 59
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 415,
+          "num_layers": 70,
+          "total_duration": 3.249081e-05,
+          "parallel_operations": 345,
+          "average_layer_utilization": 5.928571428571429,
+          "accumulated_error": 0.09331431668717316,
+          "scheduling_time": 0.06695250002667308,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 70
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 415,
+          "num_layers": 59,
+          "total_duration": 1.5761334e-05,
+          "parallel_operations": 356,
+          "average_layer_utilization": 7.033898305084746,
+          "accumulated_error": 0.5577102069781921,
+          "scheduling_time": 0.11764750024303794,
+          "total_crosstalk": 0.7141614408518807,
+          "num_schedule_layers": 59
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 415,
+          "num_layers": 59,
+          "total_duration": 1.5761334e-05,
+          "parallel_operations": 356,
+          "average_layer_utilization": 7.033898305084746,
+          "accumulated_error": 0.557710206978192,
+          "scheduling_time": 0.02547520026564598,
+          "total_crosstalk": 0.7141614408518807,
+          "num_schedule_layers": 59
+        },
+        "Full FHIC": {
+          "num_operations": 415,
+          "num_layers": 59,
+          "total_duration": 1.5761334e-05,
+          "parallel_operations": 356,
+          "average_layer_utilization": 7.033898305084746,
+          "accumulated_error": 0.5577102069781916,
+          "scheduling_time": 0.014553800225257874,
+          "total_crosstalk": 0.7141614408518807,
+          "num_schedule_layers": 59,
+          "num_hazards": 0,
+          "num_interventions": 0,
+          "num_pareto_interventions": 0,
+          "selected_intervention": null
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 5.972042527107109e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 11195.554139995698
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 22.354799794238307
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 67.93390621690413
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 20.135975226757292
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 96.84691849035009
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 18.64406779661017,
+          "duration_percent": 106.14251306393226,
+          "error_percent": -83.26831470545024,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 674.1336779062789
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 3.981361684738073e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 1260.2911321211254
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 1.9906808423690365e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 194.55525139743614
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -3.981361684738073e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 68.27731438562614
+        }
+      }
+    },
+    {
+      "benchmark": "adder_n10",
+      "source": {
+        "num_qubits": 10,
+        "num_gates": 14,
+        "depth": 10
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 202,
+        "depth": 159,
+        "transpilation_time_seconds": 0.007884100079536438
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 202,
+          "num_layers": 159,
+          "total_duration": 5.3613666000000005e-05,
+          "parallel_operations": 43,
+          "average_layer_utilization": 1.270440251572327,
+          "accumulated_error": 0.23703062456908097,
+          "scheduling_time": 0.00807149987667799,
+          "total_crosstalk": 0.09251506147081905,
+          "num_schedule_layers": 159
+        },
+        "ALAP": {
+          "num_operations": 202,
+          "num_layers": 159,
+          "total_duration": 5.5071096000000004e-05,
+          "parallel_operations": 43,
+          "average_layer_utilization": 1.270440251572327,
+          "accumulated_error": 0.20487798515431588,
+          "scheduling_time": 0.5972346002236009,
+          "total_crosstalk": 0.05147870246983478,
+          "num_schedule_layers": 159
+        },
+        "Murali-style": {
+          "num_operations": 202,
+          "num_layers": 159,
+          "total_duration": 5.3613666000000005e-05,
+          "parallel_operations": 43,
+          "average_layer_utilization": 1.270440251572327,
+          "accumulated_error": 0.23703062456908097,
+          "scheduling_time": 0.008271200116723776,
+          "total_crosstalk": 0.09251506147081905,
+          "num_schedule_layers": 159
+        },
+        "CYCO-inspired": {
+          "num_operations": 202,
+          "num_layers": 159,
+          "total_duration": 5.3613666000000005e-05,
+          "parallel_operations": 43,
+          "average_layer_utilization": 1.270440251572327,
+          "accumulated_error": 0.23703062456908097,
+          "scheduling_time": 0.009086200036108494,
+          "total_crosstalk": 0.09251506147081905,
+          "num_schedule_layers": 159
+        },
+        "Adapted CAMEL": {
+          "num_operations": 202,
+          "num_layers": 159,
+          "total_duration": 5.3613666000000005e-05,
+          "parallel_operations": 43,
+          "average_layer_utilization": 1.270440251572327,
+          "accumulated_error": 0.23703062456908097,
+          "scheduling_time": 0.008321399800479412,
+          "total_crosstalk": 0.09251506147081905,
+          "num_schedule_layers": 159
+        },
+        "Full Local Pareto": {
+          "num_operations": 202,
+          "num_layers": 159,
+          "total_duration": 5.3613666000000005e-05,
+          "parallel_operations": 43,
+          "average_layer_utilization": 1.270440251572327,
+          "accumulated_error": 0.23703062456908042,
+          "scheduling_time": 0.011150999926030636,
+          "total_crosstalk": 0.09251506147081903,
+          "num_schedule_layers": 159
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 202,
+          "num_layers": 163,
+          "total_duration": 5.7249582e-05,
+          "parallel_operations": 39,
+          "average_layer_utilization": 1.2392638036809815,
+          "accumulated_error": 0.16269678944904353,
+          "scheduling_time": 0.012896500062197447,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 163
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 202,
+          "num_layers": 159,
+          "total_duration": 5.3613666000000005e-05,
+          "parallel_operations": 43,
+          "average_layer_utilization": 1.270440251572327,
+          "accumulated_error": 0.23703062456908053,
+          "scheduling_time": 0.01674199989065528,
+          "total_crosstalk": 0.09251506147081903,
+          "num_schedule_layers": 159
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 202,
+          "num_layers": 159,
+          "total_duration": 5.3613666000000005e-05,
+          "parallel_operations": 43,
+          "average_layer_utilization": 1.270440251572327,
+          "accumulated_error": 0.23703062456908042,
+          "scheduling_time": 0.011325299739837646,
+          "total_crosstalk": 0.09251506147081903,
+          "num_schedule_layers": 159
+        },
+        "Full FHIC": {
+          "num_operations": 202,
+          "num_layers": 159,
+          "total_duration": 5.3613666000000005e-05,
+          "parallel_operations": 43,
+          "average_layer_utilization": 1.270440251572327,
+          "accumulated_error": 0.23703062456908064,
+          "scheduling_time": 0.19934399984776974,
+          "total_crosstalk": 0.09251506147081905,
+          "num_schedule_layers": 159,
+          "num_hazards": 5,
+          "num_interventions": 4,
+          "num_pareto_interventions": 2,
+          "selected_intervention": "none"
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 2.7183927321813792,
+          "error_percent": -13.564761715165808,
+          "crosstalk_percent": -44.35640894421054,
+          "runtime_percent": 7299.301360943666
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 2.4741404088080974
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 12.57139534081399
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 3.0960778990220854
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -2.341940048134138e-13,
+          "crosstalk_percent": -1.500057135258108e-14,
+          "runtime_percent": 38.152760904458866
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 2.515723270440252,
+          "duration_percent": 6.78169629362781,
+          "error_percent": -31.360435072546228,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 59.778235262828204
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -1.87355203850731e-13,
+          "crosstalk_percent": -1.500057135258108e-14,
+          "runtime_percent": 107.42117507837752
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -2.341940048134138e-13,
+          "crosstalk_percent": -1.500057135258108e-14,
+          "runtime_percent": 40.312208547029456
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -1.4051640288804828e-13,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 2369.726852425033
+        }
+      }
+    },
+    {
+      "benchmark": "sat_n7",
+      "source": {
+        "num_qubits": 7,
+        "num_gates": 40,
+        "depth": 21
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 246,
+        "depth": 172,
+        "transpilation_time_seconds": 0.007416499778628349
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 246,
+          "num_layers": 172,
+          "total_duration": 5.0994066e-05,
+          "parallel_operations": 74,
+          "average_layer_utilization": 1.430232558139535,
+          "accumulated_error": 0.20554090142251802,
+          "scheduling_time": 0.010448100045323372,
+          "total_crosstalk": 0.07236098814197156,
+          "num_schedule_layers": 172
+        },
+        "ALAP": {
+          "num_operations": 246,
+          "num_layers": 172,
+          "total_duration": 5.2841106e-05,
+          "parallel_operations": 74,
+          "average_layer_utilization": 1.430232558139535,
+          "accumulated_error": 0.17575513249364927,
+          "scheduling_time": 0.984856799710542,
+          "total_crosstalk": 0.03576083577122281,
+          "num_schedule_layers": 172
+        },
+        "Murali-style": {
+          "num_operations": 246,
+          "num_layers": 172,
+          "total_duration": 5.0994066e-05,
+          "parallel_operations": 74,
+          "average_layer_utilization": 1.430232558139535,
+          "accumulated_error": 0.20554090142251802,
+          "scheduling_time": 0.010708600282669067,
+          "total_crosstalk": 0.07236098814197156,
+          "num_schedule_layers": 172
+        },
+        "CYCO-inspired": {
+          "num_operations": 246,
+          "num_layers": 172,
+          "total_duration": 5.0994066e-05,
+          "parallel_operations": 74,
+          "average_layer_utilization": 1.430232558139535,
+          "accumulated_error": 0.20554090142251802,
+          "scheduling_time": 0.011585900094360113,
+          "total_crosstalk": 0.07236098814197156,
+          "num_schedule_layers": 172
+        },
+        "Adapted CAMEL": {
+          "num_operations": 246,
+          "num_layers": 172,
+          "total_duration": 5.0994066e-05,
+          "parallel_operations": 74,
+          "average_layer_utilization": 1.430232558139535,
+          "accumulated_error": 0.20554090142251802,
+          "scheduling_time": 0.01074719987809658,
+          "total_crosstalk": 0.07236098814197156,
+          "num_schedule_layers": 172
+        },
+        "Full Local Pareto": {
+          "num_operations": 246,
+          "num_layers": 172,
+          "total_duration": 5.0994066e-05,
+          "parallel_operations": 74,
+          "average_layer_utilization": 1.430232558139535,
+          "accumulated_error": 0.20554090142251813,
+          "scheduling_time": 0.0143606998026371,
+          "total_crosstalk": 0.07236098814197156,
+          "num_schedule_layers": 172
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 246,
+          "num_layers": 172,
+          "total_duration": 5.4483906000000005e-05,
+          "parallel_operations": 74,
+          "average_layer_utilization": 1.430232558139535,
+          "accumulated_error": 0.14560022120812488,
+          "scheduling_time": 0.018531099893152714,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 172
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 246,
+          "num_layers": 172,
+          "total_duration": 5.0994066e-05,
+          "parallel_operations": 74,
+          "average_layer_utilization": 1.430232558139535,
+          "accumulated_error": 0.20554090142251813,
+          "scheduling_time": 0.024855600204318762,
+          "total_crosstalk": 0.07236098814197156,
+          "num_schedule_layers": 172
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 246,
+          "num_layers": 172,
+          "total_duration": 5.0994066e-05,
+          "parallel_operations": 74,
+          "average_layer_utilization": 1.430232558139535,
+          "accumulated_error": 0.20554090142251813,
+          "scheduling_time": 0.015136499889194965,
+          "total_crosstalk": 0.07236098814197156,
+          "num_schedule_layers": 172
+        },
+        "Full FHIC": {
+          "num_operations": 246,
+          "num_layers": 172,
+          "total_duration": 5.0994066e-05,
+          "parallel_operations": 74,
+          "average_layer_utilization": 1.430232558139535,
+          "accumulated_error": 0.20554090142251813,
+          "scheduling_time": 0.014273999724537134,
+          "total_crosstalk": 0.07236098814197156,
+          "num_schedule_layers": 172,
+          "num_hazards": 0,
+          "num_interventions": 0,
+          "num_pareto_interventions": 0,
+          "selected_intervention": null
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 3.622068497146316,
+          "error_percent": -14.491407171383347,
+          "crosstalk_percent": -50.57995103513457,
+          "runtime_percent": 9326.180793046382
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 2.4932785503168766
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 10.890018702931801
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 2.8627198387814765
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 5.401470057499349e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 37.44795455959507
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 0.0,
+          "duration_percent": 6.843619804704344,
+          "error_percent": -29.162409914305425,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 77.36334656794695
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 5.401470057499349e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 137.89588629986625
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 5.401470057499349e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 44.87322885054252
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 5.401470057499349e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 36.61813786829364
+        }
+      }
+    },
+    {
+      "benchmark": "qec_en_n5",
+      "source": {
+        "num_qubits": 5,
+        "num_gates": 25,
+        "depth": 17
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 46,
+        "depth": 22,
+        "transpilation_time_seconds": 0.0057124001905322075
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 46,
+          "num_layers": 22,
+          "total_duration": 6.263064e-06,
+          "parallel_operations": 24,
+          "average_layer_utilization": 2.090909090909091,
+          "accumulated_error": 0.017554720445591143,
+          "scheduling_time": 0.00036479998379945755,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "ALAP": {
+          "num_operations": 46,
+          "num_layers": 22,
+          "total_duration": 6.299916e-06,
+          "parallel_operations": 24,
+          "average_layer_utilization": 2.090909090909091,
+          "accumulated_error": 0.017554720445591143,
+          "scheduling_time": 0.005237000063061714,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "Murali-style": {
+          "num_operations": 46,
+          "num_layers": 22,
+          "total_duration": 6.263064e-06,
+          "parallel_operations": 24,
+          "average_layer_utilization": 2.090909090909091,
+          "accumulated_error": 0.017554720445591143,
+          "scheduling_time": 0.00045819999650120735,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "CYCO-inspired": {
+          "num_operations": 46,
+          "num_layers": 22,
+          "total_duration": 6.263064e-06,
+          "parallel_operations": 24,
+          "average_layer_utilization": 2.090909090909091,
+          "accumulated_error": 0.017554720445591143,
+          "scheduling_time": 0.0006434000097215176,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "Adapted CAMEL": {
+          "num_operations": 46,
+          "num_layers": 22,
+          "total_duration": 6.263064e-06,
+          "parallel_operations": 24,
+          "average_layer_utilization": 2.090909090909091,
+          "accumulated_error": 0.017554720445591143,
+          "scheduling_time": 0.00045560020953416824,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "Full Local Pareto": {
+          "num_operations": 46,
+          "num_layers": 22,
+          "total_duration": 6.263064e-06,
+          "parallel_operations": 24,
+          "average_layer_utilization": 2.090909090909091,
+          "accumulated_error": 0.017554720445591143,
+          "scheduling_time": 0.0011690999381244183,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 46,
+          "num_layers": 22,
+          "total_duration": 6.263064e-06,
+          "parallel_operations": 24,
+          "average_layer_utilization": 2.090909090909091,
+          "accumulated_error": 0.017554720445591143,
+          "scheduling_time": 0.0019880998879671097,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 46,
+          "num_layers": 22,
+          "total_duration": 6.263064e-06,
+          "parallel_operations": 24,
+          "average_layer_utilization": 2.090909090909091,
+          "accumulated_error": 0.017554720445591143,
+          "scheduling_time": 0.0037342002615332603,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 46,
+          "num_layers": 22,
+          "total_duration": 6.263064e-06,
+          "parallel_operations": 24,
+          "average_layer_utilization": 2.090909090909091,
+          "accumulated_error": 0.017554720445591143,
+          "scheduling_time": 0.001464999746531248,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "Full FHIC": {
+          "num_operations": 46,
+          "num_layers": 22,
+          "total_duration": 6.263064e-06,
+          "parallel_operations": 24,
+          "average_layer_utilization": 2.090909090909091,
+          "accumulated_error": 0.017554720445591143,
+          "scheduling_time": 0.0010828999802470207,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22,
+          "num_hazards": 0,
+          "num_interventions": 0,
+          "num_pareto_interventions": 0,
+          "selected_intervention": null
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.5884020983978443,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 1335.5812213908057
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 25.603074794294628
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 76.37062453248778
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 24.890413861593412
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 220.47697095488653
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 444.9835461231909
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 923.629503115897
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 301.5898606334934
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 196.8475954873743
+        }
+      }
+    },
+    {
+      "benchmark": "qf21_n15",
+      "source": {
+        "num_qubits": 15,
+        "num_gates": 73,
+        "depth": 52
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 459,
+        "depth": 322,
+        "transpilation_time_seconds": 0.008665000088512897
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 459,
+          "num_layers": 322,
+          "total_duration": 9.218638800000001e-05,
+          "parallel_operations": 137,
+          "average_layer_utilization": 1.4254658385093169,
+          "accumulated_error": 0.43469357888510995,
+          "scheduling_time": 0.03521380014717579,
+          "total_crosstalk": 0.11930009095999668,
+          "num_schedule_layers": 322
+        },
+        "ALAP": {
+          "num_operations": 459,
+          "num_layers": 322,
+          "total_duration": 9.1476876e-05,
+          "parallel_operations": 137,
+          "average_layer_utilization": 1.4254658385093169,
+          "accumulated_error": 0.42605370645095264,
+          "scheduling_time": 6.594513900112361,
+          "total_crosstalk": 0.10422165394267432,
+          "num_schedule_layers": 322
+        },
+        "Murali-style": {
+          "num_operations": 459,
+          "num_layers": 322,
+          "total_duration": 9.218638800000001e-05,
+          "parallel_operations": 137,
+          "average_layer_utilization": 1.4254658385093169,
+          "accumulated_error": 0.43469357888510995,
+          "scheduling_time": 0.037950700148940086,
+          "total_crosstalk": 0.11930009095999668,
+          "num_schedule_layers": 322
+        },
+        "CYCO-inspired": {
+          "num_operations": 459,
+          "num_layers": 322,
+          "total_duration": 9.218638800000001e-05,
+          "parallel_operations": 137,
+          "average_layer_utilization": 1.4254658385093169,
+          "accumulated_error": 0.43469357888510995,
+          "scheduling_time": 0.03783369995653629,
+          "total_crosstalk": 0.11930009095999668,
+          "num_schedule_layers": 322
+        },
+        "Adapted CAMEL": {
+          "num_operations": 459,
+          "num_layers": 322,
+          "total_duration": 9.218638800000001e-05,
+          "parallel_operations": 137,
+          "average_layer_utilization": 1.4254658385093169,
+          "accumulated_error": 0.43469357888510995,
+          "scheduling_time": 0.035789699759334326,
+          "total_crosstalk": 0.11930009095999668,
+          "num_schedule_layers": 322
+        },
+        "Full Local Pareto": {
+          "num_operations": 459,
+          "num_layers": 322,
+          "total_duration": 9.218638800000001e-05,
+          "parallel_operations": 137,
+          "average_layer_utilization": 1.4254658385093169,
+          "accumulated_error": 0.43469357888510973,
+          "scheduling_time": 0.042657299898564816,
+          "total_crosstalk": 0.11930009095999668,
+          "num_schedule_layers": 322
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 459,
+          "num_layers": 329,
+          "total_duration": 9.587025600000001e-05,
+          "parallel_operations": 130,
+          "average_layer_utilization": 1.3951367781155015,
+          "accumulated_error": 0.3626760405477011,
+          "scheduling_time": 0.0734179001301527,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 329
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 459,
+          "num_layers": 322,
+          "total_duration": 9.218638800000001e-05,
+          "parallel_operations": 137,
+          "average_layer_utilization": 1.4254658385093169,
+          "accumulated_error": 0.4346935788851096,
+          "scheduling_time": 0.08079489972442389,
+          "total_crosstalk": 0.11930009095999668,
+          "num_schedule_layers": 322
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 459,
+          "num_layers": 322,
+          "total_duration": 9.218638800000001e-05,
+          "parallel_operations": 137,
+          "average_layer_utilization": 1.4254658385093169,
+          "accumulated_error": 0.43469357888510973,
+          "scheduling_time": 0.045005999971181154,
+          "total_crosstalk": 0.11930009095999668,
+          "num_schedule_layers": 322
+        },
+        "Full FHIC": {
+          "num_operations": 459,
+          "num_layers": 322,
+          "total_duration": 9.218638800000001e-05,
+          "parallel_operations": 137,
+          "average_layer_utilization": 1.4254658385093169,
+          "accumulated_error": 0.43469357888510984,
+          "scheduling_time": 0.04377299966290593,
+          "total_crosstalk": 0.11930009095999668,
+          "num_schedule_layers": 322,
+          "num_hazards": 0,
+          "num_interventions": 0,
+          "num_pareto_interventions": 0,
+          "selected_intervention": null
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": -0.769649419391516,
+          "error_percent": -1.9875776532785736,
+          "crosstalk_percent": -12.63908258240843,
+          "runtime_percent": 18627.07254698625
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 7.772236993239715
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 7.4399803440999115
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 1.6354372710459228
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -5.108071885821851e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 21.138018959268752
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 2.1739130434782608,
+          "duration_percent": 3.9961084059394962,
+          "error_percent": -16.56742630570193,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 108.49184076499326
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -7.662107828732776e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 129.4410128607031
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -5.108071885821851e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 27.807847443556067
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -2.5540359429109254e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 24.30637840834286
+        }
+      }
+    },
+    {
+      "benchmark": "bv_n19",
+      "source": {
+        "num_qubits": 19,
+        "num_gates": 56,
+        "depth": 21
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 150,
+        "depth": 54,
+        "transpilation_time_seconds": 0.008293400052934885
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 150,
+          "num_layers": 54,
+          "total_duration": 1.8614256000000002e-05,
+          "parallel_operations": 96,
+          "average_layer_utilization": 2.7777777777777777,
+          "accumulated_error": 0.08870307318847925,
+          "scheduling_time": 0.0019430001266300678,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 54
+        },
+        "ALAP": {
+          "num_operations": 150,
+          "num_layers": 54,
+          "total_duration": 1.8203334000000002e-05,
+          "parallel_operations": 96,
+          "average_layer_utilization": 2.7777777777777777,
+          "accumulated_error": 0.09848709979678161,
+          "scheduling_time": 0.09132330026477575,
+          "total_crosstalk": 0.010736376169439682,
+          "num_schedule_layers": 54
+        },
+        "Murali-style": {
+          "num_operations": 150,
+          "num_layers": 54,
+          "total_duration": 1.8614256000000002e-05,
+          "parallel_operations": 96,
+          "average_layer_utilization": 2.7777777777777777,
+          "accumulated_error": 0.08870307318847925,
+          "scheduling_time": 0.002916899975389242,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 54
+        },
+        "CYCO-inspired": {
+          "num_operations": 150,
+          "num_layers": 54,
+          "total_duration": 1.8614256000000002e-05,
+          "parallel_operations": 96,
+          "average_layer_utilization": 2.7777777777777777,
+          "accumulated_error": 0.08870307318847925,
+          "scheduling_time": 0.00473059993237257,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 54
+        },
+        "Adapted CAMEL": {
+          "num_operations": 150,
+          "num_layers": 54,
+          "total_duration": 1.8614256000000002e-05,
+          "parallel_operations": 96,
+          "average_layer_utilization": 2.7777777777777777,
+          "accumulated_error": 0.08870307318847925,
+          "scheduling_time": 0.002879899926483631,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 54
+        },
+        "Full Local Pareto": {
+          "num_operations": 150,
+          "num_layers": 54,
+          "total_duration": 1.8614256000000002e-05,
+          "parallel_operations": 96,
+          "average_layer_utilization": 2.7777777777777777,
+          "accumulated_error": 0.08870307318847925,
+          "scheduling_time": 0.004886599723249674,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 54
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 150,
+          "num_layers": 54,
+          "total_duration": 1.8614256000000002e-05,
+          "parallel_operations": 96,
+          "average_layer_utilization": 2.7777777777777777,
+          "accumulated_error": 0.08870307318847936,
+          "scheduling_time": 0.1284774001687765,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 54
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 150,
+          "num_layers": 54,
+          "total_duration": 1.8614256000000002e-05,
+          "parallel_operations": 96,
+          "average_layer_utilization": 2.7777777777777777,
+          "accumulated_error": 0.08870307318847925,
+          "scheduling_time": 0.10838899994269013,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 54
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 150,
+          "num_layers": 54,
+          "total_duration": 1.8614256000000002e-05,
+          "parallel_operations": 96,
+          "average_layer_utilization": 2.7777777777777777,
+          "accumulated_error": 0.08870307318847925,
+          "scheduling_time": 0.007945099845528603,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 54
+        },
+        "Full FHIC": {
+          "num_operations": 150,
+          "num_layers": 54,
+          "total_duration": 1.8614256000000002e-05,
+          "parallel_operations": 96,
+          "average_layer_utilization": 2.7777777777777777,
+          "accumulated_error": 0.08870307318847936,
+          "scheduling_time": 0.005656599998474121,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 54,
+          "num_hazards": 0,
+          "num_interventions": 0,
+          "num_pareto_interventions": 0,
+          "selected_intervention": null
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": -2.2075660719397,
+          "error_percent": 11.030087523025193,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 4600.118080957954
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 50.12350927883379
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 143.4688432356052
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 48.21923514119985
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 151.4976533596513
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 1.2516173168725705e-13,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 6512.320730601661
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 5478.435042651264
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 308.9088691573353
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 1.2516173168725705e-13,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 191.12710395366298
+        }
+      }
+    },
+    {
+      "benchmark": "dnn_n16",
+      "source": {
+        "num_qubits": 16,
+        "num_gates": 2016,
+        "depth": 172
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 2832,
+        "depth": 245,
+        "transpilation_time_seconds": 0.017398199997842312
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 2832,
+          "num_layers": 245,
+          "total_duration": 4.313238e-05,
+          "parallel_operations": 2587,
+          "average_layer_utilization": 11.559183673469388,
+          "accumulated_error": 0.9989480737611771,
+          "scheduling_time": 0.23149039968848228,
+          "total_crosstalk": 5.993780510225139,
+          "num_schedule_layers": 245
+        },
+        "ALAP": {
+          "num_operations": 2832,
+          "num_layers": 245,
+          "total_duration": 4.3365036e-05,
+          "parallel_operations": 2587,
+          "average_layer_utilization": 11.559183673469388,
+          "accumulated_error": 0.9989480737611771,
+          "scheduling_time": 186.13240659981966,
+          "total_crosstalk": 5.993780510225139,
+          "num_schedule_layers": 245
+        },
+        "Murali-style": {
+          "num_operations": 2832,
+          "num_layers": 245,
+          "total_duration": 4.313238e-05,
+          "parallel_operations": 2587,
+          "average_layer_utilization": 11.559183673469388,
+          "accumulated_error": 0.9989480737611771,
+          "scheduling_time": 0.27719870023429394,
+          "total_crosstalk": 5.993780510225139,
+          "num_schedule_layers": 245
+        },
+        "CYCO-inspired": {
+          "num_operations": 2832,
+          "num_layers": 245,
+          "total_duration": 4.313238e-05,
+          "parallel_operations": 2587,
+          "average_layer_utilization": 11.559183673469388,
+          "accumulated_error": 0.9989480737611771,
+          "scheduling_time": 0.41657149977982044,
+          "total_crosstalk": 5.993780510225139,
+          "num_schedule_layers": 245
+        },
+        "Adapted CAMEL": {
+          "num_operations": 2832,
+          "num_layers": 245,
+          "total_duration": 4.313238e-05,
+          "parallel_operations": 2587,
+          "average_layer_utilization": 11.559183673469388,
+          "accumulated_error": 0.9989480737611771,
+          "scheduling_time": 0.3036739001981914,
+          "total_crosstalk": 5.993780510225139,
+          "num_schedule_layers": 245
+        },
+        "Full Local Pareto": {
+          "num_operations": 2832,
+          "num_layers": 245,
+          "total_duration": 4.313238e-05,
+          "parallel_operations": 2587,
+          "average_layer_utilization": 11.559183673469388,
+          "accumulated_error": 0.9989480737611771,
+          "scheduling_time": 0.3343756999820471,
+          "total_crosstalk": 5.993780510225138,
+          "num_schedule_layers": 245
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 2832,
+          "num_layers": 283,
+          "total_duration": 0.000137335638,
+          "parallel_operations": 2549,
+          "average_layer_utilization": 10.007067137809187,
+          "accumulated_error": 0.5662299648100109,
+          "scheduling_time": 1.9038527999073267,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 283
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 2832,
+          "num_layers": 246,
+          "total_duration": 7.3258668e-05,
+          "parallel_operations": 2586,
+          "average_layer_utilization": 11.512195121951219,
+          "accumulated_error": 0.9875706692845099,
+          "scheduling_time": 2.5860040998086333,
+          "total_crosstalk": 3.535039558711169,
+          "num_schedule_layers": 246
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 2832,
+          "num_layers": 245,
+          "total_duration": 4.313238e-05,
+          "parallel_operations": 2587,
+          "average_layer_utilization": 11.559183673469388,
+          "accumulated_error": 0.9989480737611771,
+          "scheduling_time": 0.41256080009043217,
+          "total_crosstalk": 5.993780510225139,
+          "num_schedule_layers": 245
+        },
+        "Full FHIC": {
+          "num_operations": 2832,
+          "num_layers": 245,
+          "total_duration": 4.313238e-05,
+          "parallel_operations": 2587,
+          "average_layer_utilization": 11.559183673469388,
+          "accumulated_error": 0.9989480737611771,
+          "scheduling_time": 0.2895374000072479,
+          "total_crosstalk": 5.993780510225138,
+          "num_schedule_layers": 245,
+          "num_hazards": 0,
+          "num_interventions": 0,
+          "num_pareto_interventions": 0,
+          "selected_intervention": null
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.5393998661794264,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 80306.10187303617
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 19.74522511832954
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 79.95195495813331
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 31.182070879330976
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": -1.481833407454494e-14,
+          "runtime_percent": 44.444737419788474
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 15.510204081632653,
+          "duration_percent": 218.4049616552576,
+          "error_percent": -43.31737758119128,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 722.4327239787699
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 0.40816326530612246,
+          "duration_percent": 69.84610633588964,
+          "error_percent": -1.1389385269876686,
+          "crosstalk_percent": -41.02153803128861,
+          "runtime_percent": 1017.1107325783838
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 78.21939944188492
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": -1.481833407454494e-14,
+          "runtime_percent": 25.07533806882694
+        }
+      }
+    },
+    {
+      "benchmark": "qec9xz_n17",
+      "source": {
+        "num_qubits": 17,
+        "num_gates": 53,
+        "depth": 16
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 152,
+        "depth": 61,
+        "transpilation_time_seconds": 0.007993500214070082
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 152,
+          "num_layers": 61,
+          "total_duration": 3.1563516e-05,
+          "parallel_operations": 91,
+          "average_layer_utilization": 2.4918032786885247,
+          "accumulated_error": 0.39010755421151955,
+          "scheduling_time": 0.0029958998784422874,
+          "total_crosstalk": 0.3362251546234908,
+          "num_schedule_layers": 61
+        },
+        "ALAP": {
+          "num_operations": 152,
+          "num_layers": 61,
+          "total_duration": 3.0905952e-05,
+          "parallel_operations": 91,
+          "average_layer_utilization": 2.4918032786885247,
+          "accumulated_error": 0.3907362233244077,
+          "scheduling_time": 0.1012317999266088,
+          "total_crosstalk": 0.337245363094166,
+          "num_schedule_layers": 61
+        },
+        "Murali-style": {
+          "num_operations": 152,
+          "num_layers": 61,
+          "total_duration": 3.1563516e-05,
+          "parallel_operations": 91,
+          "average_layer_utilization": 2.4918032786885247,
+          "accumulated_error": 0.39010755421151955,
+          "scheduling_time": 0.0032371003180742264,
+          "total_crosstalk": 0.3362251546234908,
+          "num_schedule_layers": 61
+        },
+        "CYCO-inspired": {
+          "num_operations": 152,
+          "num_layers": 61,
+          "total_duration": 3.1563516e-05,
+          "parallel_operations": 91,
+          "average_layer_utilization": 2.4918032786885247,
+          "accumulated_error": 0.39010755421151955,
+          "scheduling_time": 0.00397889968007803,
+          "total_crosstalk": 0.3362251546234908,
+          "num_schedule_layers": 61
+        },
+        "Adapted CAMEL": {
+          "num_operations": 152,
+          "num_layers": 61,
+          "total_duration": 3.1563516e-05,
+          "parallel_operations": 91,
+          "average_layer_utilization": 2.4918032786885247,
+          "accumulated_error": 0.39010755421151955,
+          "scheduling_time": 0.0032187001779675484,
+          "total_crosstalk": 0.3362251546234908,
+          "num_schedule_layers": 61
+        },
+        "Full Local Pareto": {
+          "num_operations": 152,
+          "num_layers": 61,
+          "total_duration": 3.1563516e-05,
+          "parallel_operations": 91,
+          "average_layer_utilization": 2.4918032786885247,
+          "accumulated_error": 0.39010755421151966,
+          "scheduling_time": 0.00631910003721714,
+          "total_crosstalk": 0.3362251546234908,
+          "num_schedule_layers": 61
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 152,
+          "num_layers": 69,
+          "total_duration": 3.7262478000000004e-05,
+          "parallel_operations": 83,
+          "average_layer_utilization": 2.2028985507246377,
+          "accumulated_error": 0.14503606667871527,
+          "scheduling_time": 0.01202719984576106,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 69
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 152,
+          "num_layers": 64,
+          "total_duration": 3.200907e-05,
+          "parallel_operations": 88,
+          "average_layer_utilization": 2.375,
+          "accumulated_error": 0.36756091088421594,
+          "scheduling_time": 0.014626500196754932,
+          "total_crosstalk": 0.3001493971070852,
+          "num_schedule_layers": 64
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 152,
+          "num_layers": 61,
+          "total_duration": 3.1563516e-05,
+          "parallel_operations": 91,
+          "average_layer_utilization": 2.4918032786885247,
+          "accumulated_error": 0.39010755421151977,
+          "scheduling_time": 0.007350199855864048,
+          "total_crosstalk": 0.3362251546234908,
+          "num_schedule_layers": 61
+        },
+        "Full FHIC": {
+          "num_operations": 152,
+          "num_layers": 61,
+          "total_duration": 3.1563516e-05,
+          "parallel_operations": 91,
+          "average_layer_utilization": 2.4918032786885247,
+          "accumulated_error": 0.39010755421151966,
+          "scheduling_time": 0.005206699948757887,
+          "total_crosstalk": 0.3362251546234908,
+          "num_schedule_layers": 61,
+          "num_hazards": 0,
+          "num_interventions": 0,
+          "num_pareto_interventions": 0,
+          "selected_intervention": null
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": -2.0833040273460033,
+          "error_percent": 0.1611527657183741,
+          "crosstalk_percent": 0.303430143951493,
+          "runtime_percent": 3279.0114501170874
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 8.05101803860517
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 32.81150377251095
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 7.436840634377459
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 2.845940850515251e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 110.9249405391593
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 13.114754098360656,
+          "duration_percent": 18.05553601823068,
+          "error_percent": -62.82151803702946,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 301.45533341436567
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 4.918032786885246,
+          "duration_percent": 1.4116107977324266,
+          "error_percent": -5.779596699396041,
+          "crosstalk_percent": -10.729642627959727,
+          "runtime_percent": 388.2172565913636
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 5.691881701030503e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 145.34197249895314
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 2.845940850515251e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 73.7941907279325
+        }
+      }
+    },
+    {
+      "benchmark": "qram_n20",
+      "source": {
+        "num_qubits": 20,
+        "num_gates": 41,
+        "depth": 23
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 524,
+        "depth": 261,
+        "transpilation_time_seconds": 0.01187250018119812
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 524,
+          "num_layers": 261,
+          "total_duration": 0.000125296578,
+          "parallel_operations": 263,
+          "average_layer_utilization": 2.007662835249042,
+          "accumulated_error": 0.7325228189661925,
+          "scheduling_time": 0.03459049994125962,
+          "total_crosstalk": 0.6570397503421135,
+          "num_schedule_layers": 261
+        },
+        "ALAP": {
+          "num_operations": 524,
+          "num_layers": 261,
+          "total_duration": 0.000129486384,
+          "parallel_operations": 263,
+          "average_layer_utilization": 2.007662835249042,
+          "accumulated_error": 0.7178709343758961,
+          "scheduling_time": 7.081201999913901,
+          "total_crosstalk": 0.6037814766707725,
+          "num_schedule_layers": 261
+        },
+        "Murali-style": {
+          "num_operations": 524,
+          "num_layers": 261,
+          "total_duration": 0.000125296578,
+          "parallel_operations": 263,
+          "average_layer_utilization": 2.007662835249042,
+          "accumulated_error": 0.7325228189661925,
+          "scheduling_time": 0.03772159991785884,
+          "total_crosstalk": 0.6570397503421135,
+          "num_schedule_layers": 261
+        },
+        "CYCO-inspired": {
+          "num_operations": 524,
+          "num_layers": 261,
+          "total_duration": 0.000125296578,
+          "parallel_operations": 263,
+          "average_layer_utilization": 2.007662835249042,
+          "accumulated_error": 0.7325228189661925,
+          "scheduling_time": 0.03874809993430972,
+          "total_crosstalk": 0.6570397503421135,
+          "num_schedule_layers": 261
+        },
+        "Adapted CAMEL": {
+          "num_operations": 524,
+          "num_layers": 261,
+          "total_duration": 0.000125296578,
+          "parallel_operations": 263,
+          "average_layer_utilization": 2.007662835249042,
+          "accumulated_error": 0.7325228189661925,
+          "scheduling_time": 0.03600079985335469,
+          "total_crosstalk": 0.6570397503421135,
+          "num_schedule_layers": 261
+        },
+        "Full Local Pareto": {
+          "num_operations": 524,
+          "num_layers": 261,
+          "total_duration": 0.000125296578,
+          "parallel_operations": 263,
+          "average_layer_utilization": 2.007662835249042,
+          "accumulated_error": 0.7325228189661925,
+          "scheduling_time": 0.048081899993121624,
+          "total_crosstalk": 0.6570397503421135,
+          "num_schedule_layers": 261
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 524,
+          "num_layers": 280,
+          "total_duration": 0.00014479395,
+          "parallel_operations": 244,
+          "average_layer_utilization": 1.8714285714285714,
+          "accumulated_error": 0.48245711914765177,
+          "scheduling_time": 0.07189919985830784,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 280
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 524,
+          "num_layers": 267,
+          "total_duration": 0.000127093224,
+          "parallel_operations": 257,
+          "average_layer_utilization": 1.9625468164794007,
+          "accumulated_error": 0.7057686877902543,
+          "scheduling_time": 0.08215670008212328,
+          "total_crosstalk": 0.5622385322370907,
+          "num_schedule_layers": 267
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 524,
+          "num_layers": 261,
+          "total_duration": 0.000125296578,
+          "parallel_operations": 263,
+          "average_layer_utilization": 2.007662835249042,
+          "accumulated_error": 0.7325228189661925,
+          "scheduling_time": 0.053735300432890654,
+          "total_crosstalk": 0.6570397503421135,
+          "num_schedule_layers": 261
+        },
+        "Full FHIC": {
+          "num_operations": 524,
+          "num_layers": 261,
+          "total_duration": 0.000125296578,
+          "parallel_operations": 263,
+          "average_layer_utilization": 2.007662835249042,
+          "accumulated_error": 0.7325228189661925,
+          "scheduling_time": 0.04836570005863905,
+          "total_crosstalk": 0.6570397503421135,
+          "num_schedule_layers": 261,
+          "num_hazards": 0,
+          "num_interventions": 0,
+          "num_pareto_interventions": 0,
+          "selected_intervention": null
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 3.343910956610495,
+          "error_percent": -2.0001949715333907,
+          "crosstalk_percent": -8.105791718630408,
+          "runtime_percent": 20371.52256237681
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 9.051907263313167
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 12.019485119065608
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 4.0771307569708215
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 39.003194734891444
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 7.2796934865900385,
+          "duration_percent": 15.560977251908668,
+          "error_percent": -34.13759863091471,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 107.85822691318295
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 2.2988505747126435,
+          "duration_percent": 1.4339146596645294,
+          "error_percent": -3.6523273382385972,
+          "crosstalk_percent": -14.428536181511204,
+          "runtime_percent": 137.51232338832602
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 55.34698985022495
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 39.82365140941007
+        }
+      }
+    },
+    {
+      "benchmark": "cat_state_n22",
+      "source": {
+        "num_qubits": 22,
+        "num_gates": 22,
+        "depth": 22
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 24,
+        "depth": 24,
+        "transpilation_time_seconds": 0.009169300086796284
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 24,
+          "num_layers": 24,
+          "total_duration": 9.83571e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.027092164102398897,
+          "scheduling_time": 0.00031800009310245514,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 24
+        },
+        "ALAP": {
+          "num_operations": 24,
+          "num_layers": 24,
+          "total_duration": 9.83571e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.027092164102398897,
+          "scheduling_time": 0.0016275998204946518,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 24
+        },
+        "Murali-style": {
+          "num_operations": 24,
+          "num_layers": 24,
+          "total_duration": 9.83571e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.027092164102398897,
+          "scheduling_time": 0.0002973000518977642,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 24
+        },
+        "CYCO-inspired": {
+          "num_operations": 24,
+          "num_layers": 24,
+          "total_duration": 9.83571e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.027092164102398897,
+          "scheduling_time": 0.0003428002819418907,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 24
+        },
+        "Adapted CAMEL": {
+          "num_operations": 24,
+          "num_layers": 24,
+          "total_duration": 9.83571e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.027092164102398897,
+          "scheduling_time": 0.0003875000402331352,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 24
+        },
+        "Full Local Pareto": {
+          "num_operations": 24,
+          "num_layers": 24,
+          "total_duration": 9.83571e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.027092164102398897,
+          "scheduling_time": 0.0003884001635015011,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 24
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 24,
+          "num_layers": 24,
+          "total_duration": 9.83571e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.027092164102398897,
+          "scheduling_time": 0.0007172999903559685,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 24
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 24,
+          "num_layers": 24,
+          "total_duration": 9.83571e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.027092164102398897,
+          "scheduling_time": 0.001133199781179428,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 24
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 24,
+          "num_layers": 24,
+          "total_duration": 9.83571e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.027092164102398897,
+          "scheduling_time": 0.00037579983472824097,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 24
+        },
+        "Full FHIC": {
+          "num_operations": 24,
+          "num_layers": 24,
+          "total_duration": 9.83571e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.027092164102398897,
+          "scheduling_time": 0.0006491998210549355,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 24,
+          "num_hazards": 0,
+          "num_interventions": 0,
+          "num_pareto_interventions": 0,
+          "selected_intervention": null
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 411.8236930736565
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": -6.509445013911261
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 7.7987992385415135
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 21.85532288768487
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 22.138380436374288
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 125.56596866305463
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 256.3520281153902
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 18.176014057695124
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 104.15082735393175
+        }
+      }
+    },
+    {
+      "benchmark": "ising_n26",
+      "source": {
+        "num_qubits": 26,
+        "num_gates": 280,
+        "depth": 15
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 177,
+        "depth": 10,
+        "transpilation_time_seconds": 0.008897100109606981
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 177,
+          "num_layers": 10,
+          "total_duration": 3.556662e-06,
+          "parallel_operations": 167,
+          "average_layer_utilization": 17.7,
+          "accumulated_error": 0.6984556831181086,
+          "scheduling_time": 0.0012663998641073704,
+          "total_crosstalk": 1.0912971587434956,
+          "num_schedule_layers": 10
+        },
+        "ALAP": {
+          "num_operations": 177,
+          "num_layers": 10,
+          "total_duration": 3.556662e-06,
+          "parallel_operations": 167,
+          "average_layer_utilization": 17.7,
+          "accumulated_error": 0.6984556831181086,
+          "scheduling_time": 0.0389275997877121,
+          "total_crosstalk": 1.0912971587434956,
+          "num_schedule_layers": 10
+        },
+        "Murali-style": {
+          "num_operations": 177,
+          "num_layers": 10,
+          "total_duration": 3.556662e-06,
+          "parallel_operations": 167,
+          "average_layer_utilization": 17.7,
+          "accumulated_error": 0.6984556831181086,
+          "scheduling_time": 0.004641199950128794,
+          "total_crosstalk": 1.0912971587434956,
+          "num_schedule_layers": 10
+        },
+        "CYCO-inspired": {
+          "num_operations": 177,
+          "num_layers": 10,
+          "total_duration": 3.556662e-06,
+          "parallel_operations": 167,
+          "average_layer_utilization": 17.7,
+          "accumulated_error": 0.6984556831181086,
+          "scheduling_time": 0.009679700247943401,
+          "total_crosstalk": 1.0912971587434956,
+          "num_schedule_layers": 10
+        },
+        "Adapted CAMEL": {
+          "num_operations": 177,
+          "num_layers": 10,
+          "total_duration": 3.556662e-06,
+          "parallel_operations": 167,
+          "average_layer_utilization": 17.7,
+          "accumulated_error": 0.6984556831181086,
+          "scheduling_time": 0.004331700038164854,
+          "total_crosstalk": 1.0912971587434956,
+          "num_schedule_layers": 10
+        },
+        "Full Local Pareto": {
+          "num_operations": 177,
+          "num_layers": 10,
+          "total_duration": 3.556662e-06,
+          "parallel_operations": 167,
+          "average_layer_utilization": 17.7,
+          "accumulated_error": 0.6984556831181088,
+          "scheduling_time": 0.0055380999110639095,
+          "total_crosstalk": 1.0912971587434956,
+          "num_schedule_layers": 10
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 177,
+          "num_layers": 23,
+          "total_duration": 1.5339978000000002e-05,
+          "parallel_operations": 154,
+          "average_layer_utilization": 7.695652173913044,
+          "accumulated_error": 0.09743485945336672,
+          "scheduling_time": 0.5044386000372469,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 23
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 177,
+          "num_layers": 11,
+          "total_duration": 5.834826e-06,
+          "parallel_operations": 166,
+          "average_layer_utilization": 16.09090909090909,
+          "accumulated_error": 0.5690400747981939,
+          "scheduling_time": 0.5283094998449087,
+          "total_crosstalk": 0.7358457530077281,
+          "num_schedule_layers": 11
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 177,
+          "num_layers": 10,
+          "total_duration": 3.556662e-06,
+          "parallel_operations": 167,
+          "average_layer_utilization": 17.7,
+          "accumulated_error": 0.6984556831181088,
+          "scheduling_time": 0.03960279980674386,
+          "total_crosstalk": 1.0912971587434956,
+          "num_schedule_layers": 10
+        },
+        "Full FHIC": {
+          "num_operations": 177,
+          "num_layers": 10,
+          "total_duration": 3.556662e-06,
+          "parallel_operations": 167,
+          "average_layer_utilization": 17.7,
+          "accumulated_error": 0.6984556831181087,
+          "scheduling_time": 0.007658299989998341,
+          "total_crosstalk": 1.0912971587434954,
+          "num_schedule_layers": 10,
+          "num_hazards": 0,
+          "num_interventions": 0,
+          "num_pareto_interventions": 0,
+          "selected_intervention": null
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 2973.879024390961
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 266.48771700557404
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 664.3478590205153
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 242.04836568093592
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 3.179079364545505e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 337.3105263215953
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 130.0,
+          "duration_percent": 331.302665251857,
+          "error_percent": -86.04995824239138,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 39732.4900636975
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 10.0,
+          "duration_percent": 64.05342987329131,
+          "error_percent": -18.528821720250875,
+          "crosstalk_percent": -32.571458918213374,
+          "runtime_percent": 41617.43181742134
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 3.179079364545505e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 3027.1955192965956
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 1.5895396822727524e-14,
+          "crosstalk_percent": -2.034685082298669e-14,
+          "runtime_percent": 504.7300072474613
+        }
+      }
+    },
+    {
+      "benchmark": "wstate_n27",
+      "source": {
+        "num_qubits": 27,
+        "num_gates": 105,
+        "depth": 54
+      },
+      "transpiled": {
+        "num_qubits": 27,
+        "num_operations": 259,
+        "depth": 108,
+        "transpilation_time_seconds": 0.02876329980790615
+      },
+      "methods": {
+        "ASAP": {
+          "num_operations": 259,
+          "num_layers": 108,
+          "total_duration": 3.3760206e-05,
+          "parallel_operations": 151,
+          "average_layer_utilization": 2.3981481481481484,
+          "accumulated_error": 0.16540735042573873,
+          "scheduling_time": 0.00677150022238493,
+          "total_crosstalk": 0.0313608655332992,
+          "num_schedule_layers": 108
+        },
+        "ALAP": {
+          "num_operations": 259,
+          "num_layers": 108,
+          "total_duration": 3.2494806e-05,
+          "parallel_operations": 151,
+          "average_layer_utilization": 2.3981481481481484,
+          "accumulated_error": 0.21959503172293793,
+          "scheduling_time": 0.726470900233835,
+          "total_crosstalk": 0.09813003309303044,
+          "num_schedule_layers": 108
+        },
+        "Murali-style": {
+          "num_operations": 259,
+          "num_layers": 108,
+          "total_duration": 3.3760206e-05,
+          "parallel_operations": 151,
+          "average_layer_utilization": 2.3981481481481484,
+          "accumulated_error": 0.16540735042573873,
+          "scheduling_time": 0.007804300170391798,
+          "total_crosstalk": 0.0313608655332992,
+          "num_schedule_layers": 108
+        },
+        "CYCO-inspired": {
+          "num_operations": 259,
+          "num_layers": 108,
+          "total_duration": 3.3760206e-05,
+          "parallel_operations": 151,
+          "average_layer_utilization": 2.3981481481481484,
+          "accumulated_error": 0.16540735042573873,
+          "scheduling_time": 0.011122799944132566,
+          "total_crosstalk": 0.0313608655332992,
+          "num_schedule_layers": 108
+        },
+        "Adapted CAMEL": {
+          "num_operations": 259,
+          "num_layers": 108,
+          "total_duration": 3.3760206e-05,
+          "parallel_operations": 151,
+          "average_layer_utilization": 2.3981481481481484,
+          "accumulated_error": 0.16540735042573873,
+          "scheduling_time": 0.007800400257110596,
+          "total_crosstalk": 0.0313608655332992,
+          "num_schedule_layers": 108
+        },
+        "Full Local Pareto": {
+          "num_operations": 259,
+          "num_layers": 108,
+          "total_duration": 3.3760206e-05,
+          "parallel_operations": 151,
+          "average_layer_utilization": 2.3981481481481484,
+          "accumulated_error": 0.1654073504257384,
+          "scheduling_time": 0.011744400020688772,
+          "total_crosstalk": 0.0313608655332992,
+          "num_schedule_layers": 108
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 259,
+          "num_layers": 112,
+          "total_duration": 3.5359494e-05,
+          "parallel_operations": 147,
+          "average_layer_utilization": 2.3125,
+          "accumulated_error": 0.13870227699856463,
+          "scheduling_time": 0.4765449003316462,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 112
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 259,
+          "num_layers": 108,
+          "total_duration": 3.3760206e-05,
+          "parallel_operations": 151,
+          "average_layer_utilization": 2.3981481481481484,
+          "accumulated_error": 0.16540735042573895,
+          "scheduling_time": 0.36104749981313944,
+          "total_crosstalk": 0.0313608655332992,
+          "num_schedule_layers": 108
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 259,
+          "num_layers": 108,
+          "total_duration": 3.3760206e-05,
+          "parallel_operations": 151,
+          "average_layer_utilization": 2.3981481481481484,
+          "accumulated_error": 0.1654073504257384,
+          "scheduling_time": 0.01767069986090064,
+          "total_crosstalk": 0.0313608655332992,
+          "num_schedule_layers": 108
+        },
+        "Full FHIC": {
+          "num_operations": 259,
+          "num_layers": 108,
+          "total_duration": 3.3760206e-05,
+          "parallel_operations": 151,
+          "average_layer_utilization": 2.3981481481481484,
+          "accumulated_error": 0.16540735042573884,
+          "scheduling_time": 0.013485100120306015,
+          "total_crosstalk": 0.0313608655332992,
+          "num_schedule_layers": 108,
+          "num_hazards": 0,
+          "num_interventions": 0,
+          "num_pareto_interventions": 0,
+          "selected_intervention": null
+        }
+      },
+      "comparisons_vs_asap": {
+        "ASAP": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "ALAP": {
+          "layers_percent": 0.0,
+          "duration_percent": -3.7481998776903094,
+          "error_percent": 32.76014104435298,
+          "crosstalk_percent": 212.90601016363925,
+          "runtime_percent": 10628.359689516057
+        },
+        "Murali-style": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 15.252158518620194
+        },
+        "CYCO-inspired": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 64.25902058399555
+        },
+        "Adapted CAMEL": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 15.194565471981722
+        },
+        "Full Local Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -2.0136161212320528e-13,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 73.43867141678069
+        },
+        "Crosstalk-Aware Greedy": {
+          "layers_percent": 3.7037037037037033,
+          "duration_percent": 4.737198582259848,
+          "error_percent": -16.14503427957611,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 6937.5084498455
+        },
+        "Cost-Sensitive Crosstalk": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 1.3424107474880352e-13,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 5231.868684277738
+        },
+        "Crosstalk Pareto": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": -2.0136161212320528e-13,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 160.95694130653075
+        },
+        "Full FHIC": {
+          "layers_percent": 0.0,
+          "duration_percent": 0.0,
+          "error_percent": 6.712053737440176e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 99.14494096489224
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "reference_method": "ASAP",
+    "methods": {
+      "ASAP": {
+        "layers_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "duration_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "error_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "crosstalk_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "runtime_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "scheduling_time_seconds": {
+          "count": 15,
+          "mean": 0.030512586639573177,
+          "median": 0.00807149987667799,
+          "minimum": 0.00021030008792877197,
+          "maximum": 0.23149039968848228
+        }
+      },
+      "ALAP": {
+        "layers_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "duration_percent": {
+          "better": 4,
+          "tie": 4,
+          "worse": 7,
+          "count": 15,
+          "mean": 0.4283511509211911,
+          "median": 0.0,
+          "minimum": -3.7481998776903094,
+          "maximum": 3.833061124372562
+        },
+        "error_percent": {
+          "better": 5,
+          "tie": 6,
+          "worse": 4,
+          "count": 15,
+          "mean": 0.3459317952815214,
+          "median": 0.0,
+          "minimum": -14.491407171383347,
+          "maximum": 32.76014104435298
+        },
+        "crosstalk_percent": {
+          "better": 5,
+          "tie": 8,
+          "worse": 2,
+          "count": 15,
+          "mean": 5.108532690623116,
+          "median": 0.0,
+          "minimum": -50.57995103513457,
+          "maximum": 212.90601016363925
+        },
+        "runtime_percent": {
+          "better": 0,
+          "tie": 0,
+          "worse": 15,
+          "count": 15,
+          "mean": 15510.347885295829,
+          "median": 9326.180793046382,
+          "minimum": 366.5713792248282,
+          "maximum": 80306.10187303617
+        },
+        "scheduling_time_seconds": {
+          "count": 15,
+          "mean": 16.726472739999494,
+          "median": 0.726470900233835,
+          "minimum": 0.0009812000207602978,
+          "maximum": 186.13240659981966
+        }
+      },
+      "Murali-style": {
+        "layers_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "duration_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "error_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "crosstalk_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "runtime_percent": {
+          "better": 1,
+          "tie": 0,
+          "worse": 14,
+          "count": 15,
+          "mean": 30.63600220412296,
+          "median": 9.051907263313167,
+          "minimum": -6.509445013911261,
+          "maximum": 266.48771700557404
+        },
+        "scheduling_time_seconds": {
+          "count": 15,
+          "mean": 0.03504072002445658,
+          "median": 0.008271200116723776,
+          "minimum": 0.00026239966973662376,
+          "maximum": 0.27719870023429394
+        }
+      },
+      "CYCO-inspired": {
+        "layers_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "duration_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "error_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "crosstalk_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "runtime_percent": {
+          "better": 0,
+          "tie": 0,
+          "worse": 15,
+          "count": 15,
+          "mean": 86.48908001647906,
+          "median": 32.81150377251095,
+          "minimum": 7.4399803440999115,
+          "maximum": 664.3478590205153
+        },
+        "scheduling_time_seconds": {
+          "count": 15,
+          "mean": 0.04678254664565126,
+          "median": 0.011122799944132566,
+          "minimum": 0.0003428002819418907,
+          "maximum": 0.41657149977982044
+        }
+      },
+      "Adapted CAMEL": {
+        "layers_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "duration_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "error_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "crosstalk_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "runtime_percent": {
+          "better": 0,
+          "tie": 0,
+          "worse": 15,
+          "count": 15,
+          "mean": 31.397106667117953,
+          "median": 15.30797340725453,
+          "minimum": 1.6354372710459228,
+          "maximum": 242.04836568093592
+        },
+        "scheduling_time_seconds": {
+          "count": 15,
+          "mean": 0.036993546628703675,
+          "median": 0.008321399800479412,
+          "minimum": 0.0002722996287047863,
+          "maximum": 0.3036739001981914
+        }
+      },
+      "Full Local Pareto": {
+        "layers_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "duration_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "error_percent": {
+          "better": 5,
+          "tie": 7,
+          "worse": 3,
+          "count": 15,
+          "mean": -5.174772180231327e-14,
+          "median": 0.0,
+          "minimum": -3.4382960577324275e-13,
+          "maximum": 5.401470057499349e-14
+        },
+        "crosstalk_percent": {
+          "better": 2,
+          "tie": 13,
+          "worse": 0,
+          "count": 15,
+          "mean": -1.987927028475068e-15,
+          "median": 0.0,
+          "minimum": -1.500057135258108e-14,
+          "maximum": 0.0
+        },
+        "runtime_percent": {
+          "better": 0,
+          "tie": 0,
+          "worse": 15,
+          "count": 15,
+          "mean": 105.13902892895946,
+          "median": 47.055225374008785,
+          "minimum": 21.138018959268752,
+          "maximum": 337.3105263215953
+        },
+        "scheduling_time_seconds": {
+          "count": 15,
+          "mean": 0.044392639926324286,
+          "median": 0.011744400020688772,
+          "minimum": 0.0003884001635015011,
+          "maximum": 0.3343756999820471
+        }
+      },
+      "Crosstalk-Aware Greedy": {
+        "layers_percent": {
+          "better": 0,
+          "tie": 5,
+          "worse": 10,
+          "count": 15,
+          "mean": 13.985871374169411,
+          "median": 3.7037037037037033,
+          "minimum": 0.0,
+          "maximum": 130.0
+        },
+        "duration_percent": {
+          "better": 0,
+          "tie": 3,
+          "worse": 12,
+          "count": 15,
+          "mean": 63.70818852919398,
+          "median": 8.68436324042333,
+          "minimum": 0.0,
+          "maximum": 331.302665251857
+        },
+        "error_percent": {
+          "better": 12,
+          "tie": 2,
+          "worse": 1,
+          "count": 15,
+          "mean": -37.730467319225,
+          "median": -33.06074098618977,
+          "minimum": -86.04995824239138,
+          "maximum": 1.2516173168725705e-13
+        },
+        "crosstalk_percent": {
+          "better": 12,
+          "tie": 3,
+          "worse": 0,
+          "count": 15,
+          "mean": -80.0,
+          "median": -100.0,
+          "minimum": -100.0,
+          "maximum": 0.0
+        },
+        "runtime_percent": {
+          "better": 0,
+          "tie": 0,
+          "worse": 15,
+          "count": 15,
+          "mean": 3761.9788004099128,
+          "median": 301.45533341436567,
+          "minimum": 59.778235262828204,
+          "maximum": 39732.4900636975
+        },
+        "scheduling_time_seconds": {
+          "count": 15,
+          "mean": 0.23754434001942476,
+          "median": 0.06695250002667308,
+          "minimum": 0.0007172999903559685,
+          "maximum": 1.9038527999073267
+        }
+      },
+      "Cost-Sensitive Crosstalk": {
+        "layers_percent": {
+          "better": 0,
+          "tie": 10,
+          "worse": 5,
+          "count": 15,
+          "mean": 1.2566357615214918,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 10.0
+        },
+        "duration_percent": {
+          "better": 0,
+          "tie": 10,
+          "worse": 5,
+          "count": 15,
+          "mean": 10.672949930585554,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 69.84610633588964
+        },
+        "error_percent": {
+          "better": 9,
+          "tie": 3,
+          "worse": 3,
+          "count": 15,
+          "mean": -2.470855309702928,
+          "median": -1.8004436457665927e-13,
+          "minimum": -18.528821720250875,
+          "maximum": 1.3424107474880352e-13
+        },
+        "crosstalk_percent": {
+          "better": 6,
+          "tie": 9,
+          "worse": 0,
+          "count": 15,
+          "mean": -9.051995226759228,
+          "median": 0.0,
+          "minimum": -41.02153803128861,
+          "maximum": 0.0
+        },
+        "runtime_percent": {
+          "better": 0,
+          "tie": 0,
+          "worse": 15,
+          "count": 15,
+          "mean": 3863.8206636399723,
+          "median": 388.2172565913636,
+          "minimum": 107.42117507837752,
+          "maximum": 41617.43181742134
+        },
+        "scheduling_time_seconds": {
+          "count": 15,
+          "mean": 0.2906310133015116,
+          "median": 0.08079489972442389,
+          "minimum": 0.001133199781179428,
+          "maximum": 2.5860040998086333
+        }
+      },
+      "Crosstalk Pareto": {
+        "layers_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "duration_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "error_percent": {
+          "better": 5,
+          "tie": 6,
+          "worse": 4,
+          "count": 15,
+          "mean": -4.852330734039041e-14,
+          "median": 0.0,
+          "minimum": -3.4382960577324275e-13,
+          "maximum": 5.691881701030503e-14
+        },
+        "crosstalk_percent": {
+          "better": 1,
+          "tie": 14,
+          "worse": 0,
+          "count": 15,
+          "mean": -1.000038090172072e-15,
+          "median": 0.0,
+          "minimum": -1.500057135258108e-14,
+          "maximum": 0.0
+        },
+        "runtime_percent": {
+          "better": 0,
+          "tie": 0,
+          "worse": 15,
+          "count": 15,
+          "mean": 324.28281100960425,
+          "median": 78.21939944188492,
+          "minimum": 18.176014057695124,
+          "maximum": 3027.1955192965956
+        },
+        "scheduling_time_seconds": {
+          "count": 15,
+          "mean": 0.0546494466252625,
+          "median": 0.01767069986090064,
+          "minimum": 0.00037579983472824097,
+          "maximum": 0.41256080009043217
+        }
+      },
+      "Full FHIC": {
+        "layers_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "duration_percent": {
+          "better": 0,
+          "tie": 15,
+          "worse": 0,
+          "count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "error_percent": {
+          "better": 4,
+          "tie": 5,
+          "worse": 6,
+          "count": 15,
+          "mean": -3.218988262413679e-14,
+          "median": 0.0,
+          "minimum": -6.876592115464855e-13,
+          "maximum": 1.2516173168725705e-13
+        },
+        "crosstalk_percent": {
+          "better": 2,
+          "tie": 13,
+          "worse": 0,
+          "count": 15,
+          "mean": -2.344345659835442e-15,
+          "median": 0.0,
+          "minimum": -2.034685082298669e-14,
+          "maximum": 0.0
+        },
+        "runtime_percent": {
+          "better": 0,
+          "tie": 0,
+          "worse": 15,
+          "count": 15,
+          "mean": 264.70816401652286,
+          "median": 73.7941907279325,
+          "minimum": 23.08793529691761,
+          "maximum": 2369.726852425033
+        },
+        "scheduling_time_seconds": {
+          "count": 15,
+          "mean": 0.05252541992813349,
+          "median": 0.014273999724537134,
+          "minimum": 0.0005938000977039337,
+          "maximum": 0.2895374000072479
+        }
+      }
+    }
+  }
+}

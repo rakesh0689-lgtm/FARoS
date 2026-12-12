@@ -1,0 +1,9 @@
+Benchmark,Layout,Delta SWAP,Delta 2Q,Delta Depth,Effective Interventions
+hs4_n4,seeded_random,0,0,3,2
+ising_n10,identity,7,21,-25,39
+ising_n10,grid_shift,7,21,-19,40
+dnn_n16,identity,7,21,-61,201
+dnn_n16,grid_shift,7,21,-77,206
+dnn_n16,seeded_random,13,39,-5,234
+ising_n26,identity,2,6,26,32
+wstate_n27,grid_shift,3,9,6,20

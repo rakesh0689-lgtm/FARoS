@@ -1,0 +1,1574 @@
+{
+  "experiment": "qasmbench_crosstalk_baseline_comparison",
+  "scenario": "location_tradeoff_resource_crosstalk",
+  "benchmarks": [
+    "hs4_n4",
+    "qaoa_n6",
+    "dnn_n8",
+    "ising_n10",
+    "adder_n10",
+    "sat_n7",
+    "qec_en_n5",
+    "qf21_n15",
+    "bv_n19",
+    "dnn_n16",
+    "qec9xz_n17",
+    "qram_n20",
+    "cat_state_n22",
+    "ising_n26",
+    "wstate_n27"
+  ],
+  "full_local_objectives": [
+    "criticality",
+    "duration",
+    "error",
+    "resource"
+  ],
+  "crosstalk_pareto_objectives": [
+    "criticality",
+    "duration",
+    "error",
+    "resource",
+    "crosstalk"
+  ],
+  "materialization": "existing_greedy_parallel_materialization",
+  "aggregate": {
+    "Legacy Lexicographic": {
+      "duration": {
+        "better": 8,
+        "tie": 6,
+        "worse": 1,
+        "mean_percent": -0.19108975539388467,
+        "median_percent": -0.0076928008205605705
+      },
+      "error": {
+        "better": 8,
+        "tie": 3,
+        "worse": 4,
+        "mean_percent": -0.45396351371118393,
+        "median_percent": -2.1731516119482505e-14
+      },
+      "crosstalk": {
+        "better": 7,
+        "tie": 2,
+        "worse": 6,
+        "mean_percent": 2.4312508876946666,
+        "median_percent": 0.0
+      },
+      "runtime": {
+        "mean_seconds": 0.02958991335084041,
+        "median_seconds": 0.0022443998605012894,
+        "max_seconds": 0.2685674000531435
+      }
+    },
+    "Full Local Pareto": {
+      "duration": {
+        "better": 0,
+        "tie": 15,
+        "worse": 0,
+        "mean_percent": 0.0,
+        "median_percent": 0.0
+      },
+      "error": {
+        "better": 0,
+        "tie": 15,
+        "worse": 0,
+        "mean_percent": 0.0,
+        "median_percent": 0.0
+      },
+      "crosstalk": {
+        "better": 0,
+        "tie": 15,
+        "worse": 0,
+        "mean_percent": 0.0,
+        "median_percent": 0.0
+      },
+      "runtime": {
+        "mean_seconds": 0.03657220664123694,
+        "median_seconds": 0.002706199884414673,
+        "max_seconds": 0.34578430000692606
+      }
+    },
+    "Crosstalk-Aware Greedy": {
+      "duration": {
+        "better": 0,
+        "tie": 1,
+        "worse": 14,
+        "mean_percent": 13.19904566752521,
+        "median_percent": 10.482374768089056
+      },
+      "error": {
+        "better": 13,
+        "tie": 2,
+        "worse": 0,
+        "mean_percent": -21.56531312814598,
+        "median_percent": -26.612220034748624
+      },
+      "crosstalk": {
+        "better": 14,
+        "tie": 1,
+        "worse": 0,
+        "mean_percent": -93.33333333333333,
+        "median_percent": -100.0
+      },
+      "runtime": {
+        "mean_seconds": 0.14181682004903753,
+        "median_seconds": 0.009806500282138586,
+        "max_seconds": 1.4177189003676176
+      }
+    },
+    "Cost-Sensitive Crosstalk": {
+      "duration": {
+        "better": 3,
+        "tie": 2,
+        "worse": 10,
+        "mean_percent": 0.40499735632334094,
+        "median_percent": 0.3629955947136613
+      },
+      "error": {
+        "better": 9,
+        "tie": 3,
+        "worse": 3,
+        "mean_percent": -1.447423293281503,
+        "median_percent": -0.009092394512848294
+      },
+      "crosstalk": {
+        "better": 12,
+        "tie": 1,
+        "worse": 2,
+        "mean_percent": -7.898338566755801,
+        "median_percent": -9.589041095890407
+      },
+      "runtime": {
+        "mean_seconds": 0.08596120669196049,
+        "median_seconds": 0.0069738999009132385,
+        "max_seconds": 0.762642600107938
+      }
+    },
+    "Crosstalk Pareto": {
+      "duration": {
+        "better": 5,
+        "tie": 3,
+        "worse": 7,
+        "mean_percent": 0.04297187260817133,
+        "median_percent": 0.0
+      },
+      "error": {
+        "better": 11,
+        "tie": 4,
+        "worse": 0,
+        "mean_percent": -1.0407387293711416,
+        "median_percent": -0.4113052429387689
+      },
+      "crosstalk": {
+        "better": 13,
+        "tie": 2,
+        "worse": 0,
+        "mean_percent": -7.387317271770154,
+        "median_percent": -5.714285714285719
+      },
+      "runtime": {
+        "mean_seconds": 0.05055333332469066,
+        "median_seconds": 0.004336100071668625,
+        "max_seconds": 0.4659994002431631
+      }
+    }
+  },
+  "results": [
+    {
+      "benchmark": "hs4_n4",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 28,
+          "num_layers": 20,
+          "total_duration": 1.5027999999999998e-06,
+          "parallel_operations": 8,
+          "average_layer_utilization": 1.4,
+          "accumulated_error": 0.1799214547882605,
+          "scheduling_time": 0.0009363000281155109,
+          "total_crosstalk": 0.099,
+          "num_schedule_layers": 20
+        },
+        "Full Local Pareto": {
+          "num_operations": 28,
+          "num_layers": 20,
+          "total_duration": 1.5091999999999999e-06,
+          "parallel_operations": 8,
+          "average_layer_utilization": 1.4,
+          "accumulated_error": 0.18488915315039045,
+          "scheduling_time": 0.0015452997758984566,
+          "total_crosstalk": 0.105,
+          "num_schedule_layers": 20
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 28,
+          "num_layers": 28,
+          "total_duration": 1.6674e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.0939590651159874,
+          "scheduling_time": 0.001996200066059828,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 28
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 28,
+          "num_layers": 21,
+          "total_duration": 1.5175999999999999e-06,
+          "parallel_operations": 7,
+          "average_layer_utilization": 1.3333333333333333,
+          "accumulated_error": 0.1882050764570664,
+          "scheduling_time": 0.0035876999609172344,
+          "total_crosstalk": 0.109,
+          "num_schedule_layers": 21
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 28,
+          "num_layers": 20,
+          "total_duration": 1.4995999999999998e-06,
+          "parallel_operations": 8,
+          "average_layer_utilization": 1.4,
+          "accumulated_error": 0.18399932246780792,
+          "scheduling_time": 0.002610299736261368,
+          "total_crosstalk": 0.104,
+          "num_schedule_layers": 20
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": -0.42406573018818305,
+          "error_percent": -2.686852244971444,
+          "crosstalk_percent": -5.714285714285706,
+          "runtime_percent": -39.40981272898105
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 10.482374768089056,
+          "error_percent": -49.18086674367518,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 29.178823241543032
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": 0.5565862708719849,
+          "error_percent": 1.7934655712218874,
+          "crosstalk_percent": 3.8095238095238133,
+          "runtime_percent": 132.1685421090093
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": -0.6360985952822745,
+          "error_percent": -0.4812779264875156,
+          "crosstalk_percent": -0.9523809523809533,
+          "runtime_percent": 68.91866400121019
+        }
+      }
+    },
+    {
+      "benchmark": "qaoa_n6",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 270,
+          "num_layers": 116,
+          "total_duration": 1.7499799999999998e-05,
+          "parallel_operations": 154,
+          "average_layer_utilization": 2.3275862068965516,
+          "accumulated_error": 0.9784213077191765,
+          "scheduling_time": 0.016794799827039242,
+          "total_crosstalk": 2.71,
+          "num_schedule_layers": 116
+        },
+        "Full Local Pareto": {
+          "num_operations": 270,
+          "num_layers": 125,
+          "total_duration": 1.7687799999999997e-05,
+          "parallel_operations": 145,
+          "average_layer_utilization": 2.16,
+          "accumulated_error": 0.9743629526956172,
+          "scheduling_time": 0.019838199950754642,
+          "total_crosstalk": 2.5380000000000003,
+          "num_schedule_layers": 125
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 270,
+          "num_layers": 270,
+          "total_duration": 2.0558999999999997e-05,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.6695799806756195,
+          "scheduling_time": 0.08549880003556609,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 270
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 270,
+          "num_layers": 135,
+          "total_duration": 1.78836e-05,
+          "parallel_operations": 135,
+          "average_layer_utilization": 2.0,
+          "accumulated_error": 0.9606329292860977,
+          "scheduling_time": 0.04963600030168891,
+          "total_crosstalk": 2.113,
+          "num_schedule_layers": 135
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 270,
+          "num_layers": 126,
+          "total_duration": 1.7709599999999997e-05,
+          "parallel_operations": 144,
+          "average_layer_utilization": 2.142857142857143,
+          "accumulated_error": 0.9703553467859272,
+          "scheduling_time": 0.025981899816542864,
+          "total_crosstalk": 2.395,
+          "num_schedule_layers": 126
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": -1.0628794988636174,
+          "error_percent": 0.41651368335912287,
+          "crosstalk_percent": 6.7769897557131475,
+          "runtime_percent": -15.341110238177786
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 16.232657537964027,
+          "error_percent": -31.280229936575733,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 330.9806345727135
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": 1.1069776908377664,
+          "error_percent": -1.4091282279909003,
+          "crosstalk_percent": -16.745468873128456,
+          "runtime_percent": 150.20415372817513
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": 0.12324879295333717,
+          "error_percent": -0.4113052429387689,
+          "crosstalk_percent": -5.634357762017346,
+          "runtime_percent": 30.96903893014001
+        }
+      }
+    },
+    {
+      "benchmark": "dnn_n8",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 1008,
+          "num_layers": 238,
+          "total_duration": 5.88482e-05,
+          "parallel_operations": 770,
+          "average_layer_utilization": 4.235294117647059,
+          "accumulated_error": 0.9999999999971854,
+          "scheduling_time": 0.09358649980276823,
+          "total_crosstalk": 22.438000000000002,
+          "num_schedule_layers": 238
+        },
+        "Full Local Pareto": {
+          "num_operations": 1008,
+          "num_layers": 236,
+          "total_duration": 5.8799e-05,
+          "parallel_operations": 772,
+          "average_layer_utilization": 4.271186440677966,
+          "accumulated_error": 0.9999999999977175,
+          "scheduling_time": 0.09330999990925193,
+          "total_crosstalk": 22.647000000000002,
+          "num_schedule_layers": 236
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 1008,
+          "num_layers": 1008,
+          "total_duration": 7.462639999999999e-05,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.981636381674142,
+          "scheduling_time": 0.34824670013040304,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 1008
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 1008,
+          "num_layers": 262,
+          "total_duration": 5.9378999999999995e-05,
+          "parallel_operations": 746,
+          "average_layer_utilization": 3.8473282442748094,
+          "accumulated_error": 0.9999999999619565,
+          "scheduling_time": 0.21081200009211898,
+          "total_crosstalk": 19.854000000000003,
+          "num_schedule_layers": 262
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 1008,
+          "num_layers": 241,
+          "total_duration": 5.8934199999999996e-05,
+          "parallel_operations": 767,
+          "average_layer_utilization": 4.182572614107884,
+          "accumulated_error": 0.9999999999927138,
+          "scheduling_time": 0.1140773999504745,
+          "total_crosstalk": 21.497,
+          "num_schedule_layers": 241
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": 0.08367489243014246,
+          "error_percent": -5.321298957040521e-11,
+          "crosstalk_percent": -0.9228595398949071,
+          "runtime_percent": 0.29632396719023724
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 26.917804724570132,
+          "error_percent": -1.8363618323617386,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 273.214768480429
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": 0.9864113335260768,
+          "error_percent": -3.5760949757072693e-09,
+          "crosstalk_percent": -12.332759305868322,
+          "runtime_percent": 125.92648193885212
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": 0.2299358832633179,
+          "error_percent": -5.003664149694538e-10,
+          "crosstalk_percent": -5.07793526736434,
+          "runtime_percent": 22.256349867559514
+        }
+      }
+    },
+    {
+      "benchmark": "ising_n10",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 480,
+          "num_layers": 141,
+          "total_duration": 2.7751e-05,
+          "parallel_operations": 339,
+          "average_layer_utilization": 3.404255319148936,
+          "accumulated_error": 0.9999426384399416,
+          "scheduling_time": 0.03240979975089431,
+          "total_crosstalk": 7.809,
+          "num_schedule_layers": 141
+        },
+        "Full Local Pareto": {
+          "num_operations": 480,
+          "num_layers": 141,
+          "total_duration": 2.7767399999999998e-05,
+          "parallel_operations": 339,
+          "average_layer_utilization": 3.404255319148936,
+          "accumulated_error": 0.9999391681845992,
+          "scheduling_time": 0.0411613998003304,
+          "total_crosstalk": 7.751,
+          "num_schedule_layers": 141
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 480,
+          "num_layers": 480,
+          "total_duration": 3.4498e-05,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.850654004200669,
+          "scheduling_time": 0.11059800023213029,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 480
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 480,
+          "num_layers": 155,
+          "total_duration": 2.79982e-05,
+          "parallel_operations": 325,
+          "average_layer_utilization": 3.096774193548387,
+          "accumulated_error": 0.9998482497705393,
+          "scheduling_time": 0.07449669996276498,
+          "total_crosstalk": 6.843,
+          "num_schedule_layers": 155
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 480,
+          "num_layers": 142,
+          "total_duration": 2.77554e-05,
+          "parallel_operations": 338,
+          "average_layer_utilization": 3.380281690140845,
+          "accumulated_error": 0.9998942309032451,
+          "scheduling_time": 0.05615440011024475,
+          "total_crosstalk": 7.205,
+          "num_schedule_layers": 142
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": -0.05906206558769886,
+          "error_percent": 0.00034704664571941717,
+          "crosstalk_percent": 0.7482905431557196,
+          "runtime_percent": -21.261667707826216
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 24.239215771012063,
+          "error_percent": -14.929424582393258,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 168.69348653988808
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": 0.8311905327830523,
+          "error_percent": -0.009092394512848294,
+          "crosstalk_percent": -11.714617468713719,
+          "runtime_percent": 80.9867990985258
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": -0.043216145551975366,
+          "error_percent": -0.004494001513672322,
+          "crosstalk_percent": -7.044252354534902,
+          "runtime_percent": 36.42490387266665
+        }
+      }
+    },
+    {
+      "benchmark": "adder_n10",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 14,
+          "num_layers": 10,
+          "total_duration": 4.083199999999999e-06,
+          "parallel_operations": 4,
+          "average_layer_utilization": 1.4,
+          "accumulated_error": 0.20084212461527995,
+          "scheduling_time": 0.0015527000650763512,
+          "total_crosstalk": 0.054,
+          "num_schedule_layers": 10
+        },
+        "Full Local Pareto": {
+          "num_operations": 14,
+          "num_layers": 11,
+          "total_duration": 4.1037999999999996e-06,
+          "parallel_operations": 3,
+          "average_layer_utilization": 1.2727272727272727,
+          "accumulated_error": 0.20084212461527995,
+          "scheduling_time": 0.0013345000334084034,
+          "total_crosstalk": 0.035,
+          "num_schedule_layers": 11
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 14,
+          "num_layers": 14,
+          "total_duration": 4.1585999999999995e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.20084212461527995,
+          "scheduling_time": 0.002106300089508295,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 14
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 14,
+          "num_layers": 11,
+          "total_duration": 4.100599999999999e-06,
+          "parallel_operations": 3,
+          "average_layer_utilization": 1.2727272727272727,
+          "accumulated_error": 0.20084212461527995,
+          "scheduling_time": 0.0021751001477241516,
+          "total_crosstalk": 0.047,
+          "num_schedule_layers": 11
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 14,
+          "num_layers": 11,
+          "total_duration": 4.1037999999999996e-06,
+          "parallel_operations": 3,
+          "average_layer_utilization": 1.2727272727272727,
+          "accumulated_error": 0.20084212461527995,
+          "scheduling_time": 0.002182799857109785,
+          "total_crosstalk": 0.035,
+          "num_schedule_layers": 11
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": -0.5019737803986617,
+          "error_percent": 0.0,
+          "crosstalk_percent": 54.28571428571427,
+          "runtime_percent": 16.350695107189328
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 1.3353477264973899,
+          "error_percent": 0.0,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 57.834397660422844
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": -0.07797650957649595,
+          "error_percent": 0.0,
+          "crosstalk_percent": 34.28571428571428,
+          "runtime_percent": 62.989890840901566
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 63.56686417869668
+        }
+      }
+    },
+    {
+      "benchmark": "sat_n7",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 40,
+          "num_layers": 26,
+          "total_duration": 5.675e-06,
+          "parallel_operations": 14,
+          "average_layer_utilization": 1.5384615384615385,
+          "accumulated_error": 0.3486750095775333,
+          "scheduling_time": 0.0011506001465022564,
+          "total_crosstalk": 0.211,
+          "num_schedule_layers": 26
+        },
+        "Full Local Pareto": {
+          "num_operations": 40,
+          "num_layers": 26,
+          "total_duration": 5.675e-06,
+          "parallel_operations": 14,
+          "average_layer_utilization": 1.5384615384615385,
+          "accumulated_error": 0.34933894942505883,
+          "scheduling_time": 0.0014696000143885612,
+          "total_crosstalk": 0.219,
+          "num_schedule_layers": 26
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 40,
+          "num_layers": 40,
+          "total_duration": 5.9322e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.25210246238776035,
+          "scheduling_time": 0.002671400085091591,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 40
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 40,
+          "num_layers": 27,
+          "total_duration": 5.6956e-06,
+          "parallel_operations": 13,
+          "average_layer_utilization": 1.4814814814814814,
+          "accumulated_error": 0.3552540498848309,
+          "scheduling_time": 0.002821800298988819,
+          "total_crosstalk": 0.198,
+          "num_schedule_layers": 27
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 40,
+          "num_layers": 27,
+          "total_duration": 5.6924e-06,
+          "parallel_operations": 13,
+          "average_layer_utilization": 1.4814814814814814,
+          "accumulated_error": 0.33666927160071947,
+          "scheduling_time": 0.0019487999379634857,
+          "total_crosstalk": 0.199,
+          "num_schedule_layers": 27
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": 0.0,
+          "error_percent": -0.19005606120309876,
+          "crosstalk_percent": -3.6529680365296837,
+          "runtime_percent": -21.706577624050123
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 4.532158590308367,
+          "error_percent": -27.83442476063149,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 81.77735839251798
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": 0.3629955947136613,
+          "error_percent": 1.6932267270818548,
+          "crosstalk_percent": -9.589041095890407,
+          "runtime_percent": 92.01145014705594
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": 0.30660792951541915,
+          "error_percent": -3.6267578651596364,
+          "crosstalk_percent": -9.132420091324196,
+          "runtime_percent": 32.6075067285774
+        }
+      }
+    },
+    {
+      "benchmark": "qec_en_n5",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 25,
+          "num_layers": 19,
+          "total_duration": 3.1752e-06,
+          "parallel_operations": 6,
+          "average_layer_utilization": 1.3157894736842106,
+          "accumulated_error": 0.19729050587284158,
+          "scheduling_time": 0.0007496001198887825,
+          "total_crosstalk": 0.061,
+          "num_schedule_layers": 19
+        },
+        "Full Local Pareto": {
+          "num_operations": 25,
+          "num_layers": 20,
+          "total_duration": 3.1989999999999998e-06,
+          "parallel_operations": 5,
+          "average_layer_utilization": 1.25,
+          "accumulated_error": 0.20461675725955408,
+          "scheduling_time": 0.0009933002293109894,
+          "total_crosstalk": 0.07,
+          "num_schedule_layers": 20
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 25,
+          "num_layers": 25,
+          "total_duration": 3.2972e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.14647913120951195,
+          "scheduling_time": 0.0013866997323930264,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 25
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 25,
+          "num_layers": 21,
+          "total_duration": 3.2144e-06,
+          "parallel_operations": 4,
+          "average_layer_utilization": 1.1904761904761905,
+          "accumulated_error": 0.18425794243589122,
+          "scheduling_time": 0.0017347000539302826,
+          "total_crosstalk": 0.045,
+          "num_schedule_layers": 21
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 25,
+          "num_layers": 20,
+          "total_duration": 3.1931999999999998e-06,
+          "parallel_operations": 5,
+          "average_layer_utilization": 1.25,
+          "accumulated_error": 0.2013819003285341,
+          "scheduling_time": 0.0016978001222014427,
+          "total_crosstalk": 0.066,
+          "num_schedule_layers": 20
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": -0.7439824945295302,
+          "error_percent": -3.5804747787197275,
+          "crosstalk_percent": -12.857142857142867,
+          "runtime_percent": -24.53438570040917
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 3.069709284151303,
+          "error_percent": -28.412934907523336,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 39.60529671425947
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": 0.48140043763677126,
+          "error_percent": -9.94972997144996,
+          "crosstalk_percent": -35.71428571428572,
+          "runtime_percent": 74.64005370597478
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": -0.18130665833072876,
+          "error_percent": -1.5809345111048805,
+          "crosstalk_percent": -5.714285714285719,
+          "runtime_percent": 70.92517167534889
+        }
+      }
+    },
+    {
+      "benchmark": "qf21_n15",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 73,
+          "num_layers": 52,
+          "total_duration": 1.5597799999999998e-05,
+          "parallel_operations": 21,
+          "average_layer_utilization": 1.4038461538461537,
+          "accumulated_error": 0.6976304301995293,
+          "scheduling_time": 0.0027529001235961914,
+          "total_crosstalk": 0.4680000000000001,
+          "num_schedule_layers": 52
+        },
+        "Full Local Pareto": {
+          "num_operations": 73,
+          "num_layers": 52,
+          "total_duration": 1.5598999999999998e-05,
+          "parallel_operations": 21,
+          "average_layer_utilization": 1.4038461538461537,
+          "accumulated_error": 0.7024886579227901,
+          "scheduling_time": 0.0026537999510765076,
+          "total_crosstalk": 0.4840000000000001,
+          "num_schedule_layers": 52
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 73,
+          "num_layers": 73,
+          "total_duration": 1.5989599999999997e-05,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.5155408305572247,
+          "scheduling_time": 0.009806500282138586,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 73
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 73,
+          "num_layers": 52,
+          "total_duration": 1.5597799999999998e-05,
+          "parallel_operations": 21,
+          "average_layer_utilization": 1.4038461538461537,
+          "accumulated_error": 0.6964168502027022,
+          "scheduling_time": 0.006605799775570631,
+          "total_crosstalk": 0.46399999999999997,
+          "num_schedule_layers": 52
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 73,
+          "num_layers": 52,
+          "total_duration": 1.55984e-05,
+          "parallel_operations": 21,
+          "average_layer_utilization": 1.4038461538461537,
+          "accumulated_error": 0.6951836763538035,
+          "scheduling_time": 0.0034233001060783863,
+          "total_crosstalk": 0.46,
+          "num_schedule_layers": 52
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": -0.0076928008205605705,
+          "error_percent": -0.6915738309037291,
+          "crosstalk_percent": -3.3057851239669445,
+          "runtime_percent": 3.7342744120363744
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 2.5040066670940404,
+          "error_percent": -26.612220034748624,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 269.52673385047746
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": -0.0076928008205605705,
+          "error_percent": -0.8643282210479931,
+          "crosstalk_percent": -4.132231404958704,
+          "runtime_percent": 148.91852804846891
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": -0.003846400410269425,
+          "error_percent": -1.0398718166620575,
+          "crosstalk_percent": -4.958677685950428,
+          "runtime_percent": 28.996162830198745
+        }
+      }
+    },
+    {
+      "benchmark": "bv_n19",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 56,
+          "num_layers": 21,
+          "total_duration": 5.542e-06,
+          "parallel_operations": 35,
+          "average_layer_utilization": 2.6666666666666665,
+          "accumulated_error": 0.6527172210559959,
+          "scheduling_time": 0.001359499990940094,
+          "total_crosstalk": 0.752,
+          "num_schedule_layers": 21
+        },
+        "Full Local Pareto": {
+          "num_operations": 56,
+          "num_layers": 21,
+          "total_duration": 5.542e-06,
+          "parallel_operations": 35,
+          "average_layer_utilization": 2.6666666666666665,
+          "accumulated_error": 0.6561687257081493,
+          "scheduling_time": 0.002706199884414673,
+          "total_crosstalk": 0.762,
+          "num_schedule_layers": 21
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 56,
+          "num_layers": 56,
+          "total_duration": 6.229399999999999e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.2594994407195538,
+          "scheduling_time": 0.015533500351011753,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 56
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 56,
+          "num_layers": 24,
+          "total_duration": 5.599399999999999e-06,
+          "parallel_operations": 32,
+          "average_layer_utilization": 2.3333333333333335,
+          "accumulated_error": 0.6078631746118641,
+          "scheduling_time": 0.009377000387758017,
+          "total_crosstalk": 0.631,
+          "num_schedule_layers": 24
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 56,
+          "num_layers": 22,
+          "total_duration": 5.5644e-06,
+          "parallel_operations": 34,
+          "average_layer_utilization": 2.5454545454545454,
+          "accumulated_error": 0.6169888124018484,
+          "scheduling_time": 0.004855500068515539,
+          "total_crosstalk": 0.655,
+          "num_schedule_layers": 22
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": 0.0,
+          "error_percent": -0.5260087104011936,
+          "crosstalk_percent": -1.3123359580052505,
+          "runtime_percent": -49.76350421232311
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 12.403464453265961,
+          "error_percent": -60.45233023876637,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 473.99678569462037
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": 1.035727174305299,
+          "error_percent": -7.361757609546686,
+          "crosstalk_percent": -17.19160104986877,
+          "runtime_percent": 246.50065731512584
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": 0.4041862143630457,
+          "error_percent": -5.971011992992687,
+          "crosstalk_percent": -14.041994750656164,
+          "runtime_percent": 79.42133899565002
+        }
+      }
+    },
+    {
+      "benchmark": "dnn_n16",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 2016,
+          "num_layers": 396,
+          "total_duration": 0.0001135186,
+          "parallel_operations": 1620,
+          "average_layer_utilization": 5.090909090909091,
+          "accumulated_error": 1.0,
+          "scheduling_time": 0.2685674000531435,
+          "total_crosstalk": 65.59500000000001,
+          "num_schedule_layers": 396
+        },
+        "Full Local Pareto": {
+          "num_operations": 2016,
+          "num_layers": 397,
+          "total_duration": 0.0001135448,
+          "parallel_operations": 1619,
+          "average_layer_utilization": 5.07808564231738,
+          "accumulated_error": 1.0,
+          "scheduling_time": 0.34578430000692606,
+          "total_crosstalk": 65.82100000000003,
+          "num_schedule_layers": 397
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 2016,
+          "num_layers": 2016,
+          "total_duration": 0.00014606559999999998,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.9997384359433205,
+          "scheduling_time": 1.4177189003676176,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 2016
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 2016,
+          "num_layers": 422,
+          "total_duration": 0.00011408539999999999,
+          "parallel_operations": 1594,
+          "average_layer_utilization": 4.777251184834123,
+          "accumulated_error": 1.0,
+          "scheduling_time": 0.762642600107938,
+          "total_crosstalk": 56.94400000000001,
+          "num_schedule_layers": 422
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 2016,
+          "num_layers": 399,
+          "total_duration": 0.0001136064,
+          "parallel_operations": 1617,
+          "average_layer_utilization": 5.052631578947368,
+          "accumulated_error": 1.0,
+          "scheduling_time": 0.4659994002431631,
+          "total_crosstalk": 60.15000000000001,
+          "num_schedule_layers": 399
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": -0.023074592583723113,
+          "error_percent": 0.0,
+          "crosstalk_percent": -0.34335546406164175,
+          "runtime_percent": -22.330944450698283
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 28.641382080024787,
+          "error_percent": -0.026156405667954186,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 310.0009457743514
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": 0.47611163170835896,
+          "error_percent": 0.0,
+          "crosstalk_percent": -13.486577232190356,
+          "runtime_percent": 120.554432370892
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": 0.054251713860960206,
+          "error_percent": 0.0,
+          "crosstalk_percent": -8.615791312802921,
+          "runtime_percent": 34.76592206003255
+        }
+      }
+    },
+    {
+      "benchmark": "qec9xz_n17",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 53,
+          "num_layers": 33,
+          "total_duration": 9.411199999999999e-06,
+          "parallel_operations": 20,
+          "average_layer_utilization": 1.606060606060606,
+          "accumulated_error": 0.4171456832562308,
+          "scheduling_time": 0.0022443998605012894,
+          "total_crosstalk": 0.261,
+          "num_schedule_layers": 33
+        },
+        "Full Local Pareto": {
+          "num_operations": 53,
+          "num_layers": 33,
+          "total_duration": 9.411199999999999e-06,
+          "parallel_operations": 20,
+          "average_layer_utilization": 1.606060606060606,
+          "accumulated_error": 0.4171456832562309,
+          "scheduling_time": 0.003415000159293413,
+          "total_crosstalk": 0.261,
+          "num_schedule_layers": 33
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 53,
+          "num_layers": 53,
+          "total_duration": 9.796799999999999e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.3638185976260062,
+          "scheduling_time": 0.005944699980318546,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 53
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 53,
+          "num_layers": 34,
+          "total_duration": 9.4286e-06,
+          "parallel_operations": 19,
+          "average_layer_utilization": 1.5588235294117647,
+          "accumulated_error": 0.3992964488194717,
+          "scheduling_time": 0.0069738999009132385,
+          "total_crosstalk": 0.23900000000000002,
+          "num_schedule_layers": 34
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 53,
+          "num_layers": 34,
+          "total_duration": 9.4286e-06,
+          "parallel_operations": 19,
+          "average_layer_utilization": 1.5588235294117647,
+          "accumulated_error": 0.40886986131463565,
+          "scheduling_time": 0.004336100071668625,
+          "total_crosstalk": 0.194,
+          "num_schedule_layers": 34
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": 0.0,
+          "error_percent": -2.6614755208750517e-14,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": -34.27819163072394
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 4.097245834750087,
+          "error_percent": -12.783803781440223,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 74.07612600371138
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": 0.18488609316559934,
+          "error_percent": -4.278897074381415,
+          "crosstalk_percent": -8.429118773946357,
+          "runtime_percent": 104.21375038401715
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": 0.18488609316559934,
+          "error_percent": -1.9839164766118065,
+          "crosstalk_percent": -25.67049808429119,
+          "runtime_percent": 26.972177727973918
+        }
+      }
+    },
+    {
+      "benchmark": "qram_n20",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 41,
+          "num_layers": 25,
+          "total_duration": 1.1237e-05,
+          "parallel_operations": 16,
+          "average_layer_utilization": 1.64,
+          "accumulated_error": 0.5108815319285667,
+          "scheduling_time": 0.0011976002715528011,
+          "total_crosstalk": 0.29400000000000004,
+          "num_schedule_layers": 25
+        },
+        "Full Local Pareto": {
+          "num_operations": 41,
+          "num_layers": 25,
+          "total_duration": 1.1237e-05,
+          "parallel_operations": 16,
+          "average_layer_utilization": 1.64,
+          "accumulated_error": 0.5108815319285668,
+          "scheduling_time": 0.0019489000551402569,
+          "total_crosstalk": 0.294,
+          "num_schedule_layers": 25
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 41,
+          "num_layers": 41,
+          "total_duration": 1.4392799999999999e-05,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.5108815319285664,
+          "scheduling_time": 0.004212799947708845,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 41
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 41,
+          "num_layers": 25,
+          "total_duration": 1.1237e-05,
+          "parallel_operations": 16,
+          "average_layer_utilization": 1.64,
+          "accumulated_error": 0.5108815319285669,
+          "scheduling_time": 0.0040388996712863445,
+          "total_crosstalk": 0.287,
+          "num_schedule_layers": 25
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 41,
+          "num_layers": 25,
+          "total_duration": 1.1237e-05,
+          "parallel_operations": 16,
+          "average_layer_utilization": 1.64,
+          "accumulated_error": 0.5108815319285668,
+          "scheduling_time": 0.0021043000742793083,
+          "total_crosstalk": 0.272,
+          "num_schedule_layers": 25
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": 0.0,
+          "error_percent": -2.1731516119482505e-14,
+          "crosstalk_percent": 1.8881343956210147e-14,
+          "runtime_percent": -38.54993905951667
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 28.084008187238584,
+          "error_percent": -6.519454835844751e-14,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 116.16295492411291
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": 0.0,
+          "error_percent": 2.1731516119482505e-14,
+          "crosstalk_percent": -2.380952380952383,
+          "runtime_percent": 107.23995879797317
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": -7.4829931972788994,
+          "runtime_percent": 7.973729526518369
+        }
+      }
+    },
+    {
+      "benchmark": "cat_state_n22",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 22,
+          "num_layers": 22,
+          "total_duration": 6.378199999999999e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.23230537996716238,
+          "scheduling_time": 0.0006220000796020031,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "Full Local Pareto": {
+          "num_operations": 22,
+          "num_layers": 22,
+          "total_duration": 6.378199999999999e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.23230537996716238,
+          "scheduling_time": 0.00035690004006028175,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 22,
+          "num_layers": 22,
+          "total_duration": 6.378199999999999e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.23230537996716238,
+          "scheduling_time": 0.0007312996312975883,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 22,
+          "num_layers": 22,
+          "total_duration": 6.378199999999999e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.23230537996716238,
+          "scheduling_time": 0.0010893000289797783,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 22,
+          "num_layers": 22,
+          "total_duration": 6.378199999999999e-06,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.23230537996716238,
+          "scheduling_time": 0.0003638998605310917,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 22
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 74.2785121281984
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 104.90320796099353
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 205.21151771117522
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 1.961283184397413
+        }
+      }
+    },
+    {
+      "benchmark": "ising_n26",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 280,
+          "num_layers": 57,
+          "total_duration": 1.5253599999999999e-05,
+          "parallel_operations": 223,
+          "average_layer_utilization": 4.912280701754386,
+          "accumulated_error": 0.9999732148258482,
+          "scheduling_time": 0.015172800049185753,
+          "total_crosstalk": 9.362000000000004,
+          "num_schedule_layers": 57
+        },
+        "Full Local Pareto": {
+          "num_operations": 280,
+          "num_layers": 57,
+          "total_duration": 1.5253599999999999e-05,
+          "parallel_operations": 223,
+          "average_layer_utilization": 4.912280701754386,
+          "accumulated_error": 0.9999719449070655,
+          "scheduling_time": 0.025840099900960922,
+          "total_crosstalk": 9.316000000000003,
+          "num_schedule_layers": 57
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 280,
+          "num_layers": 280,
+          "total_duration": 1.97008e-05,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.6663338698936132,
+          "scheduling_time": 0.09146389970555902,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 280
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 280,
+          "num_layers": 60,
+          "total_duration": 1.5289999999999998e-05,
+          "parallel_operations": 220,
+          "average_layer_utilization": 4.666666666666667,
+          "accumulated_error": 0.9998396167761813,
+          "scheduling_time": 0.131054800003767,
+          "total_crosstalk": 7.585000000000002,
+          "num_schedule_layers": 60
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 280,
+          "num_layers": 58,
+          "total_duration": 1.5285599999999998e-05,
+          "parallel_operations": 222,
+          "average_layer_utilization": 4.827586206896552,
+          "accumulated_error": 0.9998951778338369,
+          "scheduling_time": 0.060250899754464626,
+          "total_crosstalk": 8.009000000000002,
+          "num_schedule_layers": 58
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0001269954411376041,
+          "crosstalk_percent": 0.49377415199657726,
+          "runtime_percent": -41.28196056772397
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 29.155084701316415,
+          "error_percent": -33.364743552326324,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 253.96109169902138
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": 0.23863219174488975,
+          "error_percent": -0.01323318434664294,
+          "crosstalk_percent": -18.580936024044657,
+          "runtime_percent": 407.1760577786831
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": 0.20978654219331186,
+          "error_percent": -0.007676922699647638,
+          "crosstalk_percent": -14.029626449119794,
+          "runtime_percent": 133.16821523675324
+        }
+      }
+    },
+    {
+      "benchmark": "wstate_n27",
+      "scenario": "location_tradeoff_resource_crosstalk",
+      "methods": {
+        "Legacy Lexicographic": {
+          "num_operations": 105,
+          "num_layers": 54,
+          "total_duration": 1.55352e-05,
+          "parallel_operations": 51,
+          "average_layer_utilization": 1.9444444444444444,
+          "accumulated_error": 0.8503516773011571,
+          "scheduling_time": 0.0047518000937998295,
+          "total_crosstalk": 1.125,
+          "num_schedule_layers": 54
+        },
+        "Full Local Pareto": {
+          "num_operations": 105,
+          "num_layers": 55,
+          "total_duration": 1.5555e-05,
+          "parallel_operations": 50,
+          "average_layer_utilization": 1.9090909090909092,
+          "accumulated_error": 0.8465546663320355,
+          "scheduling_time": 0.006225599907338619,
+          "total_crosstalk": 1.1,
+          "num_schedule_layers": 55
+        },
+        "Crosstalk-Aware Greedy": {
+          "num_operations": 105,
+          "num_layers": 105,
+          "total_duration": 1.6533599999999997e-05,
+          "parallel_operations": 0,
+          "average_layer_utilization": 1.0,
+          "accumulated_error": 0.5353086833624248,
+          "scheduling_time": 0.029336600098758936,
+          "total_crosstalk": 0.0,
+          "num_schedule_layers": 105
+        },
+        "Cost-Sensitive Crosstalk": {
+          "num_operations": 105,
+          "num_layers": 55,
+          "total_duration": 1.55394e-05,
+          "parallel_operations": 50,
+          "average_layer_utilization": 1.9090909090909092,
+          "accumulated_error": 0.8354489272127328,
+          "scheduling_time": 0.022371799685060978,
+          "total_crosstalk": 1.0310000000000001,
+          "num_schedule_layers": 55
+        },
+        "Crosstalk Pareto": {
+          "num_operations": 105,
+          "num_layers": 55,
+          "total_duration": 1.5554399999999998e-05,
+          "parallel_operations": 50,
+          "average_layer_utilization": 1.9090909090909092,
+          "accumulated_error": 0.8422894345376872,
+          "scheduling_time": 0.012313200160861015,
+          "total_crosstalk": 1.073,
+          "num_schedule_layers": 55
+        }
+      },
+      "comparisons_vs_full": {
+        "Legacy Lexicographic": {
+          "duration_percent": -0.12729026036643762,
+          "error_percent": 0.44852519513871525,
+          "crosstalk_percent": 2.2727272727272645,
+          "runtime_percent": -23.67321760914161
+        },
+        "Full Local Pareto": {
+          "duration_percent": 0.0,
+          "error_percent": 0.0,
+          "crosstalk_percent": 0.0,
+          "runtime_percent": 0.0
+        },
+        "Crosstalk-Aware Greedy": {
+          "duration_percent": 6.291224686595935,
+          "error_percent": -36.766200146079385,
+          "crosstalk_percent": -100.0,
+          "runtime_percent": 371.2252720284435
+        },
+        "Cost-Sensitive Crosstalk": {
+          "duration_percent": -0.10028929604628946,
+          "error_percent": -1.3118750106737693,
+          "crosstalk_percent": -6.272727272727267,
+          "runtime_percent": 259.35170936200905
+        },
+        "Crosstalk Pareto": {
+          "duration_percent": -0.0038572806171733565,
+          "error_percent": -0.5038341838960848,
+          "crosstalk_percent": -2.4545454545454666,
+          "runtime_percent": 97.78335171115715
+        }
+      }
+    }
+  ]
+}

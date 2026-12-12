@@ -1,0 +1,7 @@
+Population,Mode,W/T/L,Wins Retained,Losses Prevented,Residual Losses,Runtime / FAROS
+Synthetic,FAROS,49/0/11,49/49,-,11,1.000
+Synthetic,FAROS-Safe,49/11/0,49/49,11/11,0,-
+QASMBench,FAROS,28/24/8,28/28,-,8,1.000
+QASMBench,FAROS-Safe,28/32/0,28/28,8/8,0,3.136
+Combined,FAROS,77/24/19,77/77,-,19,-
+Combined,FAROS-Safe,77/43/0,77/77,19/19,0,-

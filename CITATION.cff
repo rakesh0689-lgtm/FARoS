@@ -1,0 +1,28 @@
+
+cff-version: 1.2.0
+message: "If you use FARoS in your research, please cite the associated manuscript."
+title: "FARoS: Feedforward-Aware Routing-Integrated Scheduler in Quantum Circuit Compilation"
+type: software
+authors:
+  - given-names: Rakesh
+    family-names: Das
+    affiliation: "IIEST, Shibpur"
+  - given-names: Hafizur
+    family-names: Rahaman
+    affiliation: "IIEST, Shibpur"
+  - given-names: Susmita
+    family-names: Sur-Kolay
+  - given-names: Bhargab B.
+    family-names: Bhattacharya
+    affiliation: "IIEST, Shibpur"
+abstract: >-
+  Research implementation and experimental artifacts for
+  feedforward-aware routing-integrated scheduling in
+  quantum circuit compilation.
+keywords:
+  - quantum computing
+  - quantum circuit compilation
+  - quantum circuit scheduling
+  - qubit routing
+  - electronic design automation
+license: MIT

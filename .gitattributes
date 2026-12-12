@@ -1,0 +1,25 @@
+
+* text=auto
+
+*.py text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+
+# Preserve publication-critical byte representations.
+/src/scheduler/scheduler.py -text
+/scripts/run_date_revision_runtime_validation.py -text
+/scripts/run_date_revision_block_size_sensitivity.py -text
+/scripts/run_date_revision_weight_sensitivity.py -text
+/scripts/run_date_revision_benchmark_scalability.py -text
+
+/benchmarks/derived/** -text
+/results/final_routing_diagnostic/** -text
+/results/recorded/** -text
+/results/publication/** -text
+/results/publication_tables/** -text
+
+# Binary publication artifacts
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary

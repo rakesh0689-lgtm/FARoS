@@ -1,0 +1,786 @@
+[
+  {
+    "population": "synthetic",
+    "benchmark": "alternating_ladder_n8",
+    "layout": "identity",
+    "path": "historical",
+    "method": "staged_baseline",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 28,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 14,
+      "size": 28
+    },
+    "active": false
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "alternating_ladder_n8",
+    "layout": "identity",
+    "path": "instrumented",
+    "method": "staged_baseline",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 28,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 14,
+      "size": 28
+    },
+    "active": false
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "alternating_ladder_n8",
+    "layout": "identity",
+    "path": "isolated",
+    "method": "staged_baseline",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 28,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 14,
+      "size": 28
+    },
+    "active": false
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "alternating_ladder_n8",
+    "layout": "identity",
+    "path": "historical",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 28,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 20,
+      "size": 28
+    },
+    "active": true
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "alternating_ladder_n8",
+    "layout": "identity",
+    "path": "instrumented",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 28,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 20,
+      "size": 28
+    },
+    "active": true
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "alternating_ladder_n8",
+    "layout": "identity",
+    "path": "isolated",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 28,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 20,
+      "size": 28
+    },
+    "active": true
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "alternating_ladder_n8",
+    "layout": "identity",
+    "path": "portfolio_baseline_first",
+    "method": "faros_safe",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 28,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 14,
+      "size": 28
+    },
+    "active": true,
+    "baseline_arm": {
+      "two_qubit_gate_count": 28,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 14,
+      "size": 28
+    },
+    "faros_arm": {
+      "two_qubit_gate_count": 28,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 20,
+      "size": 28
+    }
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "alternating_ladder_n8",
+    "layout": "identity",
+    "path": "portfolio_faros_first",
+    "method": "faros_safe",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 28,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 14,
+      "size": 28
+    },
+    "active": true,
+    "baseline_arm": {
+      "two_qubit_gate_count": 28,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 14,
+      "size": 28
+    },
+    "faros_arm": {
+      "two_qubit_gate_count": 28,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 20,
+      "size": 28
+    }
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "alternating_ladder_n8",
+    "layout": "identity",
+    "path": "one_shot",
+    "method": "one_shot",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 28,
+      "depth": 8,
+      "size": 28
+    },
+    "active": null
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "alternating_ladder_n8",
+    "layout": "identity",
+    "path": "after_one_shot",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 28,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 20,
+      "size": 28
+    },
+    "active": true
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "random_matching_n16",
+    "layout": "identity",
+    "path": "historical",
+    "method": "staged_baseline",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 695,
+      "two_qubit_overhead": 615,
+      "swap_count": 0,
+      "depth": 403,
+      "size": 695
+    },
+    "active": false
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "random_matching_n16",
+    "layout": "identity",
+    "path": "instrumented",
+    "method": "staged_baseline",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 695,
+      "two_qubit_overhead": 615,
+      "swap_count": 0,
+      "depth": 403,
+      "size": 695
+    },
+    "active": false
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "random_matching_n16",
+    "layout": "identity",
+    "path": "isolated",
+    "method": "staged_baseline",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 695,
+      "two_qubit_overhead": 615,
+      "swap_count": 0,
+      "depth": 403,
+      "size": 695
+    },
+    "active": false
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "random_matching_n16",
+    "layout": "identity",
+    "path": "historical",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 554,
+      "two_qubit_overhead": 474,
+      "swap_count": 0,
+      "depth": 359,
+      "size": 554
+    },
+    "active": true
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "random_matching_n16",
+    "layout": "identity",
+    "path": "instrumented",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 554,
+      "two_qubit_overhead": 474,
+      "swap_count": 0,
+      "depth": 359,
+      "size": 554
+    },
+    "active": true
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "random_matching_n16",
+    "layout": "identity",
+    "path": "isolated",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 554,
+      "two_qubit_overhead": 474,
+      "swap_count": 0,
+      "depth": 359,
+      "size": 554
+    },
+    "active": true
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "random_matching_n16",
+    "layout": "identity",
+    "path": "portfolio_baseline_first",
+    "method": "faros_safe",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 554,
+      "two_qubit_overhead": 474,
+      "swap_count": 0,
+      "depth": 359,
+      "size": 554
+    },
+    "active": true,
+    "baseline_arm": {
+      "two_qubit_gate_count": 695,
+      "two_qubit_overhead": 615,
+      "swap_count": 0,
+      "depth": 403,
+      "size": 695
+    },
+    "faros_arm": {
+      "two_qubit_gate_count": 554,
+      "two_qubit_overhead": 474,
+      "swap_count": 0,
+      "depth": 359,
+      "size": 554
+    }
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "random_matching_n16",
+    "layout": "identity",
+    "path": "portfolio_faros_first",
+    "method": "faros_safe",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 554,
+      "two_qubit_overhead": 474,
+      "swap_count": 0,
+      "depth": 359,
+      "size": 554
+    },
+    "active": true,
+    "baseline_arm": {
+      "two_qubit_gate_count": 695,
+      "two_qubit_overhead": 615,
+      "swap_count": 0,
+      "depth": 403,
+      "size": 695
+    },
+    "faros_arm": {
+      "two_qubit_gate_count": 554,
+      "two_qubit_overhead": 474,
+      "swap_count": 0,
+      "depth": 359,
+      "size": 554
+    }
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "random_matching_n16",
+    "layout": "identity",
+    "path": "one_shot",
+    "method": "one_shot",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 437,
+      "depth": 129,
+      "size": 437
+    },
+    "active": null
+  },
+  {
+    "population": "synthetic",
+    "benchmark": "random_matching_n16",
+    "layout": "identity",
+    "path": "after_one_shot",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 554,
+      "two_qubit_overhead": 474,
+      "swap_count": 0,
+      "depth": 359,
+      "size": 554
+    },
+    "active": true
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "hs4_n4",
+    "layout": "identity",
+    "path": "historical",
+    "method": "staged_baseline",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 4,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 16,
+      "size": 28
+    },
+    "active": false
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "hs4_n4",
+    "layout": "identity",
+    "path": "instrumented",
+    "method": "staged_baseline",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 4,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 16,
+      "size": 28
+    },
+    "active": false
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "hs4_n4",
+    "layout": "identity",
+    "path": "isolated",
+    "method": "staged_baseline",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 4,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 16,
+      "size": 28
+    },
+    "active": false
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "hs4_n4",
+    "layout": "identity",
+    "path": "historical",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 4,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 16,
+      "size": 28
+    },
+    "active": false
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "hs4_n4",
+    "layout": "identity",
+    "path": "instrumented",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 4,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 16,
+      "size": 28
+    },
+    "active": false
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "hs4_n4",
+    "layout": "identity",
+    "path": "isolated",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 4,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 16,
+      "size": 28
+    },
+    "active": false
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "hs4_n4",
+    "layout": "identity",
+    "path": "portfolio_baseline_first",
+    "method": "faros_safe",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 4,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 16,
+      "size": 28
+    },
+    "active": false,
+    "baseline_arm": {
+      "two_qubit_gate_count": 4,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 16,
+      "size": 28
+    },
+    "faros_arm": {
+      "two_qubit_gate_count": 4,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 16,
+      "size": 28
+    }
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "hs4_n4",
+    "layout": "identity",
+    "path": "portfolio_faros_first",
+    "method": "faros_safe",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 4,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 16,
+      "size": 28
+    },
+    "active": false,
+    "baseline_arm": {
+      "two_qubit_gate_count": 4,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 16,
+      "size": 28
+    },
+    "faros_arm": {
+      "two_qubit_gate_count": 4,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 16,
+      "size": 28
+    }
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "hs4_n4",
+    "layout": "identity",
+    "path": "one_shot",
+    "method": "one_shot",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 4,
+      "depth": 11,
+      "size": 28
+    },
+    "active": null
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "hs4_n4",
+    "layout": "identity",
+    "path": "after_one_shot",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 4,
+      "two_qubit_overhead": 0,
+      "swap_count": 0,
+      "depth": 16,
+      "size": 28
+    },
+    "active": false
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "dnn_n16",
+    "layout": "seeded_random",
+    "path": "historical",
+    "method": "staged_baseline",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 624,
+      "two_qubit_overhead": 240,
+      "swap_count": 0,
+      "depth": 2036,
+      "size": 3072
+    },
+    "active": false
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "dnn_n16",
+    "layout": "seeded_random",
+    "path": "instrumented",
+    "method": "staged_baseline",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 624,
+      "two_qubit_overhead": 240,
+      "swap_count": 0,
+      "depth": 2036,
+      "size": 3072
+    },
+    "active": false
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "dnn_n16",
+    "layout": "seeded_random",
+    "path": "isolated",
+    "method": "staged_baseline",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 624,
+      "two_qubit_overhead": 240,
+      "swap_count": 0,
+      "depth": 2036,
+      "size": 3072
+    },
+    "active": false
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "dnn_n16",
+    "layout": "seeded_random",
+    "path": "historical",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 663,
+      "two_qubit_overhead": 279,
+      "swap_count": 0,
+      "depth": 2031,
+      "size": 3111
+    },
+    "active": true
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "dnn_n16",
+    "layout": "seeded_random",
+    "path": "instrumented",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 663,
+      "two_qubit_overhead": 279,
+      "swap_count": 0,
+      "depth": 2031,
+      "size": 3111
+    },
+    "active": true
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "dnn_n16",
+    "layout": "seeded_random",
+    "path": "isolated",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 663,
+      "two_qubit_overhead": 279,
+      "swap_count": 0,
+      "depth": 2031,
+      "size": 3111
+    },
+    "active": true
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "dnn_n16",
+    "layout": "seeded_random",
+    "path": "portfolio_baseline_first",
+    "method": "faros_safe",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 624,
+      "two_qubit_overhead": 240,
+      "swap_count": 0,
+      "depth": 2036,
+      "size": 3072
+    },
+    "active": true,
+    "baseline_arm": {
+      "two_qubit_gate_count": 624,
+      "two_qubit_overhead": 240,
+      "swap_count": 0,
+      "depth": 2036,
+      "size": 3072
+    },
+    "faros_arm": {
+      "two_qubit_gate_count": 663,
+      "two_qubit_overhead": 279,
+      "swap_count": 0,
+      "depth": 2031,
+      "size": 3111
+    }
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "dnn_n16",
+    "layout": "seeded_random",
+    "path": "portfolio_faros_first",
+    "method": "faros_safe",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 624,
+      "two_qubit_overhead": 240,
+      "swap_count": 0,
+      "depth": 2036,
+      "size": 3072
+    },
+    "active": true,
+    "baseline_arm": {
+      "two_qubit_gate_count": 624,
+      "two_qubit_overhead": 240,
+      "swap_count": 0,
+      "depth": 2036,
+      "size": 3072
+    },
+    "faros_arm": {
+      "two_qubit_gate_count": 663,
+      "two_qubit_overhead": 279,
+      "swap_count": 0,
+      "depth": 2031,
+      "size": 3111
+    }
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "dnn_n16",
+    "layout": "seeded_random",
+    "path": "one_shot",
+    "method": "one_shot",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 582,
+      "depth": 785,
+      "size": 3030
+    },
+    "active": null
+  },
+  {
+    "population": "qasmbench",
+    "benchmark": "dnn_n16",
+    "layout": "seeded_random",
+    "path": "after_one_shot",
+    "method": "faros",
+    "status": "pass",
+    "error": "",
+    "metrics": {
+      "two_qubit_gate_count": 663,
+      "two_qubit_overhead": 279,
+      "swap_count": 0,
+      "depth": 2031,
+      "size": 3111
+    },
+    "active": true
+  }
+]

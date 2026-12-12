@@ -1,0 +1,136 @@
+benchmark,hardware_scenario,method,duration_change_percent,error_change_percent,tradeoff_class
+hs4_n4,location_independent,Pareto Criticality + Duration,0.0,1.1662033720428266e-13,duration_tie_error_tie
+hs4_n4,location_independent,Full Local Pareto,0.0,-1.1662033720428266e-13,duration_tie_error_tie
+hs4_n4,location_independent,Projected Pareto,0.0,-1.1662033720428266e-13,duration_tie_error_tie
+hs4_n4,location_tradeoff,Pareto Criticality + Duration,0.0,1.181602885527486e-13,duration_tie_error_tie
+hs4_n4,location_tradeoff,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+hs4_n4,location_tradeoff,Projected Pareto,0.0,-1.181602885527486e-13,duration_tie_error_tie
+hs4_n4,location_tradeoff_resource,Pareto Criticality + Duration,2.568538727708274,1.1816028855274888e-13,duration_worse_error_tie
+hs4_n4,location_tradeoff_resource,Full Local Pareto,0.4258717061485266,2.3632057710549775e-13,duration_worse_error_tie
+hs4_n4,location_tradeoff_resource,Projected Pareto,2.568538727708274,1.1816028855274888e-13,duration_worse_error_tie
+qaoa_n6,location_independent,Pareto Criticality + Duration,0.0,-1.7014180046742473e-14,duration_tie_error_tie
+qaoa_n6,location_independent,Full Local Pareto,0.0,1.7014180046742473e-14,duration_tie_error_tie
+qaoa_n6,location_independent,Projected Pareto,0.0,-3.4028360093484946e-14,duration_tie_error_tie
+qaoa_n6,location_tradeoff,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+qaoa_n6,location_tradeoff,Full Local Pareto,0.0,3.316177474436795e-14,duration_tie_error_tie
+qaoa_n6,location_tradeoff,Projected Pareto,0.0,0.0,duration_tie_error_tie
+qaoa_n6,location_tradeoff_resource,Pareto Criticality + Duration,1.3748728556897738,0.0,duration_worse_error_tie
+qaoa_n6,location_tradeoff_resource,Full Local Pareto,1.0742979919770448,-3.316177474436794e-14,duration_worse_error_tie
+qaoa_n6,location_tradeoff_resource,Projected Pareto,2.822889404450331,0.0,duration_worse_error_tie
+dnn_n8,location_independent,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+dnn_n8,location_independent,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+dnn_n8,location_independent,Projected Pareto,0.0,0.0,duration_tie_error_tie
+dnn_n8,location_tradeoff,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+dnn_n8,location_tradeoff,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+dnn_n8,location_tradeoff,Projected Pareto,0.0,0.0,duration_tie_error_tie
+dnn_n8,location_tradeoff_resource,Pareto Criticality + Duration,0.1366227004394359,0.0,duration_worse_error_tie
+dnn_n8,location_tradeoff_resource,Full Local Pareto,-0.08360493608980303,0.0,duration_better_error_tie
+dnn_n8,location_tradeoff_resource,Projected Pareto,0.6205797288617059,0.0,duration_worse_error_tie
+ising_n10,location_independent,Pareto Criticality + Duration,0.0,-1.3378119132444806e-14,duration_tie_error_tie
+ising_n10,location_independent,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+ising_n10,location_independent,Projected Pareto,0.0,2.6756238264889612e-14,duration_tie_error_tie
+ising_n10,location_tradeoff,Pareto Criticality + Duration,0.0,1.3051405379186996e-14,duration_tie_error_tie
+ising_n10,location_tradeoff,Full Local Pareto,0.0,-2.6102810758373993e-14,duration_tie_error_tie
+ising_n10,location_tradeoff,Projected Pareto,0.0,-2.6102810758373993e-14,duration_tie_error_tie
+ising_n10,location_tradeoff_resource,Pareto Criticality + Duration,-0.1318871392021993,-3.9154216137560985e-14,duration_better_error_tie
+ising_n10,location_tradeoff_resource,Full Local Pareto,0.05909696947857263,-1.3051405379186993e-14,duration_worse_error_tie
+ising_n10,location_tradeoff_resource,Projected Pareto,0.35097834312277076,-3.9154216137560985e-14,duration_worse_error_tie
+adder_n10,location_independent,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+adder_n10,location_independent,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+adder_n10,location_independent,Projected Pareto,0.0,0.0,duration_tie_error_tie
+adder_n10,location_tradeoff,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+adder_n10,location_tradeoff,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+adder_n10,location_tradeoff,Projected Pareto,0.0,0.0,duration_tie_error_tie
+adder_n10,location_tradeoff_resource,Pareto Criticality + Duration,0.42613636363636465,0.0,duration_worse_error_tie
+adder_n10,location_tradeoff_resource,Full Local Pareto,0.5045062695924833,0.0,duration_worse_error_tie
+adder_n10,location_tradeoff_resource,Projected Pareto,0.5045062695924833,0.0,duration_worse_error_tie
+sat_n7,location_independent,Pareto Criticality + Duration,0.0,4.474866831654118e-14,duration_tie_error_tie
+sat_n7,location_independent,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+sat_n7,location_independent,Projected Pareto,0.0,8.949733663308236e-14,duration_tie_error_tie
+sat_n7,location_tradeoff,Pareto Criticality + Duration,0.0,8.807712658653184e-14,duration_tie_error_tie
+sat_n7,location_tradeoff,Full Local Pareto,0.0,4.403856329326592e-14,duration_tie_error_tie
+sat_n7,location_tradeoff,Projected Pareto,0.0,8.807712658653184e-14,duration_tie_error_tie
+sat_n7,location_tradeoff_resource,Pareto Criticality + Duration,0.0,4.403856329326588e-14,duration_tie_error_tie
+sat_n7,location_tradeoff_resource,Full Local Pareto,0.0,8.807712658653175e-14,duration_tie_error_tie
+sat_n7,location_tradeoff_resource,Projected Pareto,1.155947136563874,4.403856329326588e-14,duration_worse_error_tie
+qec_en_n5,location_independent,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+qec_en_n5,location_independent,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+qec_en_n5,location_independent,Projected Pareto,0.0,0.0,duration_tie_error_tie
+qec_en_n5,location_tradeoff,Pareto Criticality + Duration,0.0,1.5158787677914105e-13,duration_tie_error_tie
+qec_en_n5,location_tradeoff,Full Local Pareto,0.0,1.5158787677914105e-13,duration_tie_error_tie
+qec_en_n5,location_tradeoff,Projected Pareto,0.0,7.579393838957052e-14,duration_tie_error_tie
+qec_en_n5,location_tradeoff_resource,Pareto Criticality + Duration,1.2156714537666897,-7.579393838957046e-14,duration_worse_error_tie
+qec_en_n5,location_tradeoff_resource,Full Local Pareto,0.7495590828924059,-7.579393838957046e-14,duration_worse_error_tie
+qec_en_n5,location_tradeoff_resource,Projected Pareto,2.066011589821109,7.579393838957046e-14,duration_worse_error_tie
+qf21_n15,location_independent,Pareto Criticality + Duration,0.0,2.2769968226105013e-14,duration_tie_error_tie
+qf21_n15,location_independent,Full Local Pareto,0.0,2.2769968226105013e-14,duration_tie_error_tie
+qf21_n15,location_independent,Projected Pareto,0.0,2.2769968226105013e-14,duration_tie_error_tie
+qf21_n15,location_tradeoff,Pareto Criticality + Duration,0.0,2.1535113395871432e-14,duration_tie_error_tie
+qf21_n15,location_tradeoff,Full Local Pareto,0.0,4.3070226791742863e-14,duration_tie_error_tie
+qf21_n15,location_tradeoff,Projected Pareto,0.0,4.3070226791742863e-14,duration_tie_error_tie
+qf21_n15,location_tradeoff_resource,Pareto Criticality + Duration,0.0,4.3070226791742863e-14,duration_tie_error_tie
+qf21_n15,location_tradeoff_resource,Full Local Pareto,0.007693392657934089,2.1535113395871432e-14,duration_worse_error_tie
+qf21_n15,location_tradeoff_resource,Projected Pareto,0.0,2.1535113395871432e-14,duration_tie_error_tie
+bv_n19,location_independent,Pareto Criticality + Duration,0.0,4.418525733538754e-14,duration_tie_error_tie
+bv_n19,location_independent,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+bv_n19,location_independent,Projected Pareto,0.0,1.3255577200616263e-13,duration_tie_error_tie
+bv_n19,location_tradeoff,Pareto Criticality + Duration,0.0,4.278325307933891e-14,duration_tie_error_tie
+bv_n19,location_tradeoff,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+bv_n19,location_tradeoff,Projected Pareto,0.0,0.0,duration_tie_error_tie
+bv_n19,location_tradeoff_resource,Pareto Criticality + Duration,0.27787802237459197,-8.556650615867772e-14,duration_worse_error_tie
+bv_n19,location_tradeoff_resource,Full Local Pareto,0.0,-1.2834975923801658e-13,duration_tie_error_tie
+bv_n19,location_tradeoff_resource,Projected Pareto,1.3027787802237445,-1.2834975923801658e-13,duration_worse_error_tie
+dnn_n16,location_independent,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+dnn_n16,location_independent,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+dnn_n16,location_independent,Projected Pareto,0.0,0.0,duration_tie_error_tie
+dnn_n16,location_tradeoff,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+dnn_n16,location_tradeoff,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+dnn_n16,location_tradeoff,Projected Pareto,0.0,0.0,duration_tie_error_tie
+dnn_n16,location_tradeoff_resource,Pareto Criticality + Duration,0.07840124878213074,0.0,duration_worse_error_tie
+dnn_n16,location_tradeoff_resource,Full Local Pareto,0.023079918180811988,0.0,duration_worse_error_tie
+dnn_n16,location_tradeoff_resource,Projected Pareto,0.0815725352497298,0.0,duration_worse_error_tie
+qec9xz_n17,location_independent,Pareto Criticality + Duration,0.0,-3.179456703057143e-14,duration_tie_error_tie
+qec9xz_n17,location_independent,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+qec9xz_n17,location_independent,Projected Pareto,0.0,3.179456703057143e-14,duration_tie_error_tie
+qec9xz_n17,location_tradeoff,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+qec9xz_n17,location_tradeoff,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+qec9xz_n17,location_tradeoff,Projected Pareto,0.0,3.051584036301607e-14,duration_tie_error_tie
+qec9xz_n17,location_tradeoff_resource,Pareto Criticality + Duration,0.0,3.051584036301605e-14,duration_tie_error_tie
+qec9xz_n17,location_tradeoff_resource,Full Local Pareto,0.0,-3.051584036301605e-14,duration_tie_error_tie
+qec9xz_n17,location_tradeoff_resource,Projected Pareto,0.0,0.0,duration_tie_error_tie
+qram_n20,location_independent,Pareto Criticality + Duration,0.0,2.390228737766421e-14,duration_tie_error_tie
+qram_n20,location_independent,Full Local Pareto,0.0,2.390228737766421e-14,duration_tie_error_tie
+qram_n20,location_independent,Projected Pareto,0.0,2.390228737766421e-14,duration_tie_error_tie
+qram_n20,location_tradeoff,Pareto Criticality + Duration,0.0,-4.346303223896502e-14,duration_tie_error_tie
+qram_n20,location_tradeoff,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+qram_n20,location_tradeoff,Projected Pareto,0.0,0.0,duration_tie_error_tie
+qram_n20,location_tradeoff_resource,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+qram_n20,location_tradeoff_resource,Full Local Pareto,0.0,2.173151611948251e-14,duration_tie_error_tie
+qram_n20,location_tradeoff_resource,Projected Pareto,4.591972946515972,0.0,duration_worse_error_tie
+cat_state_n22,location_independent,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+cat_state_n22,location_independent,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+cat_state_n22,location_independent,Projected Pareto,0.0,0.0,duration_tie_error_tie
+cat_state_n22,location_tradeoff,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+cat_state_n22,location_tradeoff,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+cat_state_n22,location_tradeoff,Projected Pareto,0.0,0.0,duration_tie_error_tie
+cat_state_n22,location_tradeoff_resource,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+cat_state_n22,location_tradeoff_resource,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+cat_state_n22,location_tradeoff_resource,Projected Pareto,0.0,0.0,duration_tie_error_tie
+ising_n26,location_independent,Pareto Criticality + Duration,0.0,1.726882157853519e-14,duration_tie_error_tie
+ising_n26,location_independent,Full Local Pareto,0.0,1.726882157853519e-14,duration_tie_error_tie
+ising_n26,location_independent,Projected Pareto,0.0,3.453764315707038e-14,duration_tie_error_tie
+ising_n26,location_tradeoff,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+ising_n26,location_tradeoff,Full Local Pareto,0.0,-9.996997674475829e-14,duration_tie_error_tie
+ising_n26,location_tradeoff,Projected Pareto,0.0,-8.330831395396523e-14,duration_tie_error_tie
+ising_n26,location_tradeoff_resource,Pareto Criticality + Duration,0.0812922850999114,-1.6661662790793055e-14,duration_worse_error_tie
+ising_n26,location_tradeoff_resource,Full Local Pareto,0.0,-1.6661662790793055e-14,duration_tie_error_tie
+ising_n26,location_tradeoff_resource,Projected Pareto,0.2635443436303565,-1.6661662790793055e-14,duration_worse_error_tie
+wstate_n27,location_independent,Pareto Criticality + Duration,0.0,2.1660313751992058e-14,duration_tie_error_tie
+wstate_n27,location_independent,Full Local Pareto,0.0,2.1660313751992058e-14,duration_tie_error_tie
+wstate_n27,location_independent,Projected Pareto,0.0,2.1660313751992058e-14,duration_tie_error_tie
+wstate_n27,location_tradeoff,Pareto Criticality + Duration,0.0,0.0,duration_tie_error_tie
+wstate_n27,location_tradeoff,Full Local Pareto,0.0,0.0,duration_tie_error_tie
+wstate_n27,location_tradeoff,Projected Pareto,0.0,0.0,duration_tie_error_tie
+wstate_n27,location_tradeoff_resource,Pareto Criticality + Duration,-0.07853133529019925,0.0,duration_better_error_tie
+wstate_n27,location_tradeoff_resource,Full Local Pareto,0.12745249497914007,0.0,duration_worse_error_tie
+wstate_n27,location_tradeoff_resource,Projected Pareto,0.2574797878366523,0.0,duration_worse_error_tie
